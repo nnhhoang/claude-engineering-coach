@@ -1,0 +1,23 @@
+[project]
+name = "coach-gepa"
+version = "0.1.0"
+description = "GEPA-based prompt optimizer for the claude-engineering-coach command prompts (dev-time tool)"
+requires-python = ">=3.10"
+dependencies = ["gepa==0.1.4"]
+
+[project.scripts]
+coach-gepa = "coach_gepa.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["coach_gepa*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Every test must run offline and finish fast. A test that reaches the network
+# would make the suite a billing surface and a flake source at once.
+addopts = "-q --strict-markers"
+markers = ["slow: exercises the full GEPA engine loop"]

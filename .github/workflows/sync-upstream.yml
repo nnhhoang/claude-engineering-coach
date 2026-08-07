@@ -1,0 +1,76 @@
+# Weekly check of microsoft/ai-engineering-coach (the repo core/ is vendored
+# from). When upstream's default branch moves past the pin in VENDOR.md, runs
+# scripts/sync-upstream.sh -- re-vendor, re-apply security patches, rebuild,
+# full test suite -- and opens a PR with the result. Nothing lands on main
+# without review; a patch that no longer applies fails the job loudly.
+#
+# Note: PR creation needs "Allow GitHub Actions to create and approve pull
+# requests" enabled under Settings -> Actions -> General -> Workflow
+# permissions.
+name: sync-upstream
+
+on:
+  schedule:
+    - cron: '0 6 * * 1' # Mondays 06:00 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check whether upstream moved
+        id: check
+        run: |
+          git remote add upstream https://github.com/microsoft/ai-engineering-coach.git
+          git fetch --quiet upstream
+          UPSTREAM_HEAD="$(git rev-parse upstream/HEAD 2>/dev/null || git rev-parse upstream/main)"
+          PINNED="$(sed -nE 's/^- Upstream commit: `([0-9a-f]{40})`/\1/p' VENDOR.md)"
+          echo "upstream=${UPSTREAM_HEAD}" >> "$GITHUB_OUTPUT"
+          echo "pinned=${PINNED}" >> "$GITHUB_OUTPUT"
+          if [ "$UPSTREAM_HEAD" = "$PINNED" ]; then
+            echo "moved=false" >> "$GITHUB_OUTPUT"
+            echo "Upstream unchanged at ${PINNED} -- nothing to do."
+          else
+            echo "moved=true" >> "$GITHUB_OUTPUT"
+            echo "Upstream moved: ${PINNED} -> ${UPSTREAM_HEAD}"
+          fi
+
+      - name: Install dependencies
+        if: steps.check.outputs.moved == 'true'
+        run: npm ci
+
+      - name: Re-vendor, re-patch, rebuild, test
+        if: steps.check.outputs.moved == 'true'
+        run: ./scripts/sync-upstream.sh upstream/main
+
+      - name: Open PR
+        if: steps.check.outputs.moved == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          BRANCH="sync-upstream/${{ steps.check.outputs.upstream }}"
+          if git ls-remote --exit-code origin "refs/heads/${BRANCH}" >/dev/null 2>&1; then
+            echo "PR branch ${BRANCH} already exists -- skipping."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git checkout -b "$BRANCH"
+          git add -A
+          git commit -m "chore: sync vendored core to upstream ${{ steps.check.outputs.upstream }}"
+          git push origin "$BRANCH"
+          gh pr create \
+            --title "Sync vendored core to upstream $(echo '${{ steps.check.outputs.upstream }}' | cut -c1-12)" \
+            --body "$(printf 'Automated re-vendor from microsoft/ai-engineering-coach.\n\n- Pin: `%s` -> `%s`\n- Security patches from patches/ re-applied cleanly\n- Bundle rebuilt; full test suite passed in this workflow\n\nReview the diff before merging.' '${{ steps.check.outputs.pinned }}' '${{ steps.check.outputs.upstream }}')"

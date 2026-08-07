@@ -3,6 +3,16 @@
     "coach": {
       "command": "node",
       "args": ["${CLAUDE_PLUGIN_ROOT}/mcp/dist/server.mjs"]
+    },
+    "agentmemory": {
+      "command": "npx",
+      "args": ["-y", "@agentmemory/mcp"]
+    },
+    "code-review-graph": {
+      "command": "uvx",
+      "args": ["code-review-graph", "serve"],
+      "cwd": "/Users/sswaminathan/Documents/AI-Coach/claude-engineering-coach",
+      "type": "stdio"
     }
   }
 }

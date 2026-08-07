@@ -1,0 +1,38 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "optimizer: debug dry run",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "coach_gepa.cli",
+      "args": ["optimize", "--dry-run", "--max-metric-calls", "20"],
+      "cwd": "${workspaceFolder}/optimizer",
+      "python": "${workspaceFolder}/optimizer/.venv/bin/python",
+      "justMyCode": false,
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "optimizer: debug current test file",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["${file}", "-vv"],
+      "cwd": "${workspaceFolder}/optimizer",
+      "python": "${workspaceFolder}/optimizer/.venv/bin/python",
+      "justMyCode": false,
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "optimizer: debug adapter (step into GEPA)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["tests/test_end_to_end.py", "-vv", "-s"],
+      "cwd": "${workspaceFolder}/optimizer",
+      "python": "${workspaceFolder}/optimizer/.venv/bin/python",
+      "justMyCode": false,
+      "console": "integratedTerminal"
+    }
+  ]
+}

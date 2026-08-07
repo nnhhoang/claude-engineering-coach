@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "_comment": [
+    "The optimizable surface, and simultaneously the write allowlist enforced by",
+    "sandbox.py. Adding a file here is the ONLY way to make it writable by the",
+    "optimizer, which is why this list is short, explicit, and reviewed in a diff.",
+    "Only the prose body of each file is optimizable — YAML frontmatter is",
+    "re-attached verbatim from disk and verified byte-identical after any write."
+  ],
+  "targets": [
+    {
+      "component": "improve",
+      "path": "commands/improve.md",
+      "description": "Prioritized improvement recommendations synthesized from anti-patterns and insights."
+    },
+    {
+      "component": "review",
+      "path": "commands/review.md",
+      "description": "Blast-radius code review over the impact slice reported by code-review-graph."
+    }
+  ]
+}

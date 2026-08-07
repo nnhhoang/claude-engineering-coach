@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>claude-engineering-coach Architecture</title>
+  <style>
+    :root {
+      --data: #4299e1;
+      --processing: #ed8936;
+      --ai: #9f7aea;
+      --success: #48bb78;
+      --danger: #e53e3e;
+      --ink: #1a202c;
+      --muted: #4a5568;
+      --line: #e2e8f0;
+      --panel: #f7fafc;
+      --bg: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e2e8f0;
+        --muted: #a0aec0;
+        --line: #2d3748;
+        --panel: #1a202c;
+        --bg: #12161f;
+      }
+    }
+    :root[data-theme="dark"] {
+      --ink: #e2e8f0; --muted: #a0aec0; --line: #2d3748; --panel: #1a202c; --bg: #12161f;
+    }
+    :root[data-theme="light"] {
+      --ink: #1a202c; --muted: #4a5568; --line: #e2e8f0; --panel: #f7fafc; --bg: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      max-width: 1200px; margin: 0 auto; padding: 0 20px 60px;
+      color: var(--ink); background: var(--bg); line-height: 1.6;
+    }
+    h1 {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: #fff; padding: 34px 30px; margin: 0 -20px 8px;
+      font-size: 1.9rem; letter-spacing: -0.02em;
+    }
+    h1 small { display: block; font-size: 0.95rem; font-weight: 400; opacity: 0.9; margin-top: 8px; }
+    h2 {
+      font-size: 1.3rem; margin: 46px 0 6px; padding-bottom: 8px;
+      border-bottom: 2px solid var(--line);
+    }
+    h3 { font-size: 1rem; margin: 24px 0 8px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+    p { color: var(--muted); }
+    .section { margin: 30px 0; }
+    .lede { font-size: 1.05rem; color: var(--muted); max-width: 78ch; }
+
+    .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    svg { max-width: 100%; height: auto; display: block; }
+    svg text { font-family: system-ui, sans-serif; }
+
+    .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .card {
+      border: 1px solid var(--line); border-left: 4px solid var(--data);
+      border-radius: 8px; padding: 16px 18px; background: var(--panel);
+    }
+    .card.processing { border-left-color: var(--processing); }
+    .card.ai { border-left-color: var(--ai); }
+    .card.success { border-left-color: var(--success); }
+    .card.danger { border-left-color: var(--danger); }
+    .card h4 { margin: 0 0 6px; font-size: 0.98rem; }
+    .card p { margin: 0; font-size: 0.9rem; }
+
+    .layer {
+      display: grid; grid-template-columns: 190px 1fr; gap: 14px; align-items: start;
+      padding: 16px 0; border-bottom: 1px solid var(--line);
+    }
+    .layer:last-child { border-bottom: 0; }
+    .layer-name { font-weight: 600; font-size: 0.95rem; }
+    .layer-name span { display: block; font-weight: 400; font-size: 0.82rem; color: var(--muted); }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
+      font-size: 0.82rem; padding: 4px 11px; border-radius: 999px;
+      border: 1px solid var(--line); background: var(--bg); color: var(--ink);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .chip.data { border-color: var(--data); color: var(--data); }
+    .chip.processing { border-color: var(--processing); color: var(--processing); }
+    .chip.ai { border-color: var(--ai); color: var(--ai); }
+    .chip.success { border-color: var(--success); color: var(--success); }
+    .chip.danger { border-color: var(--danger); color: var(--danger); }
+
+    table { border-collapse: collapse; width: 100%; font-size: 0.9rem; min-width: 560px; }
+    th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.88em; }
+
+    .metrics { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin: 18px 0; }
+    .metric { border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; background: var(--panel); }
+    .metric .n { font-size: 1.7rem; font-weight: 650; letter-spacing: -0.02em; }
+    .metric .l { font-size: 0.82rem; color: var(--muted); }
+
+    .note {
+      border-left: 4px solid var(--ai); background: var(--panel);
+      padding: 14px 18px; border-radius: 0 8px 8px 0; margin: 20px 0;
+      font-size: 0.92rem; color: var(--muted);
+    }
+    .legend { display: flex; flex-wrap: wrap; gap: 18px; font-size: 0.84rem; color: var(--muted); margin: 10px 0 18px; }
+    .legend i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: baseline; }
+    footer { margin-top: 50px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 0.85rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+
+<h1>
+  claude-engineering-coach — Architecture Overview
+  <small>A native Claude Code plugin: session analytics, harness mapping, and self-optimizing prompts. Local-only · read-only · zero telemetry.</small>
+</h1>
+
+<div class="legend">
+  <span><i style="background:#4299e1"></i>Data / sources</span>
+  <span><i style="background:#ed8936"></i>Processing</span>
+  <span><i style="background:#9f7aea"></i>AI / model calls</span>
+  <span><i style="background:#48bb78"></i>Outputs</span>
+  <span><i style="background:#e53e3e"></i>Safety boundary</span>
+</div>
+
+<!-- ============================ 1. BUSINESS CONTEXT ============================ -->
+<section class="section">
+  <h2>1. Business context</h2>
+  <p class="lede">
+    Developers using AI coding assistants generate a detailed record of how they work — and never read it.
+    The coach turns that record into feedback: which anti-patterns cost you time, which of your skills earn
+    their context-window cost, and how your tools compare. It runs where the work happens, inside Claude Code.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <h4>Objective</h4>
+      <p>Turn local AI-session logs into specific, evidence-backed coaching — never generic advice.</p>
+    </div>
+    <div class="card">
+      <h4>Users</h4>
+      <p>Individual developers and teams using Claude Code, Codex, OpenCode, or Copilot CLI.</p>
+    </div>
+    <div class="card success">
+      <h4>Value</h4>
+      <p>Two questions nothing else answers together: <em>how you work</em> (transcripts) and <em>what your harness is made of</em> (config graph).</p>
+    </div>
+    <div class="card danger">
+      <h4>Constraint</h4>
+      <p>Nothing leaves the machine. Logs are parsed in-process, secrets are redacted before any model sees text, and session files are never written.</p>
+    </div>
+  </div>
+
+  <div class="metrics">
+    <div class="metric"><div class="n">18</div><div class="l">MCP tools</div></div>
+    <div class="metric"><div class="n">8</div><div class="l">slash commands</div></div>
+    <div class="metric"><div class="n">45</div><div class="l">detection rules</div></div>
+    <div class="metric"><div class="n">10</div><div class="l">metric definitions</div></div>
+    <div class="metric"><div class="n">307</div><div class="l">tests (174 TS + 133 py)</div></div>
+    <div class="metric"><div class="n">0</div><div class="l">telemetry endpoints</div></div>
+  </div>
+</section>
+
+<!-- ============================ 2. DATA FLOW ============================ -->
+<section class="section">
+  <h2>2. Data flow</h2>
+  <p>Sources are read-only. The single egress point is the MCP stdio channel to Claude — and everything crossing it passes through redaction first.</p>
+
+  <div class="scroll">
+  <svg viewBox="0 0 900 430" role="img" aria-label="Data flow from local log sources through parsing, analysis and redaction to Claude Code">
+    <defs>
+      <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0,0 L10,5 L0,10 z" fill="#718096"/>
+      </marker>
+    </defs>
+
+    <!-- Sources (left, blue) -->
+    <text x="50" y="30" font-size="13" font-weight="600" fill="#4299e1">SOURCES (read-only)</text>
+    <rect x="50" y="45" width="180" height="52" rx="6" fill="#4299e1"/>
+    <text x="140" y="68" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">Claude Code logs</text>
+    <text x="140" y="85" font-size="10.5" fill="#e6f0fb" text-anchor="middle">~/.claude/projects/**/*.jsonl</text>
+
+    <rect x="50" y="107" width="180" height="52" rx="6" fill="#4299e1" opacity="0.88"/>
+    <text x="140" y="130" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">Other harnesses</text>
+    <text x="140" y="147" font-size="10.5" fill="#e6f0fb" text-anchor="middle">Codex · OpenCode · Copilot</text>
+
+    <rect x="50" y="169" width="180" height="52" rx="6" fill="#4299e1" opacity="0.76"/>
+    <text x="140" y="192" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">skill-map scan</text>
+    <text x="140" y="209" font-size="10.5" fill="#e6f0fb" text-anchor="middle">.skill-map/skill-map.db</text>
+
+    <rect x="50" y="231" width="180" height="52" rx="6" fill="#4299e1" opacity="0.64"/>
+    <text x="140" y="254" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">Rule + metric packs</text>
+    <text x="140" y="271" font-size="10.5" fill="#e6f0fb" text-anchor="middle">45 rules · 10 metrics (.md)</text>
+
+    <rect x="50" y="293" width="180" height="52" rx="6" fill="#4299e1" opacity="0.52"/>
+    <text x="140" y="316" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">Working tree</text>
+    <text x="140" y="333" font-size="10.5" fill="#e6f0fb" text-anchor="middle">git · gortex · ripgrep</text>
+
+    <!-- Processing (center, orange) -->
+    <text x="330" y="30" font-size="13" font-weight="600" fill="#ed8936">PROCESSING (in-process)</text>
+    <rect x="330" y="45" width="200" height="62" rx="6" fill="#ed8936"/>
+    <text x="430" y="70" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">parseAllLogs()</text>
+    <text x="430" y="88" font-size="10.5" fill="#fdf0e4" text-anchor="middle">findLogsDirs → sessions</text>
+
+    <rect x="330" y="121" width="200" height="62" rx="6" fill="#ed8936" opacity="0.88"/>
+    <text x="430" y="146" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">Analyzer (cached)</text>
+    <text x="430" y="164" font-size="10.5" fill="#fdf0e4" text-anchor="middle">lazy · reused across tools</text>
+
+    <rect x="330" y="197" width="200" height="62" rx="6" fill="#ed8936" opacity="0.76"/>
+    <text x="430" y="222" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">Detector registry</text>
+    <text x="430" y="240" font-size="10.5" fill="#fdf0e4" text-anchor="middle">per-rule error containment</text>
+
+    <rect x="330" y="273" width="200" height="62" rx="6" fill="#ed8936" opacity="0.64"/>
+    <text x="430" y="298" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">Formatters</text>
+    <text x="430" y="316" font-size="10.5" fill="#fdf0e4" text-anchor="middle">pure · preview slicing</text>
+
+    <!-- Safety gate (red) -->
+    <rect x="590" y="140" width="130" height="120" rx="8" fill="#e53e3e"/>
+    <text x="655" y="180" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="700">redactSecrets</text>
+    <text x="655" y="200" font-size="10.5" fill="#fde8e8" text-anchor="middle">last boundary</text>
+    <text x="655" y="216" font-size="10.5" fill="#fde8e8" text-anchor="middle">before the model</text>
+    <text x="655" y="238" font-size="10" fill="#fde8e8" text-anchor="middle">+ trust gate</text>
+
+    <!-- Output (right, green) -->
+    <text x="770" y="30" font-size="13" font-weight="600" fill="#48bb78">OUTPUT</text>
+    <rect x="770" y="140" width="110" height="120" rx="6" fill="#48bb78"/>
+    <text x="825" y="188" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">Claude Code</text>
+    <text x="825" y="206" font-size="10.5" fill="#e8f7ee" text-anchor="middle">MCP stdio</text>
+    <text x="825" y="224" font-size="10.5" fill="#e8f7ee" text-anchor="middle">/coach:*</text>
+
+    <!-- Arrows: sources -> processing -->
+    <path d="M230,71 L326,71" stroke="#718096" stroke-width="1.8" marker-end="url(#arrow)"/>
+    <path d="M230,133 L326,140" stroke="#718096" stroke-width="1.8" marker-end="url(#arrow)"/>
+    <path d="M230,195 L326,212" stroke="#718096" stroke-width="1.8" marker-end="url(#arrow)"/>
+    <path d="M230,257 L326,228" stroke="#718096" stroke-width="1.8" marker-end="url(#arrow)"/>
+    <path d="M230,319 L326,300" stroke="#718096" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+    <!-- processing -> gate -->
+    <path d="M530,76 L586,168" stroke="#718096" stroke-width="1.8" marker-end="url(#arrow)"/>
+    <path d="M530,152 L586,188" stroke="#718096" stroke-width="1.8" marker-end="url(#arrow)"/>
+    <path d="M530,228 L586,212" stroke="#718096" stroke-width="1.8" marker-end="url(#arrow)"/>
+    <path d="M530,304 L586,232" stroke="#718096" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+    <!-- gate -> output -->
+    <path d="M720,200 L766,200" stroke="#718096" stroke-width="2.4" marker-end="url(#arrow)"/>
+
+    <text x="450" y="392" font-size="11.5" fill="#718096" text-anchor="middle">
+      No network egress. Sources are opened read-only; session files are never written.
+    </text>
+    <text x="450" y="412" font-size="11.5" fill="#e53e3e" text-anchor="middle" font-weight="600">
+      Every byte reaching the model passes the redaction boundary first.
+    </text>
+  </svg>
+  </div>
+</section>
+
+<!-- ============================ 3. PROCESSING PIPELINE ============================ -->
+<section class="section">
+  <h2>3. Processing pipeline</h2>
+  <p>A tool call walks left to right. The analyzer is cached, so the expensive parse happens once per server lifetime rather than once per tool.</p>
+
+  <div class="scroll">
+  <svg viewBox="0 0 900 250" role="img" aria-label="Six stage processing pipeline from discovery to response">
+    <defs>
+      <marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0,0 L10,5 L0,10 z" fill="#718096"/>
+      </marker>
+    </defs>
+
+    <rect x="20" y="70" width="122" height="70" rx="7" fill="#4299e1"/>
+    <text x="81" y="98" font-size="11.5" fill="#fff" text-anchor="middle" font-weight="600">1 · Discover</text>
+    <text x="81" y="116" font-size="10" fill="#e6f0fb" text-anchor="middle">findLogsDirs()</text>
+
+    <rect x="163" y="70" width="122" height="70" rx="7" fill="#ed8936"/>
+    <text x="224" y="98" font-size="11.5" fill="#fff" text-anchor="middle" font-weight="600">2 · Parse</text>
+    <text x="224" y="116" font-size="10" fill="#fdf0e4" text-anchor="middle">JSONL → sessions</text>
+
+    <rect x="306" y="70" width="122" height="70" rx="7" fill="#ed8936" opacity="0.85"/>
+    <text x="367" y="98" font-size="11.5" fill="#fff" text-anchor="middle" font-weight="600">3 · Analyze</text>
+    <text x="367" y="116" font-size="10" fill="#fdf0e4" text-anchor="middle">metrics + rules</text>
+
+    <rect x="449" y="70" width="122" height="70" rx="7" fill="#9f7aea"/>
+    <text x="510" y="92" font-size="11.5" fill="#fff" text-anchor="middle" font-weight="600">4 · Detect</text>
+    <text x="510" y="110" font-size="10" fill="#f0e9fb" text-anchor="middle">DSL sandbox</text>
+    <text x="510" y="126" font-size="10" fill="#f0e9fb" text-anchor="middle">trust-gated</text>
+
+    <rect x="592" y="70" width="122" height="70" rx="7" fill="#e53e3e"/>
+    <text x="653" y="92" font-size="11.5" fill="#fff" text-anchor="middle" font-weight="600">5 · Redact</text>
+    <text x="653" y="110" font-size="10" fill="#fde8e8" text-anchor="middle">after slicing,</text>
+    <text x="653" y="126" font-size="10" fill="#fde8e8" text-anchor="middle">before egress</text>
+
+    <rect x="735" y="70" width="122" height="70" rx="7" fill="#48bb78"/>
+    <text x="796" y="98" font-size="11.5" fill="#fff" text-anchor="middle" font-weight="600">6 · Respond</text>
+    <text x="796" y="116" font-size="10" fill="#e8f7ee" text-anchor="middle">MCP result</text>
+
+    <path d="M142,105 L159,105" stroke="#718096" stroke-width="1.8" marker-end="url(#arrow2)"/>
+    <path d="M285,105 L302,105" stroke="#718096" stroke-width="1.8" marker-end="url(#arrow2)"/>
+    <path d="M428,105 L445,105" stroke="#718096" stroke-width="1.8" marker-end="url(#arrow2)"/>
+    <path d="M571,105 L588,105" stroke="#718096" stroke-width="1.8" marker-end="url(#arrow2)"/>
+    <path d="M714,105 L731,105" stroke="#718096" stroke-width="1.8" marker-end="url(#arrow2)"/>
+
+    <path d="M367,150 L367,178 L224,178 L224,146" stroke="#48bb78" stroke-width="1.6" stroke-dasharray="4 3" fill="none" marker-end="url(#arrow2)"/>
+    <text x="296" y="196" font-size="10.5" fill="#48bb78" text-anchor="middle">analyzer cached — parse once, reuse across all 18 tools</text>
+
+    <text x="653" y="42" font-size="10.5" fill="#e53e3e" text-anchor="middle" font-weight="600">order matters</text>
+    <text x="653" y="222" font-size="10" fill="#718096" text-anchor="middle">previews are sliced to 120/200 chars BEFORE</text>
+    <text x="653" y="236" font-size="10" fill="#718096" text-anchor="middle">redaction — so mid-token cuts must still mask</text>
+  </svg>
+  </div>
+
+  <div class="note">
+    <strong>Why stage 5 sits where it does.</strong> Formatters truncate transcripts to short previews before redaction runs,
+    which can cut a credential in half. The redactor's provider-prefix minimums are therefore deliberately shorter than real
+    token lengths, so a fragment like <code>ghp_016C7e2f</code> is still masked. Pinned by a regression corpus in
+    <code>test/redact-secrets.test.ts</code>.
+  </div>
+</section>
+
+<!-- ============================ 4. SYSTEM ARCHITECTURE ============================ -->
+<section class="section">
+  <h2>4. System architecture</h2>
+  <p>Five layers. The plugin runtime is pure Node with two dependencies; the optimizer is a separate Python tool the runtime never imports.</p>
+
+  <div class="layer">
+    <div class="layer-name">Data layer <span>read-only inputs</span></div>
+    <div class="chips">
+      <span class="chip data">~/.claude/projects/**/*.jsonl</span>
+      <span class="chip data">Codex · OpenCode · Copilot logs</span>
+      <span class="chip data">.skill-map/skill-map.db</span>
+      <span class="chip data">core/rules/*.md (45)</span>
+      <span class="chip data">core/metrics/*.md (10)</span>
+    </div>
+  </div>
+
+  <div class="layer">
+    <div class="layer-name">Analytics core <span>core/ — vendored, MIT</span></div>
+    <div class="chips">
+      <span class="chip processing">parsers</span>
+      <span class="chip processing">analyzers</span>
+      <span class="chip processing">detector-registry.ts</span>
+      <span class="chip processing">formatters.ts</span>
+      <span class="chip danger">redact-secrets.ts</span>
+      <span class="chip danger">rule-trust.ts</span>
+      <span class="chip processing">dsl/safe-regex.ts</span>
+    </div>
+  </div>
+
+  <div class="layer">
+    <div class="layer-name">Service layer <span>mcp/ — the integration</span></div>
+    <div class="chips">
+      <span class="chip processing">server.ts (stdio)</span>
+      <span class="chip processing">tool-defs.ts — 17 tools</span>
+      <span class="chip processing">analyzer-cache.ts</span>
+      <span class="chip danger">trust.ts · trust-init.ts</span>
+      <span class="chip success">dist/server.mjs (committed)</span>
+    </div>
+  </div>
+
+  <div class="layer">
+    <div class="layer-name">Surface <span>what a user touches</span></div>
+    <div class="chips">
+      <span class="chip success">/coach:summary</span>
+      <span class="chip success">improve</span>
+      <span class="chip success">compare</span>
+      <span class="chip success">flow</span>
+      <span class="chip success">map</span>
+      <span class="chip success">remember</span>
+      <span class="chip success">review</span>
+      <span class="chip success">impact</span>
+      <span class="chip success">hooks/hooks.json (rtk)</span>
+      <span class="chip ai">skills/architecture-diagram-creator</span>
+    </div>
+  </div>
+
+  <div class="layer">
+    <div class="layer-name">Dev-time only <span>optimizer/ — never loaded at runtime</span></div>
+    <div class="chips">
+      <span class="chip ai">GEPA engine (gepa==0.1.4)</span>
+      <span class="chip ai">adapter.py</span>
+      <span class="chip processing">rubric.py — 6 checks</span>
+      <span class="chip danger">sandbox.py — write boundary</span>
+      <span class="chip danger">budget.py — cost ceilings</span>
+      <span class="chip processing">context.py — provider chain</span>
+    </div>
+  </div>
+
+  <h3>External integrations</h3>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Integration</th><th>Role</th><th>Absent →</th></tr></thead>
+    <tbody>
+      <tr><td><code>skill-map</code></td><td>config graph: every skill/command/agent with token weight and issues</td><td>map tools answer with setup guidance</td></tr>
+      <tr><td><code>agentmemory</code></td><td>MCP server for cross-session memory (<code>/coach:remember</code>)</td><td>server shows disconnected</td></tr>
+      <tr><td><code>code-review-graph</code></td><td>tree-sitter blast radius for <code>/coach:review</code></td><td>command prints setup steps</td></tr>
+      <tr><td><code>gortex</code></td><td>symbol graph for <code>/coach:impact</code>; first retrieval provider</td><td>chain falls through</td></tr>
+      <tr><td><code>rtk</code></td><td>PreToolUse hook filtering Bash output</td><td>hook is a pass-through (fail-open)</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="note">
+    <strong>Every integration degrades rather than breaks.</strong> Each is probed at use time; a missing tool produces
+    setup guidance or a weaker result, never an error. The optimizer's retrieval chain
+    (gortex → code-review-graph → ripgrep → git grep) ends in something that exists in any git repo, which is why
+    it deliberately does not bind to the IDE's private <code>@codebase</code> index.
+  </div>
+</section>
+
+<!-- ============================ 5. FEATURES ============================ -->
+<section class="section">
+  <h2>5. Features</h2>
+
+  <h3>Functional</h3>
+  <div class="grid">
+    <div class="card">
+      <h4>Session coaching</h4>
+      <p>Summaries, anti-patterns, prioritized recommendations, tool comparison, and flow/deep-work analysis over 90 days by default.</p>
+    </div>
+    <div class="card">
+      <h4>Harness map</h4>
+      <p>Graded 0–100 health score joining skill-map's config graph with transcript analytics: skill ROI, dead weight, unmapped usage.</p>
+    </div>
+    <div class="card ai">
+      <h4>Codebase intelligence</h4>
+      <p>Blast-radius review and symbol-level impact analysis, reading the affected slice instead of the whole repo.</p>
+    </div>
+    <div class="card ai">
+      <h4>Self-optimizing prompts</h4>
+      <p>GEPA evolves the plugin's own command prompts against a scored task suite; a human reviews the diff before it lands.</p>
+    </div>
+  </div>
+
+  <h3>Non-functional</h3>
+  <div class="grid">
+    <div class="card danger">
+      <h4>Privacy</h4>
+      <p>Local-only, read-only, zero telemetry. Redaction is the last boundary before any model call.</p>
+    </div>
+    <div class="card danger">
+      <h4>Fail-closed security</h4>
+      <p>Rule packs need explicit sha256 trust approval; a failing rule is contained rather than sinking every analysis tool.</p>
+    </div>
+    <div class="card success">
+      <h4>Zero-install runtime</h4>
+      <p>The esbuild bundle and rule assets are committed — a fresh clone runs with only <code>node</code> ≥ 18.</p>
+    </div>
+    <div class="card success">
+      <h4>Tested boundaries</h4>
+      <p>307 tests: redaction corpus, DSL sandbox, trust lifecycle, 28 adversarial sandbox cases, and a real GEPA loop.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 6. DEPLOYMENT ============================ -->
+<section class="section">
+  <h2>6. Deployment</h2>
+
+  <div class="scroll">
+  <svg viewBox="0 0 900 200" role="img" aria-label="Deployment model from install to running plugin">
+    <defs>
+      <marker id="arrow3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0,0 L10,5 L0,10 z" fill="#718096"/>
+      </marker>
+    </defs>
+    <rect x="30" y="60" width="170" height="66" rx="7" fill="#4299e1"/>
+    <text x="115" y="88" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">/plugin install</text>
+    <text x="115" y="106" font-size="10" fill="#e6f0fb" text-anchor="middle">from GitHub or --plugin-dir</text>
+
+    <rect x="245" y="60" width="170" height="66" rx="7" fill="#ed8936"/>
+    <text x="330" y="88" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">.mcp.json</text>
+    <text x="330" y="106" font-size="10" fill="#fdf0e4" text-anchor="middle">registers coach + agentmemory</text>
+
+    <rect x="460" y="60" width="170" height="66" rx="7" fill="#9f7aea"/>
+    <text x="545" y="82" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">node dist/server.mjs</text>
+    <text x="545" y="100" font-size="10" fill="#f0e9fb" text-anchor="middle">stdio · trust-init first</text>
+    <text x="545" y="116" font-size="10" fill="#f0e9fb" text-anchor="middle">import in server.ts</text>
+
+    <rect x="675" y="60" width="195" height="66" rx="7" fill="#48bb78"/>
+    <text x="772" y="88" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">18 tools · 8 commands</text>
+    <text x="772" y="106" font-size="10" fill="#e8f7ee" text-anchor="middle">verify with /mcp</text>
+
+    <path d="M200,93 L241,93" stroke="#718096" stroke-width="1.8" marker-end="url(#arrow3)"/>
+    <path d="M415,93 L456,93" stroke="#718096" stroke-width="1.8" marker-end="url(#arrow3)"/>
+    <path d="M630,93 L671,93" stroke="#718096" stroke-width="1.8" marker-end="url(#arrow3)"/>
+
+    <text x="450" y="165" font-size="11" fill="#718096" text-anchor="middle">
+      No npm install required at install time — the bundle and rule assets are committed.
+    </text>
+    <text x="450" y="184" font-size="11" fill="#718096" text-anchor="middle">
+      Node ≥ 18 is the only prerequisite. Python (≥ 3.10) is needed only to run the optimizer.
+    </text>
+  </svg>
+  </div>
+
+  <h3>Workflows</h3>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Task</th><th>Command</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td>Install</td><td><code>/plugin marketplace add … &amp; /plugin install</code></td><td>or <code>claude --plugin-dir .</code> for local dev</td></tr>
+      <tr><td>Rebuild after <code>mcp/**</code> changes</td><td><code>npm run build</code></td><td>emits <code>mcp/dist/server.mjs</code> + assets; output is committed</td></tr>
+      <tr><td>Test</td><td><code>npm test</code></td><td>174 vitest across 12 files</td></tr>
+      <tr><td>Typecheck</td><td><code>npm run typecheck</code></td><td><code>tsc --noEmit</code>, clean</td></tr>
+      <tr><td>Re-sync vendored core</td><td><code>scripts/sync-upstream.sh</code></td><td>re-applies <code>patches/*.patch</code>; weekly CI opens a PR</td></tr>
+      <tr><td>Optimize prompts</td><td><code>./scripts/optimizer.sh optimize</code></td><td>writes to <code>optimizer/runs/</code> only; <code>apply</code> is a separate gated command</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>Provenance</h3>
+  <p>
+    The analytics core is vendored from
+    <a href="https://github.com/microsoft/ai-engineering-coach">microsoft/ai-engineering-coach</a> (MIT) with five
+    local patches recorded in <code>VENDOR.md</code> — including the hardened redactor and per-rule error containment.
+    The architecture skill is vendored from
+    <a href="https://github.com/mhattingpete/claude-skills-marketplace">mhattingpete/claude-skills-marketplace</a> (Apache-2.0).
+    Not affiliated with Microsoft.
+  </p>
+</section>
+
+<footer>
+  Generated with the <code>architecture-diagram-creator</code> skill vendored in this repository.
+  Figures reflect the tree at the top of the merged PR stack (#1–#10).
+</footer>
+
+</body>
+</html>

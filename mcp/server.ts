@@ -1,3 +1,6 @@
+// Keep this first: installs the fail-closed rule trust gate before any import
+// chain reaches core/detector-registry's loadPersonalRules() side effect.
+import './trust-init.js';
 import { Server } from '@modelcontextprotocol/sdk/server/index.js';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
 import {
@@ -31,7 +34,7 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
       getAnalyzer(); // warm the cache
       return { content: [{ type: 'text', text: 'Reloaded session logs.' }] };
     }
-    const text = runTool(getAnalyzer(), name, input);
+    const text = await runTool(getAnalyzer(), name, input);
     return { content: [{ type: 'text', text }] };
   } catch (err) {
     return {

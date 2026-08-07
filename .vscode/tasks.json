@@ -1,0 +1,87 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "optimizer: setup",
+      "type": "shell",
+      "command": "./scripts/optimizer.sh setup",
+      "problemMatcher": [],
+      "detail": "Create optimizer/.venv and install the pinned gepa release."
+    },
+    {
+      "label": "optimizer: doctor",
+      "type": "shell",
+      "command": "./scripts/optimizer.sh doctor",
+      "problemMatcher": [],
+      "detail": "Show gepa version, write allowlist, retrieval provider, git state, prices."
+    },
+    {
+      "label": "optimizer: estimate cost",
+      "type": "shell",
+      "command": "./scripts/optimizer.sh estimate --max-metric-calls ${input:metricCalls}",
+      "problemMatcher": [],
+      "detail": "Worst-case spend for a run. Calls no model."
+    },
+    {
+      "label": "optimizer: dry run (free)",
+      "type": "shell",
+      "command": "./scripts/optimizer.sh optimize --dry-run --max-metric-calls 20",
+      "problemMatcher": [],
+      "detail": "Exercise the whole pipeline with a deterministic offline model."
+    },
+    {
+      "label": "optimizer: optimize (SPENDS MONEY)",
+      "type": "shell",
+      "command": "./scripts/optimizer.sh optimize --max-metric-calls ${input:metricCalls} --max-cost ${input:maxCost}",
+      "problemMatcher": [],
+      "detail": "Live run. Writes only into optimizer/runs/; never touches tracked files.",
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      "label": "optimizer: review diff",
+      "type": "shell",
+      "command": "./scripts/optimizer.sh diff",
+      "problemMatcher": [],
+      "detail": "Unified diff of the latest run's proposal against the committed prompts."
+    },
+    {
+      "label": "optimizer: apply latest run",
+      "type": "shell",
+      "command": "./scripts/optimizer.sh apply --yes",
+      "problemMatcher": [],
+      "detail": "Write the proposal into commands/. Refuses on a dirty tree or a changed target.",
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      "label": "optimizer: rollback",
+      "type": "shell",
+      "command": "./scripts/optimizer.sh rollback",
+      "problemMatcher": [],
+      "detail": "Restore the backup taken during the last apply."
+    },
+    {
+      "label": "optimizer: test",
+      "type": "shell",
+      "command": "./scripts/optimizer.sh test",
+      "group": "test",
+      "problemMatcher": [],
+      "detail": "Run the optimizer's pytest suite (offline)."
+    }
+  ],
+  "inputs": [
+    {
+      "id": "metricCalls",
+      "type": "pickString",
+      "description": "Metric-call ceiling (the dominant cost term)",
+      "options": ["20", "40", "60", "120"],
+      "default": "40"
+    },
+    {
+      "id": "maxCost",
+      "type": "pickString",
+      "description": "Hard USD ceiling for this run",
+      "options": ["1", "5", "10"],
+      "default": "5"
+    }
+  ]
+}
