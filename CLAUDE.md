@@ -1,0 +1,68 @@
+<!-- code-review-graph MCP tools -->
+## MCP Tools: code-review-graph
+
+**IMPORTANT: This project has a knowledge graph. ALWAYS use the
+code-review-graph MCP tools BEFORE using Grep/Glob/Read to explore
+the codebase.** The graph is faster, cheaper (fewer tokens), and gives
+you structural context (callers, dependents, test coverage) that file
+scanning cannot.
+
+### When to use graph tools FIRST
+
+- **Exploring code**: `semantic_search_nodes_tool` or `query_graph_tool` instead of Grep
+- **Understanding impact**: `get_impact_radius_tool` instead of manually tracing imports
+- **Code review**: `detect_changes_tool` + `get_review_context_tool` instead of reading entire files
+- **Finding relationships**: `query_graph_tool` with callers_of/callees_of/imports_of/tests_for
+- **Architecture questions**: `get_architecture_overview_tool` + `list_communities_tool`
+
+Fall back to Grep/Glob/Read **only** when the graph doesn't cover what you need.
+
+### Key Tools
+
+| Tool | Use when |
+| ------ | ---------- |
+| `detect_changes_tool` | Reviewing code changes — gives risk-scored analysis |
+| `get_review_context_tool` | Need source snippets for review — token-efficient |
+| `get_impact_radius_tool` | Understanding blast radius of a change |
+| `get_affected_flows_tool` | Finding which execution paths are impacted |
+| `query_graph_tool` | Tracing callers, callees, imports, tests, dependencies |
+| `semantic_search_nodes_tool` | Finding functions/classes by name or keyword |
+| `get_architecture_overview_tool` | Understanding high-level codebase structure |
+| `refactor_tool` | Planning renames, finding dead code |
+
+### Workflow
+
+1. The graph auto-updates on file changes (via hooks).
+2. Use `detect_changes_tool` for code review.
+3. Use `get_affected_flows_tool` to understand impact.
+4. Use `query_graph_tool` pattern="tests_for" to check coverage.
+
+<!-- gortex:communities:start -->
+<!-- gortex:skills:start -->
+## Community Skills
+
+| Area | Description | Skill |
+|------|-------------|-------|
+| Core 5 Dirs | 704 symbols | `/gortex-core-5-dirs` |
+| Core 2 Dirs Join | 345 symbols | `/gortex-core-2-dirs-join` |
+| Core 3 Dirs Trim | 317 symbols | `/gortex-core-3-dirs-trim` |
+| Core 3 Dirs Parsealllogsasyncdetailed | 293 symbols | `/gortex-core-3-dirs-parsealllogsasyncdetailed` |
+| Core 2 Dirs Reduce | 254 symbols | `/gortex-core-2-dirs-reduce` |
+| Core 3 Dirs Push | 191 symbols | `/gortex-core-3-dirs-push` |
+| Core 2 Dirs Isarray | 139 symbols | `/gortex-core-2-dirs-isarray` |
+| Core 2 Dirs Getaicredits | 130 symbols | `/gortex-core-2-dirs-getaicredits` |
+| Dsl 1 Dirs Tonum | 126 symbols | `/gortex-dsl-1-dirs-tonum` |
+| Core 2 Dirs Warncore | 110 symbols | `/gortex-core-2-dirs-warncore` |
+| Core 3 Dirs Getrulelayerinfo | 95 symbols | `/gortex-core-3-dirs-getrulelayerinfo` |
+| Dsl 1 Dirs Parseprimary | 94 symbols | `/gortex-dsl-1-dirs-parseprimary` |
+| Core 1 Dirs Str | 94 symbols | `/gortex-core-1-dirs-str` |
+| Core 2 Dirs Attributesessionlevel | 86 symbols | `/gortex-core-2-dirs-attributesessionlevel` |
+| Core Stringvalue | 82 symbols | `/gortex-core-stringvalue` |
+| Core 2 Dirs Getaicreditburndown | 80 symbols | `/gortex-core-2-dirs-getaicreditburndown` |
+| Core 1 Dirs Add | 78 symbols | `/gortex-core-1-dirs-add` |
+| Core Parseopencodesession | 76 symbols | `/gortex-core-parseopencodesession` |
+| Core 2 Dirs Getrecommendations | 73 symbols | `/gortex-core-2-dirs-getrecommendations` |
+| Dsl Lex | 71 symbols | `/gortex-dsl-lex` |
+<!-- gortex:skills:end -->
+
+<!-- gortex:communities:end -->

@@ -1,0 +1,46 @@
+{
+  "_comment": [
+    "Retrieval providers, tried top to bottom; the first one that probes clean",
+    "answers every query. Command lines live here rather than in code because",
+    "external CLIs change flags between releases: adapting is a reviewed config",
+    "edit, and a stale template degrades to the next provider instead of failing",
+    "the run. Set \"enabled\": false to pin retrieval to a specific provider —",
+    "useful when comparing two runs, since provider changes move scores.",
+    "{query} and {limit} are substituted per-argument; no shell is involved."
+  ],
+  "providers": {
+    "gortex": {
+      "enabled": true,
+      "binary": "gortex",
+      "argv": ["search", "{query}", "--format", "grep", "--limit", "{limit}"],
+      "probe": ["--version"]
+    },
+    "code-review-graph": {
+      "enabled": true,
+      "binary": "code-review-graph",
+      "argv": ["query", "{query}", "--format", "grep", "--limit", "{limit}"],
+      "probe": ["--version"]
+    },
+    "ripgrep": {
+      "enabled": true,
+      "binary": "rg",
+      "argv": [
+        "--line-number",
+        "--no-heading",
+        "--max-count",
+        "3",
+        "--max-columns",
+        "300",
+        "-i",
+        "{query}"
+      ],
+      "probe": ["--version"]
+    },
+    "git-grep": {
+      "enabled": true,
+      "binary": "git",
+      "argv": ["grep", "-n", "-I", "-i", "-e", "{query}"],
+      "probe": ["--version"]
+    }
+  }
+}

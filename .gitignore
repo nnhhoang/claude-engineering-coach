@@ -4,3 +4,16 @@ coverage/
 .DS_Store
 .superpowers/
 # NOTE: mcp/dist/server.mjs is intentionally committed (runtime artifact)
+
+# Prompt optimizer (optimizer/). Run output MUST be ignored: `apply` refuses on
+# a dirty working tree, so a run that dirtied the tree would block the very
+# apply it exists to produce.
+optimizer/.venv/
+optimizer/runs/
+optimizer/DISABLED
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Added by code-review-graph
+.code-review-graph/

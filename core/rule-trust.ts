@@ -28,10 +28,12 @@
 import { createHash } from 'crypto';
 import * as path from 'path';
 
-/** Minimum surface of `vscode.Memento` that we need. */
+/** Minimum surface of `vscode.Memento` that we need. (`PromiseLike` is what
+ *  vscode's `Thenable` alias resolves to; the global name only exists inside
+ *  an extension host, which this headless port does not have.) */
 export interface TrustMemento {
   get<T>(key: string, defaultValue: T): T;
-  update(key: string, value: unknown): Thenable<void> | Promise<void>;
+  update(key: string, value: unknown): PromiseLike<void>;
 }
 
 export interface ApprovedEntry {

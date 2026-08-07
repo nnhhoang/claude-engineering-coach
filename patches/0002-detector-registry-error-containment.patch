@@ -1,0 +1,68 @@
+diff --git a/core/detector-registry.ts b/core/detector-registry.ts
+index e783f43..ddad987 100644
+--- a/core/detector-registry.ts
++++ b/core/detector-registry.ts
+@@ -10,6 +10,7 @@ import { registerAllBuiltinRules, loadPersonalRules, registerAllBuiltinMetrics }
+ import { fillTemplate } from './rule-parser';
+ import { parsePipeline, executePipeline, checkPipelineTrigger, resolveInheritance } from './rule-pipeline';
+ import { isoWeek } from './helpers';
++import { warnCore } from './log';
+ 
+ registerAllBuiltinRules();
+ registerAllBuiltinMetrics();
+@@ -233,8 +234,18 @@ function buildRegistry(): DetectorDefinition[] {
+   const registry: DetectorDefinition[] = [];
+ 
+   for (const rawRule of rules) {
+-    const rule = resolveInheritance(rawRule);
+-    const pipeline = parsePipeline(rule);
++    // A single malformed or hostile rule (bad DSL, parse error mid-execution)
++    // must degrade to "this rule doesn't run", never sink every detector --
++    // an unguarded throw here would surface as an error on ALL analysis calls.
++    let rule: DetectionRule;
++    let pipeline: ReturnType<typeof parsePipeline>;
++    try {
++      rule = resolveInheritance(rawRule);
++      pipeline = parsePipeline(rule);
++    } catch (e) {
++      warnCore('DetectorRegistry', `Skipping rule '${rawRule.id}': ${e instanceof Error ? e.message : e}`);
++      continue;
++    }
+ 
+     registry.push({
+       name: rule.name,
+@@ -242,9 +253,14 @@ function buildRegistry(): DetectorDefinition[] {
+       requiresIdeContext: rule.requiresIdeContext,
+       rule,
+       run: (ctx) => {
+-        const emission = executePipeline(pipeline, rule, ctx);
+-        if (!checkPipelineTrigger(pipeline, emission, rule)) return null;
+-        return emissionToAntiPattern(emission, rule);
++        try {
++          const emission = executePipeline(pipeline, rule, ctx);
++          if (!checkPipelineTrigger(pipeline, emission, rule)) return null;
++          return emissionToAntiPattern(emission, rule);
++        } catch (e) {
++          warnCore('DetectorRegistry', `Rule '${rule.id}' failed to execute: ${e instanceof Error ? e.message : e}`);
++          return null;
++        }
+       },
+     });
+   }
+@@ -284,9 +300,13 @@ export function runEmitters(reqs: SessionRequest[], sessions: Session[], skipIde
+   const results = new Map<string, DetectorEmission>();
+   for (const rawRule of rules) {
+     if (skipIdeDetectors && rawRule.requiresIdeContext) continue;
+-    const rule = resolveInheritance(rawRule);
+-    const pipeline = parsePipeline(rule);
+-    results.set(rule.id, executePipeline(pipeline, rule, { reqs, sessions, skipIdeDetectors }));
++    try {
++      const rule = resolveInheritance(rawRule);
++      const pipeline = parsePipeline(rule);
++      results.set(rule.id, executePipeline(pipeline, rule, { reqs, sessions, skipIdeDetectors }));
++    } catch (e) {
++      warnCore('DetectorRegistry', `Rule '${rawRule.id}' failed to emit: ${e instanceof Error ? e.message : e}`);
++    }
+   }
+   return results;
+ }

@@ -10,3 +10,13 @@ project by Microsoft Corporation:
 Vendored files live under core/ and retain their original MIT license headers.
 
 This project is NOT affiliated with, sponsored by, or endorsed by Microsoft.
+
+This product also bundles the "architecture-diagram-creator" skill from the
+claude-skills-marketplace project (GitHub user mhattingpete):
+
+  https://github.com/mhattingpete/claude-skills-marketplace
+  Licensed under the Apache License, Version 2.0
+  (http://www.apache.org/licenses/LICENSE-2.0).
+
+Vendored files live under skills/architecture-diagram-creator/ and are
+copied verbatim; see VENDOR.md for the exact upstream commit.

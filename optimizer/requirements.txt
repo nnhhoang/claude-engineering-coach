@@ -1,0 +1,14 @@
+# Pinned exactly. The GEPAAdapter protocol is the load-bearing surface between
+# this integration and GEPA; a floating version would let an upstream signature
+# change land silently in someone else's run. `coach-gepa doctor` compares the
+# installed version to GEPA_PIN in coach_gepa/__init__.py and warns on drift.
+#
+# gepa itself has no required runtime dependencies (litellm is optional and only
+# needed for `--task-model` strings that are not Anthropic models; the Anthropic
+# path here uses urllib from the standard library). Keeping this set at one
+# package is a security property: this tool handles an API key and sends source
+# code to a model provider.
+gepa==0.1.4
+
+# Test-only.
+pytest==9.1.1

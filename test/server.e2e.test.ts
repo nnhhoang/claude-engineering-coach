@@ -24,12 +24,16 @@ describe('coach MCP server (e2e, empty HOME)', () => {
   let client: Client;
   beforeAll(async () => { ({ client } = await connect()); });
 
-  it('lists 13 tools including coach_summary and coach_reload', async () => {
+  it('lists 18 tools including coach_summary, coach_map, coach_trust and coach_reload', async () => {
     const { tools } = await client.listTools();
     const names = tools.map(t => t.name);
     expect(names).toContain('coach_summary');
+    expect(names).toContain('coach_map');
+    expect(names).toContain('coach_skillRoi');
+    expect(names).toContain('coach_harnessHealth');
+    expect(names).toContain('coach_trust');
     expect(names).toContain('coach_reload');
-    expect(names.length).toBe(13);
+    expect(names.length).toBe(18);
   });
 
   it('coach_summary returns text content that parses as JSON', async () => {

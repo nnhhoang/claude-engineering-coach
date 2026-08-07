@@ -1,0 +1,28 @@
+diff --git a/core/dsl/safe-regex.ts b/core/dsl/safe-regex.ts
+index 18e7d99..e88806c 100644
+--- a/core/dsl/safe-regex.ts
++++ b/core/dsl/safe-regex.ts
+@@ -224,10 +224,20 @@ function firstToken(branch: string): FirstToken {
+ 
+ function tokensOverlap(a: FirstToken, b: FirstToken): boolean {
+   if (!a || !b) return false;
+-  if (!a.set && !b.set) return a.literal.startsWith(b.literal) || b.literal.startsWith(a.literal);
++  // strictNullChecks is off in this build, which leaves null in the union
++  // after the guard above and defeats discriminant narrowing on `.set`.
++  // Do not rely on narrowing at all: `.set` exists on both non-null members,
++  // and every `.literal` / `.source` access goes through an explicit cast.
++  type LitToken = Extract<FirstToken, { set: false }>;
++  type SetToken = Extract<FirstToken, { set: true }>;
+   if (a.set && b.set) return true;
+-  const set = a.set ? a : (b as Extract<FirstToken, { set: true }>);
+-  const literal = a.set ? (b as Extract<FirstToken, { set: false }>) : a;
++  if (!a.set && !b.set) {
++    const al = (a as LitToken).literal;
++    const bl = (b as LitToken).literal;
++    return al.startsWith(bl) || bl.startsWith(al);
++  }
++  const set = (a.set ? a : b) as SetToken;
++  const literal = (a.set ? b : a) as LitToken;
+   return setMatchesChar(set.source, literal.literal[0]);
+ }
+ 

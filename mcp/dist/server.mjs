@@ -38,6 +38,1120 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
   mod
 ));
 
+// node_modules/leo-profanity/dictionary/default.json
+var require_default = __commonJS({
+  "node_modules/leo-profanity/dictionary/default.json"(exports, module) {
+    module.exports = [
+      "2g1c",
+      "acrotomophilia",
+      "anal",
+      "anilingus",
+      "anus",
+      "apeshit",
+      "arsehole",
+      "ass",
+      "asshole",
+      "assmunch",
+      "autoerotic",
+      "babeland",
+      "bangbros",
+      "bareback",
+      "barenaked",
+      "bastard",
+      "bastardo",
+      "bastinado",
+      "bbw",
+      "bdsm",
+      "beaner",
+      "beaners",
+      "bestiality",
+      "bimbos",
+      "birdlock",
+      "bitch",
+      "bitches",
+      "blowjob",
+      "blumpkin",
+      "bollocks",
+      "bondage",
+      "boner",
+      "boob",
+      "boobs",
+      "bukkake",
+      "bulldyke",
+      "bullshit",
+      "bunghole",
+      "busty",
+      "butt",
+      "buttcheeks",
+      "butthole",
+      "camgirl",
+      "camslut",
+      "camwhore",
+      "carpetmuncher",
+      "circlejerk",
+      "clit",
+      "clitoris",
+      "clusterfuck",
+      "cock",
+      "cocks",
+      "coprolagnia",
+      "coprophilia",
+      "cornhole",
+      "coon",
+      "coons",
+      "creampie",
+      "cum",
+      "cumming",
+      "cunnilingus",
+      "cunt",
+      "darkie",
+      "daterape",
+      "deepthroat",
+      "dendrophilia",
+      "dick",
+      "dildo",
+      "dingleberry",
+      "dingleberries",
+      "doggiestyle",
+      "doggystyle",
+      "dolcett",
+      "domination",
+      "dominatrix",
+      "dommes",
+      "dvda",
+      "ecchi",
+      "ejaculation",
+      "erotic",
+      "erotism",
+      "escort",
+      "eunuch",
+      "faggot",
+      "fecal",
+      "felch",
+      "fellatio",
+      "feltch",
+      "femdom",
+      "figging",
+      "fingerbang",
+      "fingering",
+      "fisting",
+      "footjob",
+      "frotting",
+      "fuck",
+      "fucked",
+      "fuckin",
+      "fucking",
+      "fucktards",
+      "fudgepacker",
+      "futanari",
+      "genitals",
+      "goatcx",
+      "goatse",
+      "gokkun",
+      "goodpoop",
+      "goregasm",
+      "grope",
+      "g-spot",
+      "guro",
+      "handjob",
+      "hardcore",
+      "hentai",
+      "homoerotic",
+      "honkey",
+      "hooker",
+      "humping",
+      "incest",
+      "intercourse",
+      "jailbait",
+      "jigaboo",
+      "jiggaboo",
+      "jiggerboo",
+      "jizz",
+      "juggs",
+      "kike",
+      "kinbaku",
+      "kinkster",
+      "kinky",
+      "knobbing",
+      "lolita",
+      "lovemaking",
+      "masturbate",
+      "milf",
+      "motherfucker",
+      "muffdiving",
+      "nambla",
+      "nawashi",
+      "negro",
+      "neonazi",
+      "nigga",
+      "nigger",
+      "nimphomania",
+      "nipple",
+      "nipples",
+      "nude",
+      "nudity",
+      "nympho",
+      "nymphomania",
+      "octopussy",
+      "omorashi",
+      "orgasm",
+      "orgy",
+      "paedophile",
+      "paki",
+      "panties",
+      "panty",
+      "pedobear",
+      "pedophile",
+      "pegging",
+      "penis",
+      "pissing",
+      "pisspig",
+      "playboy",
+      "ponyplay",
+      "poof",
+      "poon",
+      "poontang",
+      "punany",
+      "poopchute",
+      "porn",
+      "porno",
+      "pornography",
+      "pthc",
+      "pubes",
+      "pussy",
+      "queaf",
+      "queef",
+      "quim",
+      "raghead",
+      "rape",
+      "raping",
+      "rapist",
+      "rectum",
+      "rimjob",
+      "rimming",
+      "sadism",
+      "santorum",
+      "scat",
+      "schlong",
+      "scissoring",
+      "semen",
+      "sex",
+      "sexo",
+      "sexy",
+      "shemale",
+      "shibari",
+      "shit",
+      "shitblimp",
+      "shitty",
+      "shota",
+      "shrimping",
+      "skeet",
+      "slanteye",
+      "slut",
+      "s&m",
+      "smut",
+      "snatch",
+      "snowballing",
+      "sodomize",
+      "sodomy",
+      "spic",
+      "splooge",
+      "spooge",
+      "spunk",
+      "strapon",
+      "strappado",
+      "suck",
+      "sucks",
+      "swastika",
+      "swinger",
+      "threesome",
+      "throating",
+      "tit",
+      "tits",
+      "titties",
+      "titty",
+      "topless",
+      "tosser",
+      "towelhead",
+      "tranny",
+      "tribadism",
+      "tubgirl",
+      "tushy",
+      "twat",
+      "twink",
+      "twinkie",
+      "undressing",
+      "upskirt",
+      "urophilia",
+      "vagina",
+      "vibrator",
+      "vorarephilia",
+      "voyeur",
+      "vulva",
+      "wank",
+      "wetback",
+      "xx",
+      "xxx",
+      "yaoi",
+      "yiffy",
+      "zoophilia"
+    ];
+  }
+});
+
+// node_modules/french-badwords-list/dist/object.js
+var require_object = __commonJS({
+  "node_modules/french-badwords-list/dist/object.js"(exports, module) {
+    module.exports = { "!mb3c!l3": 1, "!mbec!l3": 1, "!mb\xE9c!l3": 1, "!mbec!le": 1, "!mb\xE9c!le": 1, "@brut!": 1, "@brut1": 1, "@bruti": 1, "@nd0u!ll3": 1, "@nd0u!lle": 1, "@nd0u1ll3": 1, "@nd0u1lle": 1, "@nd0uill3": 1, "@nd0uille": 1, "@ndou!ll3": 1, "@ndou!lle": 1, "@ndou1ll3": 1, "@ndou1lle": 1, "@ndouill3": 1, "@ndouille": 1, "@v0rt0n": 1, "@vorton": 1, "1mb3c1l3": 1, "1mbec1l3": 1, "1mb\xE9c1l3": 1, "1mbec1le": 1, "1mb\xE9c1le": 1, "35p!ng0!n": 1, "35p!ngo!n": 1, "35p1ng01n": 1, "35p1ngo1n": 1, "35ping0in": 1, "35pingoin": 1, "3mm@nch3": 1, "3mm@nche": 1, "3mm@nch\xE9": 1, "3mm3rd3r": 1, "3mm3rd3u53": 1, "3mm3rd3ur": 1, "3mm3rd3us3": 1, "3mmanch3": 1, "3mmanche": 1, "3mmanch\xE9": 1, "3mp@f3": 1, "3mp@fe": 1, "3mp@f\xE9": 1, "3mp@p@0ut3": 1, "3mp@p@0ute": 1, "3mp@p@0ut\xE9": 1, "3mp@p@out3": 1, "3mp@p@oute": 1, "3mp@p@out\xE9": 1, "3mpaf3": 1, "3mpafe": 1, "3mpaf\xE9": 1, "3mpapa0ut3": 1, "3mpapa0ute": 1, "3mpapa0ut\xE9": 1, "3mpapaout3": 1, "3mpapaoute": 1, "3mpapaout\xE9": 1, "3ncul3": 1, "3ncul3r": 1, "3ncul3ur": 1, "3ncule": 1, "3ncul\xE9": 1, "3nf0!r3": 1, "3nf0!re": 1, "3nf0!r\xE9": 1, "3nf01r3": 1, "3nf01re": 1, "3nf01r\xE9": 1, "3nf0ir3": 1, "3nf0ire": 1, "3nf0ir\xE9": 1, "3nflur3": 1, "3nfo!r3": 1, "3nfo!re": 1, "3nfo!r\xE9": 1, "3nfo1r3": 1, "3nfo1re": 1, "3nfo1r\xE9": 1, "3nfoir3": 1, "3nfoire": 1, "3nfoir\xE9": 1, "3nv@53l!n3ur": 1, "3nv@53l1n3ur": 1, "3nv@53lin3ur": 1, "3nv@s3l!n3ur": 1, "3nv@s3l1n3ur": 1, "3nv@s3lin3ur": 1, "3nva53l!n3ur": 1, "3nva53l1n3ur": 1, "3nva53lin3ur": 1, "3nvas3l!n3ur": 1, "3nvas3l1n3ur": 1, "3nvas3lin3ur": 1, "3p@!5": 1, "3p@!s": 1, "3p@15": 1, "3p@1s": 1, "3p@i5": 1, "3p@is": 1, "3pa!5": 1, "3pa!s": 1, "3pa15": 1, "3pa1s": 1, "3pai5": 1, "3pais": 1, "3sp!ng0!n": 1, "3sp!ngo!n": 1, "3sp1ng01n": 1, "3sp1ngo1n": 1, "3sping0in": 1, "3spingoin": 1, "3tr0n": 1, "3tron": 1, "5@g0u!n": 1, "5@g0u1n": 1, "5@g0uin": 1, "5@gou!n": 1, "5@gou1n": 1, "5@gouin": 1, "5@l@ud": 1, "5@l0p": 1, "5@l0p@rd": 1, "5@l0p3": 1, "5@l0pe": 1, "5@l3": 1, "5@le": 1, "5@lop": 1, "5@lop@rd": 1, "5@lop3": 1, "5@lope": 1, "5@tr0u!ll3": 1, "5@tr0u!lle": 1, "5@tr0u1ll3": 1, "5@tr0u1lle": 1, "5@tr0uill3": 1, "5@tr0uille": 1, "5@trou!ll3": 1, "5@trou!lle": 1, "5@trou1ll3": 1, "5@trou1lle": 1, "5@trouill3": 1, "5@trouille": 1, "50tt!53ux": 1, "50tt!5eux": 1, "50tt153ux": 1, "50tt15eux": 1, "50tti53ux": 1, "50tti5eux": 1, "50u5-m3rd3": 1, "50u5-merde": 1, "53nt-l@-p!553": 1, "53nt-l@-p1553": 1, "53nt-l@-pi553": 1, "53nt-la-p!553": 1, "53nt-la-p1553": 1, "53nt-la-pi553": 1, "5ag0u!n": 1, "5ag0u1n": 1, "5ag0uin": 1, "5agou!n": 1, "5agou1n": 1, "5agouin": 1, "5al0p": 1, "5al0p3": 1, "5al0pard": 1, "5al0pe": 1, "5al3": 1, "5alaud": 1, "5ale": 1, "5alop": 1, "5alop3": 1, "5alopard": 1, "5alope": 1, "5atr0u!ll3": 1, "5atr0u!lle": 1, "5atr0u1ll3": 1, "5atr0u1lle": 1, "5atr0uill3": 1, "5atr0uille": 1, "5atrou!ll3": 1, "5atrou!lle": 1, "5atrou1ll3": 1, "5atrou1lle": 1, "5atrouill3": 1, "5atrouille": 1, "5chb3b": 1, "5chbeb": 1, "5chl3u": 1, "5chleu": 1, "5chn0c": 1, "5chn0ck": 1, "5chn0qu3": 1, "5chn0que": 1, "5chnoc": 1, "5chnock": 1, "5chnoqu3": 1, "5chnoque": 1, "5ent-l@-p!55e": 1, "5ent-l@-p155e": 1, "5ent-l@-pi55e": 1, "5ent-la-p!55e": 1, "5ent-la-p155e": 1, "5ent-la-pi55e": 1, "5ott!53ux": 1, "5ott!5eux": 1, "5ott153ux": 1, "5ott15eux": 1, "5otti53ux": 1, "5otti5eux": 1, "5ou5-m3rd3": 1, "5ou5-merde": 1, "5t3@r!qu3": 1, "5t3@r1qu3": 1, "5t3@riqu3": 1, "5t3ar!qu3": 1, "5t3ar1qu3": 1, "5t3ariqu3": 1, "5t\xE9@r!qu3": 1, "5te@r!que": 1, "5t\xE9@r!que": 1, "5te@r1qu3": 1, "5t\xE9@r1qu3": 1, "5te@r1que": 1, "5t\xE9@r1que": 1, "5te@riqu3": 1, "5t\xE9@riqu3": 1, "5te@rique": 1, "5t\xE9@rique": 1, "5tear!qu3": 1, "5t\xE9ar!qu3": 1, "5tear!que": 1, "5t\xE9ar!que": 1, "5tear1qu3": 1, "5t\xE9ar1qu3": 1, "5tear1que": 1, "5t\xE9ar1que": 1, "5teariqu3": 1, "5t\xE9ariqu3": 1, "5tearique": 1, "5t\xE9arique": 1, "abrut!": 1, abrut1: 1, abruti: 1, "and0u!ll3": 1, "and0u!lle": 1, and0u1ll3: 1, and0u1lle: 1, and0uill3: 1, and0uille: 1, "andou!ll3": 1, "andou!lle": 1, andou1ll3: 1, andou1lle: 1, andouill3: 1, andouille: 1, av0rt0n: 1, avorton: 1, "b!@tch": 1, "b!atch": 1, "b!c0t": 1, "b!cot": 1, "b!t3": 1, "b!t3mb0!5": 1, "b!t3mb0!s": 1, "b!t3mbo!5": 1, "b!t3mbo!s": 1, "b!te": 1, "b!temb0!5": 1, "b!temb0!s": 1, "b!tembo!5": 1, "b!tembo!s": 1, "b@t@rd": 1, b0rd3l: 1, b0rdel: 1, b0uff0n: 1, b0ugn0ul: 1, "B0ugn0ul!3": 1, "b0ugn0ul!5@t!0n": 1, "b0ugn0ul!53r": 1, "b0ugn0ul!5at!0n": 1, "b0ugn0ul!5er": 1, "B0ugn0ul!e": 1, "b0ugn0ul!s@t!0n": 1, "b0ugn0ul!s3r": 1, "b0ugn0ul!sat!0n": 1, "b0ugn0ul!ser": 1, B0ugn0ul13: 1, "b0ugn0ul15@t10n": 1, b0ugn0ul153r: 1, b0ugn0ul15at10n: 1, b0ugn0ul15er: 1, B0ugn0ul1e: 1, "b0ugn0ul1s@t10n": 1, b0ugn0ul1s3r: 1, b0ugn0ul1sat10n: 1, b0ugn0ul1ser: 1, b0ugn0ul3: 1, b0ugn0ule: 1, B0ugn0uli3: 1, "b0ugn0uli5@ti0n": 1, b0ugn0uli53r: 1, b0ugn0uli5ati0n: 1, b0ugn0uli5er: 1, B0ugn0ulie: 1, "b0ugn0ulis@ti0n": 1, b0ugn0ulis3r: 1, b0ugn0ulisati0n: 1, b0ugn0uliser: 1, b0ugr3: 1, b0ugre: 1, "b0uk@k": 1, b0ukak: 1, "b0un!0ul": 1, b0un10ul: 1, b0uni0ul: 1, "b0urd!ll3": 1, "b0urd!lle": 1, b0urd1ll3: 1, b0urd1lle: 1, b0urdill3: 1, b0urdille: 1, b0us3ux: 1, b0useux: 1, "b1@tch": 1, b1atch: 1, b1c0t: 1, b1cot: 1, b1t3: 1, b1t3mb015: 1, b1t3mb01s: 1, b1t3mbo15: 1, b1t3mbo1s: 1, b1te: 1, b1temb015: 1, b1temb01s: 1, b1tembo15: 1, b1tembo1s: 1, "b3@uf": 1, b3auf: 1, "b\xE2t@rd": 1, batard: 1, "b\xE2tard": 1, "be@uf": 1, beauf: 1, "bi@tch": 1, biatch: 1, bic0t: 1, bicot: 1, bit3: 1, bit3mb0i5: 1, bit3mb0is: 1, bit3mboi5: 1, bit3mbois: 1, bite: 1, bitemb0i5: 1, bitemb0is: 1, bitemboi5: 1, bitembois: 1, bord3l: 1, bordel: 1, bouffon: 1, bougnoul: 1, "Bougnoul!3": 1, "bougnoul!5@t!on": 1, "bougnoul!53r": 1, "bougnoul!5at!on": 1, "bougnoul!5er": 1, "Bougnoul!e": 1, "bougnoul!s@t!on": 1, "bougnoul!s3r": 1, "bougnoul!sat!on": 1, "bougnoul!ser": 1, Bougnoul13: 1, "bougnoul15@t1on": 1, bougnoul153r: 1, bougnoul15at1on: 1, bougnoul15er: 1, Bougnoul1e: 1, "bougnoul1s@t1on": 1, bougnoul1s3r: 1, bougnoul1sat1on: 1, bougnoul1ser: 1, bougnoul3: 1, bougnoule: 1, Bougnouli3: 1, "bougnouli5@tion": 1, bougnouli53r: 1, bougnouli5ation: 1, bougnouli5er: 1, Bougnoulie: 1, "bougnoulis@tion": 1, bougnoulis3r: 1, bougnoulisation: 1, bougnouliser: 1, bougr3: 1, bougre: 1, "bouk@k": 1, boukak: 1, "boun!oul": 1, boun1oul: 1, bounioul: 1, "bourd!ll3": 1, "bourd!lle": 1, bourd1ll3: 1, bourd1lle: 1, bourdill3: 1, bourdille: 1, bous3ux: 1, bouseux: 1, "br!53-burn35": 1, "br!5e-burne5": 1, "br!s3-burn3s": 1, "br!se-burnes": 1, "br@nl3r": 1, "br@nl3ur": 1, "br@nler": 1, "br@nleur": 1, "br@nqu3": 1, "br@nque": 1, "br153-burn35": 1, "br15e-burne5": 1, "br1s3-burn3s": 1, "br1se-burnes": 1, branl3r: 1, branl3ur: 1, branler: 1, branleur: 1, branqu3: 1, branque: 1, "bri53-burn35": 1, "bri5e-burne5": 1, "bris3-burn3s": 1, "brise-burnes": 1, "c@553-b0nb0n": 1, "c@553-bonbon": 1, "c@553-c0u!ll3": 1, "c@553-c0u!ll35": 1, "c@553-c0u1ll3": 1, "c@553-c0u1ll35": 1, "c@553-c0uill3": 1, "c@553-c0uill35": 1, "c@553-cou!ll3": 1, "c@553-cou!ll35": 1, "c@553-cou1ll3": 1, "c@553-cou1ll35": 1, "c@553-couill3": 1, "c@553-couill35": 1, "c@55e-b0nb0n": 1, "c@55e-bonbon": 1, "c@55e-c0u!lle": 1, "c@55e-c0u!lle5": 1, "c@55e-c0u1lle": 1, "c@55e-c0u1lle5": 1, "c@55e-c0uille": 1, "c@55e-c0uille5": 1, "c@55e-cou!lle": 1, "c@55e-cou!lle5": 1, "c@55e-cou1lle": 1, "c@55e-cou1lle5": 1, "c@55e-couille": 1, "c@55e-couille5": 1, "c@c0u": 1, "c@cou": 1, "c@fr3": 1, "c@fre": 1, "c@ld0ch3": 1, "c@ld0che": 1, "c@ldoch3": 1, "c@ldoche": 1, "c@ss3-b0nb0n": 1, "c@ss3-bonbon": 1, "c@ss3-c0u!ll3": 1, "c@ss3-c0u!ll3s": 1, "c@ss3-c0u1ll3": 1, "c@ss3-c0u1ll3s": 1, "c@ss3-c0uill3": 1, "c@ss3-c0uill3s": 1, "c@ss3-cou!ll3": 1, "c@ss3-cou!ll3s": 1, "c@ss3-cou1ll3": 1, "c@ss3-cou1ll3s": 1, "c@ss3-couill3": 1, "c@ss3-couill3s": 1, "c@sse-b0nb0n": 1, "c@sse-bonbon": 1, "c@sse-c0u!lle": 1, "c@sse-c0u!lles": 1, "c@sse-c0u1lle": 1, "c@sse-c0u1lles": 1, "c@sse-c0uille": 1, "c@sse-c0uilles": 1, "c@sse-cou!lle": 1, "c@sse-cou!lles": 1, "c@sse-cou1lle": 1, "c@sse-cou1lles": 1, "c@sse-couille": 1, "c@sse-couilles": 1, c0ch3: 1, c0che: 1, c0n: 1, "c0n@553": 1, "c0n@55e": 1, "c0n@rd": 1, "c0n@ss3": 1, "c0n@sse": 1, c0n5: 1, c0na553: 1, c0na55e: 1, c0nard: 1, c0nass3: 1, c0nasse: 1, "c0nch!3r": 1, "c0nch!er": 1, c0nch13r: 1, c0nch1er: 1, c0nchi3r: 1, c0nchier: 1, "c0nn@553": 1, "c0nn@55e": 1, "c0nn@rd": 1, "c0nn@rd3": 1, "c0nn@rde": 1, "c0nn@ss3": 1, "c0nn@sse": 1, c0nn3: 1, c0nna553: 1, c0nna55e: 1, c0nnard: 1, c0nnard3: 1, c0nnarde: 1, c0nnass3: 1, c0nnasse: 1, c0nne: 1, c0ns: 1, c0u1ll0n: 1, c0u1ll0nn3r: 1, c0u1ll3: 1, c0u1ll3s: 1, c0uill0n: 1, c0uill0nn3r: 1, c0uill0nner: 1, c0uill3: 1, c0uill3s: 1, c0uille: 1, c0uilles: 1, "c0un!fl3": 1, "c0un!fle": 1, c0un1fl3: 1, c0un1fle: 1, c0unifl3: 1, c0unifle: 1, "c0urt@ud": 1, c0urtaud: 1, "ca553-b0nb0n": 1, "ca553-bonbon": 1, "ca553-c0u!ll3": 1, "ca553-c0u!ll35": 1, "ca553-c0u1ll3": 1, "ca553-c0u1ll35": 1, "ca553-c0uill3": 1, "ca553-c0uill35": 1, "ca553-cou!ll3": 1, "ca553-cou!ll35": 1, "ca553-cou1ll3": 1, "ca553-cou1ll35": 1, "ca553-couill3": 1, "ca553-couill35": 1, "ca55e-b0nb0n": 1, "ca55e-bonbon": 1, "ca55e-c0u!lle": 1, "ca55e-c0u!lle5": 1, "ca55e-c0u1lle": 1, "ca55e-c0u1lle5": 1, "ca55e-c0uille": 1, "ca55e-c0uille5": 1, "ca55e-cou!lle": 1, "ca55e-cou!lle5": 1, "ca55e-cou1lle": 1, "ca55e-cou1lle5": 1, "ca55e-couille": 1, "ca55e-couille5": 1, cac0u: 1, cacou: 1, cafr3: 1, cafre: 1, cald0ch3: 1, cald0che: 1, caldoch3: 1, caldoche: 1, "cass3-b0nb0n": 1, "cass3-bonbon": 1, "cass3-c0u!ll3": 1, "cass3-c0u!ll3s": 1, "cass3-c0u1ll3": 1, "cass3-c0u1ll3s": 1, "cass3-c0uill3": 1, "cass3-c0uill3s": 1, "cass3-cou!ll3": 1, "cass3-cou!ll3s": 1, "cass3-cou1ll3": 1, "cass3-cou1ll3s": 1, "cass3-couill3": 1, "cass3-couill3s": 1, "casse-b0nb0n": 1, "casse-bonbon": 1, "casse-c0u!lle": 1, "casse-c0u!lles": 1, "casse-c0u1lle": 1, "casse-c0u1lles": 1, "casse-c0uille": 1, "casse-c0uilles": 1, "casse-cou!lle": 1, "casse-cou!lles": 1, "casse-cou1lle": 1, "casse-cou1lles": 1, "casse-couille": 1, "casse-couilles": 1, "ch!3nn@553": 1, "ch!3nn@ss3": 1, "ch!3nna553": 1, "ch!3nnass3": 1, "ch!3r": 1, "ch!enn@55e": 1, "ch!enn@sse": 1, "ch!enna55e": 1, "ch!ennasse": 1, "ch!er": 1, "ch!n3t0c": 1, "ch!n3t0qu3": 1, "ch!n3toc": 1, "ch!n3toqu3": 1, "ch!net0c": 1, "ch!net0que": 1, "ch!netoc": 1, "ch!netoque": 1, "ch!nt0k": 1, "ch!ntok": 1, "ch@ch@r": 1, "ch@g@553": 1, "ch@g@55e": 1, "ch@g@ss3": 1, "ch@g@sse": 1, "ch@uff@rd": 1, "ch13nn@553": 1, "ch13nn@ss3": 1, ch13nna553: 1, ch13nnass3: 1, ch13r: 1, ch13ur: 1, ch13urs: 1, "ch1enn@55e": 1, "ch1enn@sse": 1, ch1enna55e: 1, ch1ennasse: 1, ch1er: 1, ch1eur: 1, ch1eurs: 1, ch1n3t0c: 1, ch1n3t0qu3: 1, ch1n3toc: 1, ch1n3toqu3: 1, ch1net0c: 1, ch1net0que: 1, ch1netoc: 1, ch1netoque: 1, ch1nt0k: 1, ch1ntok: 1, chachar: 1, chaga553: 1, chaga55e: 1, chagass3: 1, chagasse: 1, chauffard: 1, "chi3nn@553": 1, "chi3nn@ss3": 1, chi3nna553: 1, chi3nnass3: 1, chi3r: 1, chi3ur: 1, chi3urs: 1, "chienn@55e": 1, "chienn@sse": 1, chienna55e: 1, chiennasse: 1, chier: 1, chieur: 1, chieurs: 1, chin3t0c: 1, chin3t0qu3: 1, chin3toc: 1, chin3toqu3: 1, chinet0c: 1, chinet0que: 1, chinetoc: 1, chinetoque: 1, chint0k: 1, chintok: 1, chl3uh: 1, chleuh: 1, chn0qu3: 1, chn0que: 1, chnoqu3: 1, chnoque: 1, coch3: 1, coche: 1, con: 1, "con@553": 1, "con@55e": 1, "con@rd": 1, "con@ss3": 1, "con@sse": 1, con5: 1, cona553: 1, cona55e: 1, conard: 1, conass3: 1, conasse: 1, "conch!3r": 1, "conch!er": 1, conch13r: 1, conch1er: 1, conchi3r: 1, conchier: 1, "conn@553": 1, "conn@55e": 1, "conn@rd": 1, "conn@rd3": 1, "conn@rde": 1, "conn@ss3": 1, "conn@sse": 1, conn3: 1, conna553: 1, conna55e: 1, connard: 1, connard3: 1, connarde: 1, connass3: 1, connasse: 1, conne: 1, cons: 1, cou1lle: 1, cou1lles: 1, cou1llon: 1, cou1llonner: 1, couill3: 1, couill3s: 1, couille: 1, couilles: 1, couillon: 1, couillonn3r: 1, couillonner: 1, "coun!fl3": 1, "coun!fle": 1, coun1fl3: 1, coun1fle: 1, counifl3: 1, counifle: 1, "court@ud": 1, courtaud: 1, "cr!cr!": 1, cr0tt3: 1, cr0tte: 1, "cr0tt\xE9": 1, "cr0u!ll@t": 1, "cr0u!ll3": 1, "cr0u!llat": 1, "cr0u!lle": 1, "cr0u1ll@t": 1, cr0u1ll3: 1, cr0u1llat: 1, cr0u1lle: 1, "cr0uill@t": 1, cr0uill3: 1, cr0uillat: 1, cr0uille: 1, "cr0\xFBt0n": 1, cr1cr1: 1, "cr3t!n": 1, cr3t1n: 1, cr3tin: 1, "cr3v@rd": 1, cr3vard: 1, cr3vur3: 1, "cret!n": 1, "cr\xE9t!n": 1, cret1n: 1, "cr\xE9t1n": 1, cretin: 1, "cr\xE9tin": 1, "crev@rd": 1, crevard: 1, crevure: 1, cricri: 1, crott3: 1, crotte: 1, "crott\xE9": 1, "crou!ll@t": 1, "crou!ll3": 1, "crou!llat": 1, "crou!lle": 1, "crou1ll@t": 1, crou1ll3: 1, crou1llat: 1, crou1lle: 1, "crouill@t": 1, crouill3: 1, crouillat: 1, crouille: 1, "cro\xFBton": 1, cul: 1, "d3b!l3": 1, d3b1l3: 1, d3bil3: 1, "d3gu3l@ss3": 1, d3gu3lass3: 1, d3m3rd3r: 1, "deb!l3": 1, "d\xE9b!l3": 1, "deb!le": 1, "d\xE9b!le": 1, deb1l3: 1, "d\xE9b1l3": 1, deb1le: 1, "d\xE9b1le": 1, debil3: 1, "d\xE9bil3": 1, debile: 1, "d\xE9bile": 1, "d\xE9guel@sse": 1, deguelasse: 1, "d\xE9guelasse": 1, demerder: 1, "d\xE9merder": 1, "dr0u!ll3": 1, "dr0u!lle": 1, dr0u1ll3: 1, dr0u1lle: 1, dr0uill3: 1, dr0uille: 1, "drou!ll3": 1, "drou!lle": 1, drou1ll3: 1, drou1lle: 1, drouill3: 1, drouille: 1, "du schn0c": 1, "du schnoc": 1, du5chn0ck: 1, du5chnock: 1, duc0n: 1, duc0nn0t: 1, ducon: 1, duconnot: 1, dug3n0ux: 1, dug3noux: 1, dugen0ux: 1, dugenoux: 1, "dugl@nd": 1, dugland: 1, duschn0ck: 1, duschnock: 1, "e5p!ng0!n": 1, "e5p!ngo!n": 1, e5p1ng01n: 1, e5p1ngo1n: 1, e5ping0in: 1, e5pingoin: 1, "emm@nche": 1, "emm@nch\xE9": 1, emmanche: 1, "emmanch\xE9": 1, emmerder: 1, emmerdeu5e: 1, emmerdeur: 1, emmerdeuse: 1, "emp@fe": 1, "emp@f\xE9": 1, "emp@p@0ute": 1, "emp@p@0ut\xE9": 1, "emp@p@oute": 1, "emp@p@out\xE9": 1, empafe: 1, "empaf\xE9": 1, empapa0ute: 1, "empapa0ut\xE9": 1, empapaoute: 1, "empapaout\xE9": 1, encule: 1, "encul\xE9": 1, enculer: 1, enculeur: 1, "enf0!re": 1, "enf0!r\xE9": 1, enf01re: 1, "enf01r\xE9": 1, enf0ire: 1, "enf0ir\xE9": 1, enflure: 1, "enfo!re": 1, "enfo!r\xE9": 1, enfo1re: 1, "enfo1r\xE9": 1, enfoire: 1, "enfoir\xE9": 1, "env@5el!neur": 1, "env@5el1neur": 1, "env@5elineur": 1, "env@sel!neur": 1, "env@sel1neur": 1, "env@selineur": 1, "enva5el!neur": 1, enva5el1neur: 1, enva5elineur: 1, "envasel!neur": 1, envasel1neur: 1, envaselineur: 1, "ep@!5": 1, "\xE9p@!5": 1, "ep@!s": 1, "\xE9p@!s": 1, "ep@15": 1, "\xE9p@15": 1, "ep@1s": 1, "\xE9p@1s": 1, "ep@i5": 1, "\xE9p@i5": 1, "ep@is": 1, "\xE9p@is": 1, "epa!5": 1, "\xE9pa!5": 1, "epa!s": 1, "\xE9pa!s": 1, epa15: 1, "\xE9pa15": 1, epa1s: 1, "\xE9pa1s": 1, epai5: 1, "\xE9pai5": 1, epais: 1, "\xE9pais": 1, "esp!ng0!n": 1, "esp!ngo!n": 1, esp1ng01n: 1, esp1ngo1n: 1, esping0in: 1, espingoin: 1, etr0n: 1, "\xE9tr0n": 1, etron: 1, "\xE9tron": 1, "f!0tt3": 1, "f!0tte": 1, "f!ott3": 1, "f!otte": 1, f0ut3ur: 1, f0uteur: 1, f0utr3: 1, f0utre: 1, f10tt3: 1, f10tte: 1, f1ott3: 1, f1otte: 1, "f31gn@ss3": 1, "f3ign@ss3": 1, f3ignass3: 1, FDP: 1, fe1gnasse: 1, "feign@sse": 1, feignasse: 1, fi0tt3: 1, fi0tte: 1, fiott3: 1, fiotte: 1, fout3ur: 1, fouteur: 1, foutr3: 1, foutre: 1, "fr!tz": 1, fr1tz: 1, fritz: 1, "fum!3r": 1, "fum!er": 1, fum13r: 1, fum1er: 1, fumi3r: 1, fumier: 1, "g@rc3": 1, "g@rce": 1, "g@up3": 1, "g@upe": 1, G0d0n: 1, g0g0l: 1, "g0\xEF": 1, "g0u!ll@nd": 1, "g0u!lland": 1, "g0u!n3": 1, "g0u!ne": 1, "g0u1ll@nd": 1, g0u1lland: 1, g0u1n3: 1, g0u1ne: 1, "g0uill@nd": 1, g0uilland: 1, g0uin3: 1, g0uine: 1, g0urd3: 1, g0urde: 1, "g0urg@nd!n3": 1, "g0urg@nd!ne": 1, "g0urg@nd1n3": 1, "g0urg@nd1ne": 1, "g0urg@ndin3": 1, "g0urg@ndine": 1, "g0urgand!n3": 1, "g0urgand!ne": 1, g0urgand1n3: 1, g0urgand1ne: 1, g0urgandin3: 1, g0urgandine: 1, garc3: 1, garce: 1, gaup3: 1, gaupe: 1, GDM: 1, "gl@nd": 1, "gl@nd0u!ll0u": 1, "gl@nd0u1ll0u": 1, "gl@nd0uill0u": 1, "gl@nd3u53": 1, "gl@nd3ur": 1, "gl@nd3us3": 1, "gl@ndeu5e": 1, "gl@ndeur": 1, "gl@ndeuse": 1, "gl@ndou!llou": 1, "gl@ndou1llou": 1, "gl@ndouillou": 1, "gl@ndu": 1, gland: 1, "gland0u!ll0u": 1, gland0u1ll0u: 1, gland0uill0u: 1, gland3u53: 1, gland3ur: 1, gland3us3: 1, glandeu5e: 1, glandeur: 1, glandeuse: 1, "glandou!llou": 1, glandou1llou: 1, glandouillou: 1, glandu: 1, gn0ul: 1, gn0ul3: 1, gn0ule: 1, gnoul: 1, gnoul3: 1, gnoule: 1, Godon: 1, gogol: 1, "go\xEF": 1, "gou!ll@nd": 1, "gou!lland": 1, "gou!n3": 1, "gou!ne": 1, "gou1ll@nd": 1, gou1lland: 1, gou1n3: 1, gou1ne: 1, "gouill@nd": 1, gouilland: 1, gouin3: 1, gouine: 1, gourd3: 1, gourde: 1, "gourg@nd!n3": 1, "gourg@nd!ne": 1, "gourg@nd1n3": 1, "gourg@nd1ne": 1, "gourg@ndin3": 1, "gourg@ndine": 1, "gourgand!n3": 1, "gourgand!ne": 1, gourgand1n3: 1, gourgand1ne: 1, gourgandin3: 1, gourgandine: 1, "gr0gn@553": 1, "gr0gn@55e": 1, "gr0gn@ss3": 1, "gr0gn@sse": 1, gr0gna553: 1, gr0gna55e: 1, gr0gnass3: 1, gr0gnasse: 1, "grogn@553": 1, "grogn@55e": 1, "grogn@ss3": 1, "grogn@sse": 1, grogna553: 1, grogna55e: 1, grognass3: 1, grognasse: 1, "gu!nd0ul3": 1, "gu!nd0ule": 1, "gu!ndoul3": 1, "gu!ndoule": 1, gu1nd0ul3: 1, gu1nd0ule: 1, gu1ndoul3: 1, gu1ndoule: 1, "gu3n!ch3": 1, gu3n1ch3: 1, gu3nich3: 1, "guen!che": 1, guen1che: 1, gueniche: 1, guind0ul3: 1, guind0ule: 1, guindoul3: 1, guindoule: 1, imb3cil3: 1, imbecil3: 1, "imb\xE9cil3": 1, imbecile: 1, "imb\xE9cile": 1, "j3@n-f0utr3": 1, "j3@n-foutr3": 1, "j3an-f0utr3": 1, "j3an-foutr3": 1, "je@n-f0utre": 1, "je@n-foutre": 1, "jean-f0utre": 1, "jean-foutre": 1, "k!k00": 1, "k!k0u": 1, "k!koo": 1, "k!kou": 1, k1k00: 1, k1k0u: 1, k1koo: 1, k1kou: 1, kik00: 1, kik0u: 1, kikoo: 1, kikou: 1, "Kr@ut": 1, Kraut: 1, "l@ch3ux": 1, "l@cheux": 1, "l@v3tt3": 1, "l@vette": 1, l0p3tt3: 1, l0pette: 1, lach3ux: 1, "l\xE2ch3ux": 1, lacheux: 1, "l\xE2cheux": 1, lav3tt3: 1, lavette: 1, lop3tt3: 1, lopette: 1, "m!53r@bl3": 1, "m!53rabl3": 1, "m!5\xE9r@bl3": 1, "m!5er@ble": 1, "m!5\xE9r@ble": 1, "m!5erabl3": 1, "m!5\xE9rabl3": 1, "m!5erable": 1, "m!5\xE9rable": 1, "m!cht0": 1, "m!chto": 1, "m!n@bl3": 1, "m!n@ble": 1, "m!nabl3": 1, "m!nable": 1, "m!nu5": 1, "m!nus": 1, "m!s3r@bl3": 1, "m!s3rabl3": 1, "m!ser@bl3": 1, "m!s\xE9r@bl3": 1, "m!ser@ble": 1, "m!s\xE9r@ble": 1, "m!serabl3": 1, "m!s\xE9rabl3": 1, "m!serable": 1, "m!s\xE9rable": 1, "m@g0t": 1, "m@got": 1, "m@k0um3": 1, "m@k0ume": 1, "m@k0um\xE9": 1, "m@koum3": 1, "m@koume": 1, "m@koum\xE9": 1, "m@nch3": 1, "m@nche": 1, "m@ng3-m3rd3": 1, "m@nge-merde": 1, "m@rch@nd0t": 1, "m@rch@ndot": 1, "m@rg0u!ll!5t3": 1, "m@rg0u!ll!5te": 1, "m@rg0u!ll!st3": 1, "m@rg0u!ll!ste": 1, "m@rg0u1ll15t3": 1, "m@rg0u1ll15te": 1, "m@rg0u1ll1st3": 1, "m@rg0u1ll1ste": 1, "m@rg0uilli5t3": 1, "m@rg0uilli5te": 1, "m@rg0uillist3": 1, "m@rg0uilliste": 1, "m@rgou!ll!5t3": 1, "m@rgou!ll!5te": 1, "m@rgou!ll!st3": 1, "m@rgou!ll!ste": 1, "m@rgou1ll15t3": 1, "m@rgou1ll15te": 1, "m@rgou1ll1st3": 1, "m@rgou1ll1ste": 1, "m@rgouilli5t3": 1, "m@rgouilli5te": 1, "m@rgouillist3": 1, "m@rgouilliste": 1, "m@uv!3tt3": 1, "m@uv!ette": 1, "m@uv13tt3": 1, "m@uv1ette": 1, "m@uvi3tt3": 1, "m@uviette": 1, "m0!n@!ll3": 1, "m0!n@!lle": 1, "m0!n5-qu3-r!3n": 1, "m0!n5-que-r!en": 1, "m0!na!ll3": 1, "m0!na!lle": 1, "m0!ns-qu3-r!3n": 1, "m0!ns-que-r!en": 1, "m01n@1ll3": 1, "m01n@1lle": 1, "m01n5-qu3-r13n": 1, "m01n5-que-r1en": 1, m01na1ll3: 1, m01na1lle: 1, "m01ns-qu3-r13n": 1, "m01ns-que-r1en": 1, "m0in@ill3": 1, "m0in@ille": 1, "m0in5-qu3-ri3n": 1, "m0in5-que-rien": 1, m0inaill3: 1, m0inaille: 1, "m0ins-qu3-ri3n": 1, "m0ins-que-rien": 1, "m0n@c@!ll3": 1, "m0n@c@!lle": 1, "m0n@c@1ll3": 1, "m0n@c@1lle": 1, "m0n@c@ill3": 1, "m0n@c@ille": 1, "m0naca!ll3": 1, "m0naca!lle": 1, m0naca1ll3: 1, m0naca1lle: 1, m0nacaill3: 1, m0nacaille: 1, "m0r!c@ud": 1, "m0r!caud": 1, "m0r1c@ud": 1, m0r1caud: 1, "m0ric@ud": 1, m0ricaud: 1, "m153r@bl3": 1, m153rabl3: 1, "m15er@bl3": 1, "m15\xE9r@bl3": 1, "m15er@ble": 1, "m15\xE9r@ble": 1, m15erabl3: 1, "m15\xE9rabl3": 1, m15erable: 1, "m15\xE9rable": 1, m1cht0: 1, m1chto: 1, "m1n@bl3": 1, "m1n@ble": 1, m1nabl3: 1, m1nable: 1, m1nu5: 1, m1nus: 1, "m1s3r@bl3": 1, m1s3rabl3: 1, "m1ser@bl3": 1, "m1s\xE9r@bl3": 1, "m1ser@ble": 1, "m1s\xE9r@ble": 1, m1serabl3: 1, "m1s\xE9rabl3": 1, m1serable: 1, "m1s\xE9rable": 1, "m3rd@!ll0n": 1, "m3rd@!ll3": 1, "m3rd@!llon": 1, "m3rd@1ll0n": 1, "m3rd@1ll3": 1, "m3rd@1llon": 1, "m3rd@ill0n": 1, "m3rd@ill3": 1, "m3rd@illon": 1, "m3rd0u!ll@rd": 1, "m3rd0u!llard": 1, "m3rd0u1ll@rd": 1, m3rd0u1llard: 1, "m3rd0uill@rd": 1, m3rd0uillard: 1, m3rd3: 1, m3rd3ux: 1, "m3rda!ll0n": 1, "m3rda!ll3": 1, "m3rda!llon": 1, m3rda1ll0n: 1, m3rda1ll3: 1, m3rda1llon: 1, m3rdaill0n: 1, m3rdaill3: 1, m3rdaillon: 1, "m3rdou!ll@rd": 1, "m3rdou!llard": 1, "m3rdou1ll@rd": 1, m3rdou1llard: 1, "m3rdouill@rd": 1, m3rdouillard: 1, mag0t: 1, magot: 1, mak0um3: 1, mak0ume: 1, "mak0um\xE9": 1, makoum3: 1, makoume: 1, "makoum\xE9": 1, manch3: 1, manche: 1, "mang3-m3rd3": 1, "mange-merde": 1, marchand0t: 1, marchandot: 1, "marg0u!ll!5t3": 1, "marg0u!ll!5te": 1, "marg0u!ll!st3": 1, "marg0u!ll!ste": 1, marg0u1ll15t3: 1, marg0u1ll15te: 1, marg0u1ll1st3: 1, marg0u1ll1ste: 1, marg0uilli5t3: 1, marg0uilli5te: 1, marg0uillist3: 1, marg0uilliste: 1, "margou!ll!5t3": 1, "margou!ll!5te": 1, "margou!ll!st3": 1, "margou!ll!ste": 1, margou1ll15t3: 1, margou1ll15te: 1, margou1ll1st3: 1, margou1ll1ste: 1, margouilli5t3: 1, margouilli5te: 1, margouillist3: 1, margouilliste: 1, "mauv!3tt3": 1, "mauv!ette": 1, mauv13tt3: 1, mauv1ette: 1, mauvi3tt3: 1, mauviette: 1, "merd@!ll0n": 1, "merd@!lle": 1, "merd@!llon": 1, "merd@1ll0n": 1, "merd@1lle": 1, "merd@1llon": 1, "merd@ill0n": 1, "merd@ille": 1, "merd@illon": 1, "merd0u!ll@rd": 1, "merd0u!llard": 1, "merd0u1ll@rd": 1, merd0u1llard: 1, "merd0uill@rd": 1, merd0uillard: 1, "merda!ll0n": 1, "merda!lle": 1, "merda!llon": 1, merda1ll0n: 1, merda1lle: 1, merda1llon: 1, merdaill0n: 1, merdaille: 1, merdaillon: 1, merde: 1, merdeux: 1, "merdou!ll@rd": 1, "merdou!llard": 1, "merdou1ll@rd": 1, merdou1llard: 1, "merdouill@rd": 1, merdouillard: 1, "mi53r@bl3": 1, mi53rabl3: 1, "mi5er@bl3": 1, "mi5\xE9r@bl3": 1, "mi5er@ble": 1, "mi5\xE9r@ble": 1, mi5erabl3: 1, "mi5\xE9rabl3": 1, mi5erable: 1, "mi5\xE9rable": 1, micht0: 1, michto: 1, "min@bl3": 1, "min@ble": 1, minabl3: 1, minable: 1, minu5: 1, minus: 1, "mis3r@bl3": 1, mis3rabl3: 1, "miser@bl3": 1, "mis\xE9r@bl3": 1, "miser@ble": 1, "mis\xE9r@ble": 1, miserabl3: 1, "mis\xE9rabl3": 1, miserable: 1, "mis\xE9rable": 1, "mo!n@!ll3": 1, "mo!n@!lle": 1, "mo!n5-qu3-r!3n": 1, "mo!n5-que-r!en": 1, "mo!na!ll3": 1, "mo!na!lle": 1, "mo!ns-qu3-r!3n": 1, "mo!ns-que-r!en": 1, "mo1n@1ll3": 1, "mo1n@1lle": 1, "mo1n5-qu3-r13n": 1, "mo1n5-que-r1en": 1, mo1na1ll3: 1, mo1na1lle: 1, "mo1ns-qu3-r13n": 1, "mo1ns-que-r1en": 1, "moin@ill3": 1, "moin@ille": 1, "moin5-qu3-ri3n": 1, "moin5-que-rien": 1, moinaill3: 1, moinaille: 1, "moins-qu3-ri3n": 1, "moins-que-rien": 1, "mon@c@!ll3": 1, "mon@c@!lle": 1, "mon@c@1ll3": 1, "mon@c@1lle": 1, "mon@c@ill3": 1, "mon@c@ille": 1, "monaca!ll3": 1, "monaca!lle": 1, monaca1ll3: 1, monaca1lle: 1, monacaill3: 1, monacaille: 1, "mor!c@ud": 1, "mor!caud": 1, "mor1c@ud": 1, mor1caud: 1, "moric@ud": 1, moricaud: 1, "n!@!53ux": 1, "n!@!5eux": 1, "n!@!s3ux": 1, "n!@!seux": 1, "n!@c": 1, "n!@k0u3": 1, "n!@k0ue": 1, "n!@k0u\xE9": 1, "n!@kou3": 1, "n!@koue": 1, "n!@kou\xE9": 1, "n!a!53ux": 1, "n!a!5eux": 1, "n!a!s3ux": 1, "n!a!seux": 1, "n!ac": 1, "n!ak0u3": 1, "n!ak0ue": 1, "n!ak0u\xE9": 1, "n!akou3": 1, "n!akoue": 1, "n!akou\xE9": 1, "n!qu3": 1, "n!qu3r": 1, "n!que": 1, "n!quer": 1, "n@s3": 1, "n@se": 1, "n@z3": 1, "n@ze": 1, "n1@153ux": 1, "n1@15eux": 1, "n1@1s3ux": 1, "n1@1seux": 1, "n1@c": 1, "n1@k0u3": 1, "n1@k0ue": 1, "n1@k0u\xE9": 1, "n1@kou3": 1, "n1@koue": 1, "n1@kou\xE9": 1, n1a153ux: 1, n1a15eux: 1, n1a1s3ux: 1, n1a1seux: 1, n1ac: 1, n1ak0u3: 1, n1ak0ue: 1, "n1ak0u\xE9": 1, n1akou3: 1, n1akoue: 1, "n1akou\xE9": 1, n1qu3: 1, n1qu3r: 1, n1que: 1, n1quer: 1, n3gr0: 1, n3gro: 1, nas3: 1, nase: 1, naz3: 1, naze: 1, negr0: 1, "n\xE9gr0": 1, negro: 1, "n\xE9gro": 1, "ni@c": 1, "ni@i53ux": 1, "ni@i5eux": 1, "ni@is3ux": 1, "ni@iseux": 1, "ni@k0u3": 1, "ni@k0ue": 1, "ni@k0u\xE9": 1, "ni@kou3": 1, "ni@koue": 1, "ni@kou\xE9": 1, niac: 1, niai53ux: 1, niai5eux: 1, niais3ux: 1, niaiseux: 1, niak0u3: 1, niak0ue: 1, "niak0u\xE9": 1, niakou3: 1, niakoue: 1, "niakou\xE9": 1, niqu3: 1, niqu3r: 1, nique: 1, niquer: 1, NTM: 1, "p!550u": 1, "p!55ou": 1, "p!gn0uf": 1, "p!gnouf": 1, "p!ss0u": 1, "p!ssou": 1, "p@k05": 1, "p@k0s": 1, "p@ko5": 1, "p@kos": 1, "p@n0ufl3": 1, "p@n0ufle": 1, "p@noufl3": 1, "p@noufle": 1, "p@t@r!n": 1, "p@t@r1n": 1, "p@t@rin": 1, "p0rc@5": 1, "p0rc@553": 1, "p0rc@55e": 1, "p0rc@s": 1, "p0rc@ss3": 1, "p0rc@sse": 1, p0rca5: 1, p0rca553: 1, p0rca55e: 1, p0rcas: 1, p0rcass3: 1, p0rcasse: 1, "p0uc@v": 1, p0ucav: 1, p0uf: 1, "p0uf!@553": 1, "p0uf!@55e": 1, "p0uf!@ss3": 1, "p0uf!@sse": 1, "p0uf!a553": 1, "p0uf!a55e": 1, "p0uf!ass3": 1, "p0uf!asse": 1, "p0uf1@553": 1, "p0uf1@55e": 1, "p0uf1@ss3": 1, "p0uf1@sse": 1, p0uf1a553: 1, p0uf1a55e: 1, p0uf1ass3: 1, p0uf1asse: 1, "p0uff!@553": 1, "p0uff!@55e": 1, "p0uff!@ss3": 1, "p0uff!@sse": 1, "p0uff!a553": 1, "p0uff!a55e": 1, "p0uff!ass3": 1, "p0uff!asse": 1, "p0uff1@553": 1, "p0uff1@55e": 1, "p0uff1@ss3": 1, "p0uff1@sse": 1, p0uff1a553: 1, p0uff1a55e: 1, p0uff1ass3: 1, p0uff1asse: 1, "p0uffi@553": 1, "p0uffi@55e": 1, "p0uffi@ss3": 1, "p0uffi@sse": 1, p0uffia553: 1, p0uffia55e: 1, p0uffiass3: 1, p0uffiasse: 1, "p0ufi@553": 1, "p0ufi@55e": 1, "p0ufi@ss3": 1, "p0ufi@sse": 1, p0ufia553: 1, p0ufia55e: 1, p0ufiass3: 1, p0ufiasse: 1, p0und3: 1, p0unde: 1, "p0und\xE9": 1, "p0urr!tur3": 1, "p0urr!ture": 1, p0urr1tur3: 1, p0urr1ture: 1, p0urritur3: 1, p0urriture: 1, p1550u: 1, p155ou: 1, p1gn0uf: 1, p1gnouf: 1, "p1mb\xEAch3": 1, "p1mb\xEAche": 1, p1ss0u: 1, p1ss3ux: 1, p1sseux: 1, p1ssou: 1, p3cqu3: 1, "p3d@l3": 1, p3d0qu3: 1, p3d3: 1, p3dal3: 1, p3doqu3: 1, "p3qu3n@ud": 1, p3qu3naud: 1, p3t: 1, "p3t@553": 1, "p3t@ss3": 1, p3t3ux: 1, p3ta553: 1, p3tass3: 1, pak05: 1, pak0s: 1, pako5: 1, pakos: 1, pan0ufl3: 1, pan0ufle: 1, panoufl3: 1, panoufle: 1, "patar!n": 1, patar1n: 1, patarin: 1, PD: 1, pecque: 1, "ped@l3": 1, "p\xE9d@l3": 1, "ped@le": 1, "p\xE9d@le": 1, ped0qu3: 1, "p\xE9d0qu3": 1, ped0que: 1, "p\xE9d0que": 1, pedal3: 1, "p\xE9dal3": 1, pedale: 1, "p\xE9dale": 1, pede: 1, "p\xE9d\xE9": 1, pedoqu3: 1, "p\xE9doqu3": 1, pedoque: 1, "p\xE9doque": 1, "pequ3n@ud": 1, "p\xE9qu3n@ud": 1, pequ3naud: 1, "p\xE9qu3naud": 1, "pequen@ud": 1, "p\xE9quen@ud": 1, pequenaud: 1, "p\xE9quenaud": 1, pet: 1, "p\xE9t@553": 1, "pet@55e": 1, "p\xE9t@55e": 1, "pet@ss3": 1, "p\xE9t@ss3": 1, "pet@sse": 1, "p\xE9t@sse": 1, peta553: 1, "p\xE9ta553": 1, peta55e: 1, "p\xE9ta55e": 1, petass3: 1, "p\xE9tass3": 1, petasse: 1, "p\xE9tasse": 1, peteux: 1, "p\xE9teux": 1, pi550u: 1, pi55ou: 1, pign0uf: 1, pignouf: 1, "pimb\xEAch3": 1, "pimb\xEAche": 1, piss0u: 1, piss3ux: 1, pisseux: 1, pissou: 1, pl0uc: 1, pl3utr3: 1, pleutre: 1, plouc: 1, "porc@5": 1, "porc@553": 1, "porc@55e": 1, "porc@s": 1, "porc@ss3": 1, "porc@sse": 1, porca5: 1, porca553: 1, porca55e: 1, porcas: 1, porcass3: 1, porcasse: 1, "pouc@v": 1, poucav: 1, pouf: 1, "pouf!@553": 1, "pouf!@55e": 1, "pouf!@ss3": 1, "pouf!@sse": 1, "pouf!a553": 1, "pouf!a55e": 1, "pouf!ass3": 1, "pouf!asse": 1, "pouf1@553": 1, "pouf1@55e": 1, "pouf1@ss3": 1, "pouf1@sse": 1, pouf1a553: 1, pouf1a55e: 1, pouf1ass3: 1, pouf1asse: 1, "pouff!@553": 1, "pouff!@55e": 1, "pouff!@ss3": 1, "pouff!@sse": 1, "pouff!a553": 1, "pouff!a55e": 1, "pouff!ass3": 1, "pouff!asse": 1, "pouff1@553": 1, "pouff1@55e": 1, "pouff1@ss3": 1, "pouff1@sse": 1, pouff1a553: 1, pouff1a55e: 1, pouff1ass3: 1, pouff1asse: 1, "pouffi@553": 1, "pouffi@55e": 1, "pouffi@ss3": 1, "pouffi@sse": 1, pouffia553: 1, pouffia55e: 1, pouffiass3: 1, pouffiasse: 1, "poufi@553": 1, "poufi@55e": 1, "poufi@ss3": 1, "poufi@sse": 1, poufia553: 1, poufia55e: 1, poufiass3: 1, poufiasse: 1, pound3: 1, pounde: 1, "pound\xE9": 1, "pourr!tur3": 1, "pourr!ture": 1, pourr1tur3: 1, pourr1ture: 1, pourritur3: 1, pourriture: 1, "pun@!53": 1, "pun@!5e": 1, "pun@!s3": 1, "pun@!se": 1, "pun@153": 1, "pun@15e": 1, "pun@1s3": 1, "pun@1se": 1, "pun@i53": 1, "pun@i5e": 1, "pun@is3": 1, "pun@ise": 1, "puna!53": 1, "puna!5e": 1, "puna!s3": 1, "puna!se": 1, puna153: 1, puna15e: 1, puna1s3: 1, puna1se: 1, punai53: 1, punai5e: 1, punais3: 1, punaise: 1, "put!n": 1, "put@!n": 1, "put@1n": 1, "put@in": 1, put1n: 1, put3: 1, "puta!n": 1, puta1n: 1, putain: 1, pute: 1, putin: 1, "qu3ut@rd": 1, qu3utard: 1, "queut@rd": 1, queutard: 1, "r!p0p33": 1, "r!p0pe3": 1, "r!p0p\xE93": 1, "r!p0pee": 1, "r!p0p\xE9e": 1, "r!pop33": 1, "r!pope3": 1, "r!pop\xE93": 1, "r!popee": 1, "r!pop\xE9e": 1, "r@clur3": 1, "r@clure": 1, "r@t0n": 1, "r@ton": 1, "r05b!f": 1, r05b1f: 1, r05bif: 1, "r0b35p!3rr0t": 1, r0b35p13rr0t: 1, r0b35pi3rr0t: 1, "r0b3sp!3rr0t": 1, r0b3sp13rr0t: 1, r0b3spi3rr0t: 1, "r0be5p!err0t": 1, r0be5p1err0t: 1, r0be5pierr0t: 1, "r0besp!err0t": 1, r0besp1err0t: 1, r0bespierr0t: 1, "r0sb!f": 1, r0sb1f: 1, r0sbif: 1, r0ulur3: 1, r0ulure: 1, r1p0p33: 1, r1p0pe3: 1, "r1p0p\xE93": 1, r1p0pee: 1, "r1p0p\xE9e": 1, r1pop33: 1, r1pope3: 1, "r1pop\xE93": 1, r1popee: 1, "r1pop\xE9e": 1, raclur3: 1, raclure: 1, rat0n: 1, raton: 1, rip0p33: 1, rip0pe3: 1, "rip0p\xE93": 1, rip0pee: 1, "rip0p\xE9e": 1, ripop33: 1, ripope3: 1, "ripop\xE93": 1, ripopee: 1, "ripop\xE9e": 1, "ro5b!f": 1, ro5b1f: 1, ro5bif: 1, "rob35p!3rrot": 1, rob35p13rrot: 1, rob35pi3rrot: 1, "rob3sp!3rrot": 1, rob3sp13rrot: 1, rob3spi3rrot: 1, "robe5p!errot": 1, robe5p1errot: 1, robe5pierrot: 1, "robesp!errot": 1, robesp1errot: 1, robespierrot: 1, "rosb!f": 1, rosb1f: 1, rosbif: 1, roulur3: 1, roulure: 1, "s@g0u!n": 1, "s@g0u1n": 1, "s@g0uin": 1, "s@gou!n": 1, "s@gou1n": 1, "s@gouin": 1, "s@l@ud": 1, "s@l0p": 1, "s@l0p@rd": 1, "s@l0p3": 1, "s@l0p3r13": 1, "s@l0p3ri3": 1, "s@l0pe": 1, "s@l3": 1, "s@le": 1, "s@lop": 1, "s@lop@rd": 1, "s@lop3": 1, "s@lop3ri3": 1, "s@lope": 1, "s@loperie": 1, "s@tr0u!ll3": 1, "s@tr0u!lle": 1, "s@tr0u1ll3": 1, "s@tr0u1lle": 1, "s@tr0uill3": 1, "s@tr0uille": 1, "s@trou!ll3": 1, "s@trou!lle": 1, "s@trou1ll3": 1, "s@trou1lle": 1, "s@trouill3": 1, "s@trouille": 1, "s0tt!s3ux": 1, "s0tt!seux": 1, s0tt1s3ux: 1, s0tt1seux: 1, s0ttis3ux: 1, s0ttiseux: 1, "s0us-m3rd3": 1, "s0us-merde": 1, "s3nt-l@-p!ss3": 1, "s3nt-l@-p1ss3": 1, "s3nt-l@-piss3": 1, "s3nt-la-p!ss3": 1, "s3nt-la-p1ss3": 1, "s3nt-la-piss3": 1, "sag0u!n": 1, sag0u1n: 1, sag0uin: 1, "sagou!n": 1, sagou1n: 1, sagouin: 1, sal0p: 1, sal0p3: 1, sal0pard: 1, sal0pe: 1, sal0perie: 1, sal3: 1, salaud: 1, sale: 1, salop: 1, salop3: 1, salop3ri3: 1, salopard: 1, salope: 1, saloper1e: 1, saloperie: 1, "satr0u!ll3": 1, "satr0u!lle": 1, satr0u1ll3: 1, satr0u1lle: 1, satr0uill3: 1, satr0uille: 1, "satrou!ll3": 1, "satrou!lle": 1, satrou1ll3: 1, satrou1lle: 1, satrouill3: 1, satrouille: 1, schb3b: 1, schbeb: 1, schl3u: 1, schleu: 1, schn0c: 1, schn0ck: 1, schn0qu3: 1, schn0que: 1, schnoc: 1, schnock: 1, schnoqu3: 1, schnoque: 1, "sent-l@-p!sse": 1, "sent-l@-p1sse": 1, "sent-l@-pisse": 1, "sent-la-p!sse": 1, "sent-la-p1sse": 1, "sent-la-pisse": 1, "sott!s3ux": 1, "sott!seux": 1, sott1s3ux: 1, sott1seux: 1, sottis3ux: 1, sottiseux: 1, "sous-m3rd3": 1, "sous-merde": 1, "st3@r!qu3": 1, "st3@r1qu3": 1, "st3@riqu3": 1, "st3ar!qu3": 1, st3ar1qu3: 1, st3ariqu3: 1, "ste@r!qu3": 1, "st\xE9@r!qu3": 1, "ste@r!que": 1, "st\xE9@r!que": 1, "ste@r1qu3": 1, "st\xE9@r1qu3": 1, "ste@r1que": 1, "st\xE9@r1que": 1, "ste@riqu3": 1, "st\xE9@riqu3": 1, "ste@rique": 1, "st\xE9@rique": 1, "stear!qu3": 1, "st\xE9ar!qu3": 1, "stear!que": 1, "st\xE9ar!que": 1, stear1qu3: 1, "st\xE9ar1qu3": 1, stear1que: 1, "st\xE9ar1que": 1, steariqu3: 1, "st\xE9ariqu3": 1, stearique: 1, "st\xE9arique": 1, "t@f!0l3": 1, "t@f!0le": 1, "t@f!ol3": 1, "t@f!ole": 1, "t@f10l3": 1, "t@f10le": 1, "t@f1ol3": 1, "t@f1ole": 1, "t@fi0l3": 1, "t@fi0le": 1, "t@fiol3": 1, "t@fiole": 1, "t@nt0u53r!3": 1, "t@nt0u53r13": 1, "t@nt0u53ri3": 1, "t@nt0u5er!e": 1, "t@nt0u5er1e": 1, "t@nt0u5erie": 1, "t@nt0us3r!3": 1, "t@nt0us3r13": 1, "t@nt0us3ri3": 1, "t@nt0user!e": 1, "t@nt0user1e": 1, "t@nt0userie": 1, "t@nt0uz3": 1, "t@nt0uze": 1, "t@ntou53r!3": 1, "t@ntou53r13": 1, "t@ntou53ri3": 1, "t@ntou5er!e": 1, "t@ntou5er1e": 1, "t@ntou5erie": 1, "t@ntous3r!3": 1, "t@ntous3r13": 1, "t@ntous3ri3": 1, "t@ntouser!e": 1, "t@ntouser1e": 1, "t@ntouserie": 1, "t@ntouz3": 1, "t@ntouze": 1, "t@p3tt3": 1, "t@pette": 1, "t@rl0uz3": 1, "t@rl0uze": 1, "t@rlouz3": 1, "t@rlouze": 1, "t0c@rd": 1, t0card: 1, t3b3: 1, t3be: 1, "t3b\xE9": 1, t3t3ux: 1, t3ub3: 1, t3ube: 1, "t3ub\xE9": 1, "taf!0l3": 1, "taf!0le": 1, "taf!ol3": 1, "taf!ole": 1, taf10l3: 1, taf10le: 1, taf1ol3: 1, taf1ole: 1, tafi0l3: 1, tafi0le: 1, tafiol3: 1, tafiole: 1, "tant0u53r!3": 1, tant0u53r13: 1, tant0u53ri3: 1, "tant0u5er!e": 1, tant0u5er1e: 1, tant0u5erie: 1, "tant0us3r!3": 1, tant0us3r13: 1, tant0us3ri3: 1, "tant0user!e": 1, tant0user1e: 1, tant0userie: 1, tant0uz3: 1, tant0uze: 1, "tantou53r!3": 1, tantou53r13: 1, tantou53ri3: 1, "tantou5er!e": 1, tantou5er1e: 1, tantou5erie: 1, "tantous3r!3": 1, tantous3r13: 1, tantous3ri3: 1, "tantouser!e": 1, tantouser1e: 1, tantouserie: 1, tantouz3: 1, tantouze: 1, tap3tt3: 1, tapette: 1, tarl0uz3: 1, tarl0uze: 1, tarlouz3: 1, tarlouze: 1, tebe: 1, "teb\xE9": 1, tet3ux: 1, "t\xE9t3ux": 1, teteux: 1, "t\xE9teux": 1, teube: 1, "teub\xE9": 1, "toc@rd": 1, tocard: 1, "tr@!n33": 1, "tr@!nee": 1, "tr@1n33": 1, "tr@1nee": 1, "tr@in33": 1, "tr@\xEEn33": 1, "tr@\xEEne3": 1, "tr@\xEEn\xE93": 1, "tr@inee": 1, "tr@\xEEnee": 1, "tr@\xEEn\xE9e": 1, tr0uduc: 1, "tra!n33": 1, "tra!nee": 1, tra1n33: 1, tra1nee: 1, train33: 1, "tra\xEEn33": 1, "tra\xEEne3": 1, "tra\xEEn\xE93": 1, trainee: 1, "tra\xEEnee": 1, "tra\xEEn\xE9e": 1, trouduc: 1, "tru!@553": 1, "tru!@55e": 1, "tru!@ss3": 1, "tru!@sse": 1, "tru!a553": 1, "tru!a55e": 1, "tru!ass3": 1, "tru!asse": 1, "tru1@553": 1, "tru1@55e": 1, "tru1@ss3": 1, "tru1@sse": 1, tru1a553: 1, tru1a55e: 1, tru1ass3: 1, tru1asse: 1, "trui@553": 1, "trui@55e": 1, "trui@ss3": 1, "trui@sse": 1, truia553: 1, truia55e: 1, truiass3: 1, truiasse: 1, "v!3d@53": 1, "v!3d@s3": 1, "v!3da53": 1, "v!3das3": 1, "v!3r": 1, "v!d3-c0u!ll35": 1, "v!d3-c0u!ll3s": 1, "v!d3-cou!ll35": 1, "v!d3-cou!ll3s": 1, "v!de-c0u!lle5": 1, "v!de-c0u!lles": 1, "v!de-cou!lle5": 1, "v!de-cou!lles": 1, "v!\xE9d@53": 1, "v!ed@5e": 1, "v!\xE9d@5e": 1, "v!ed@s3": 1, "v!\xE9d@s3": 1, "v!ed@se": 1, "v!\xE9d@se": 1, "v!eda53": 1, "v!\xE9da53": 1, "v!eda5e": 1, "v!\xE9da5e": 1, "v!edas3": 1, "v!\xE9das3": 1, "v!edase": 1, "v!\xE9dase": 1, "v!er": 1, "v@ur!3n": 1, "v@ur!en": 1, "v@ur13n": 1, "v@ur1en": 1, "v@uri3n": 1, "v@urien": 1, "v13d@53": 1, "v13d@s3": 1, v13da53: 1, v13das3: 1, v13r: 1, "v1d3-c0u1ll35": 1, "v1d3-c0u1ll3s": 1, "v1d3-cou1ll35": 1, "v1d3-cou1ll3s": 1, "v1de-c0u1lle5": 1, "v1de-c0u1lles": 1, "v1de-cou1lle5": 1, "v1de-cou1lles": 1, "v1ed@53": 1, "v1\xE9d@53": 1, "v1ed@5e": 1, "v1\xE9d@5e": 1, "v1ed@s3": 1, "v1\xE9d@s3": 1, "v1ed@se": 1, "v1\xE9d@se": 1, v1eda53: 1, "v1\xE9da53": 1, v1eda5e: 1, "v1\xE9da5e": 1, v1edas3: 1, "v1\xE9das3": 1, v1edase: 1, "v1\xE9dase": 1, v1er: 1, "vaur!3n": 1, "vaur!en": 1, vaur13n: 1, vaur1en: 1, vauri3n: 1, vaurien: 1, "vi3d@53": 1, "vi3d@s3": 1, vi3da53: 1, vi3das3: 1, vi3r: 1, "vid3-c0uill35": 1, "vid3-c0uill3s": 1, "vid3-couill35": 1, "vid3-couill3s": 1, "vide-c0uille5": 1, "vide-c0uilles": 1, "vide-couille5": 1, "vide-couilles": 1, "vied@53": 1, "vi\xE9d@53": 1, "vied@5e": 1, "vi\xE9d@5e": 1, "vied@s3": 1, "vi\xE9d@s3": 1, "vied@se": 1, "vi\xE9d@se": 1, vieda53: 1, "vi\xE9da53": 1, vieda5e: 1, "vi\xE9da5e": 1, viedas3: 1, "vi\xE9das3": 1, viedase: 1, "vi\xE9dase": 1, vier: 1, "x3r0p!n3ur": 1, x3r0p1n3ur: 1, x3r0pin3ur: 1, "x3rop!n3ur": 1, x3rop1n3ur: 1, x3ropin3ur: 1, "xer0p!n3ur": 1, "x\xE9r0p!n3ur": 1, "xer0p!neur": 1, "x\xE9r0p!neur": 1, xer0p1n3ur: 1, "x\xE9r0p1n3ur": 1, xer0p1neur: 1, "x\xE9r0p1neur": 1, xer0pin3ur: 1, "x\xE9r0pin3ur": 1, xer0pineur: 1, "x\xE9r0pineur": 1, "xerop!n3ur": 1, "x\xE9rop!n3ur": 1, "xerop!neur": 1, "x\xE9rop!neur": 1, xerop1n3ur: 1, "x\xE9rop1n3ur": 1, xerop1neur: 1, "x\xE9rop1neur": 1, xeropin3ur: 1, "x\xE9ropin3ur": 1, xeropineur: 1, "x\xE9ropineur": 1, y0ud: 1, "y0up!n": 1, "y0up!n!5@t!0n": 1, "y0up!n!5at!0n": 1, "y0up!n!s@t!0n": 1, "y0up!n!sat!0n": 1, "y0up!n3": 1, "y0up!ne": 1, y0up1n: 1, "y0up1n15@t10n": 1, y0up1n15at10n: 1, "y0up1n1s@t10n": 1, y0up1n1sat10n: 1, y0up1n3: 1, y0up1ne: 1, y0upin: 1, y0upin3: 1, y0upine: 1, "y0upini5@ti0n": 1, y0upini5ati0n: 1, "y0upinis@ti0n": 1, y0upinisati0n: 1, y0utr3: 1, y0utre: 1, y3ul3: 1, yeule: 1, youd: 1, "youp!n": 1, "youp!n!5@t!on": 1, "youp!n!5at!on": 1, "youp!n!s@t!on": 1, "youp!n!sat!on": 1, "youp!n3": 1, "youp!ne": 1, youp1n: 1, "youp1n15@t1on": 1, youp1n15at1on: 1, "youp1n1s@t1on": 1, youp1n1sat1on: 1, youp1n3: 1, youp1ne: 1, youpin: 1, youpin3: 1, youpine: 1, "youpini5@tion": 1, youpini5ation: 1, "youpinis@tion": 1, youpinisation: 1, youtr3: 1, youtre: 1, zgu3gu3: 1, zguegu3: 1, "zgu\xE8gu3": 1, zguegue: 1, "zgu\xE8gue": 1 };
+  }
+});
+
+// node_modules/french-badwords-list/dist/array.js
+var require_array = __commonJS({
+  "node_modules/french-badwords-list/dist/array.js"(exports, module) {
+    module.exports = ["!mb3c!l3", "!mbec!l3", "!mb\xE9c!l3", "!mbec!le", "!mb\xE9c!le", "@brut!", "@brut1", "@bruti", "@nd0u!ll3", "@nd0u!lle", "@nd0u1ll3", "@nd0u1lle", "@nd0uill3", "@nd0uille", "@ndou!ll3", "@ndou!lle", "@ndou1ll3", "@ndou1lle", "@ndouill3", "@ndouille", "@v0rt0n", "@vorton", "1mb3c1l3", "1mbec1l3", "1mb\xE9c1l3", "1mbec1le", "1mb\xE9c1le", "35p!ng0!n", "35p!ngo!n", "35p1ng01n", "35p1ngo1n", "35ping0in", "35pingoin", "3mm@nch3", "3mm@nche", "3mm@nch\xE9", "3mm3rd3r", "3mm3rd3u53", "3mm3rd3ur", "3mm3rd3us3", "3mmanch3", "3mmanche", "3mmanch\xE9", "3mp@f3", "3mp@fe", "3mp@f\xE9", "3mp@p@0ut3", "3mp@p@0ute", "3mp@p@0ut\xE9", "3mp@p@out3", "3mp@p@oute", "3mp@p@out\xE9", "3mpaf3", "3mpafe", "3mpaf\xE9", "3mpapa0ut3", "3mpapa0ute", "3mpapa0ut\xE9", "3mpapaout3", "3mpapaoute", "3mpapaout\xE9", "3ncul3", "3ncul3r", "3ncul3ur", "3ncule", "3ncul\xE9", "3nf0!r3", "3nf0!re", "3nf0!r\xE9", "3nf01r3", "3nf01re", "3nf01r\xE9", "3nf0ir3", "3nf0ire", "3nf0ir\xE9", "3nflur3", "3nfo!r3", "3nfo!re", "3nfo!r\xE9", "3nfo1r3", "3nfo1re", "3nfo1r\xE9", "3nfoir3", "3nfoire", "3nfoir\xE9", "3nv@53l!n3ur", "3nv@53l1n3ur", "3nv@53lin3ur", "3nv@s3l!n3ur", "3nv@s3l1n3ur", "3nv@s3lin3ur", "3nva53l!n3ur", "3nva53l1n3ur", "3nva53lin3ur", "3nvas3l!n3ur", "3nvas3l1n3ur", "3nvas3lin3ur", "3p@!5", "3p@!s", "3p@15", "3p@1s", "3p@i5", "3p@is", "3pa!5", "3pa!s", "3pa15", "3pa1s", "3pai5", "3pais", "3sp!ng0!n", "3sp!ngo!n", "3sp1ng01n", "3sp1ngo1n", "3sping0in", "3spingoin", "3tr0n", "3tron", "5@g0u!n", "5@g0u1n", "5@g0uin", "5@gou!n", "5@gou1n", "5@gouin", "5@l@ud", "5@l0p", "5@l0p@rd", "5@l0p3", "5@l0pe", "5@l3", "5@le", "5@lop", "5@lop@rd", "5@lop3", "5@lope", "5@tr0u!ll3", "5@tr0u!lle", "5@tr0u1ll3", "5@tr0u1lle", "5@tr0uill3", "5@tr0uille", "5@trou!ll3", "5@trou!lle", "5@trou1ll3", "5@trou1lle", "5@trouill3", "5@trouille", "50tt!53ux", "50tt!5eux", "50tt153ux", "50tt15eux", "50tti53ux", "50tti5eux", "50u5-m3rd3", "50u5-merde", "53nt-l@-p!553", "53nt-l@-p1553", "53nt-l@-pi553", "53nt-la-p!553", "53nt-la-p1553", "53nt-la-pi553", "5ag0u!n", "5ag0u1n", "5ag0uin", "5agou!n", "5agou1n", "5agouin", "5al0p", "5al0p3", "5al0pard", "5al0pe", "5al3", "5alaud", "5ale", "5alop", "5alop3", "5alopard", "5alope", "5atr0u!ll3", "5atr0u!lle", "5atr0u1ll3", "5atr0u1lle", "5atr0uill3", "5atr0uille", "5atrou!ll3", "5atrou!lle", "5atrou1ll3", "5atrou1lle", "5atrouill3", "5atrouille", "5chb3b", "5chbeb", "5chl3u", "5chleu", "5chn0c", "5chn0ck", "5chn0qu3", "5chn0que", "5chnoc", "5chnock", "5chnoqu3", "5chnoque", "5ent-l@-p!55e", "5ent-l@-p155e", "5ent-l@-pi55e", "5ent-la-p!55e", "5ent-la-p155e", "5ent-la-pi55e", "5ott!53ux", "5ott!5eux", "5ott153ux", "5ott15eux", "5otti53ux", "5otti5eux", "5ou5-m3rd3", "5ou5-merde", "5t3@r!qu3", "5t3@r1qu3", "5t3@riqu3", "5t3ar!qu3", "5t3ar1qu3", "5t3ariqu3", "5t\xE9@r!qu3", "5te@r!que", "5t\xE9@r!que", "5te@r1qu3", "5t\xE9@r1qu3", "5te@r1que", "5t\xE9@r1que", "5te@riqu3", "5t\xE9@riqu3", "5te@rique", "5t\xE9@rique", "5tear!qu3", "5t\xE9ar!qu3", "5tear!que", "5t\xE9ar!que", "5tear1qu3", "5t\xE9ar1qu3", "5tear1que", "5t\xE9ar1que", "5teariqu3", "5t\xE9ariqu3", "5tearique", "5t\xE9arique", "abrut!", "abrut1", "abruti", "and0u!ll3", "and0u!lle", "and0u1ll3", "and0u1lle", "and0uill3", "and0uille", "andou!ll3", "andou!lle", "andou1ll3", "andou1lle", "andouill3", "andouille", "av0rt0n", "avorton", "b!@tch", "b!atch", "b!c0t", "b!cot", "b!t3", "b!t3mb0!5", "b!t3mb0!s", "b!t3mbo!5", "b!t3mbo!s", "b!te", "b!temb0!5", "b!temb0!s", "b!tembo!5", "b!tembo!s", "b@t@rd", "b0rd3l", "b0rdel", "b0uff0n", "b0ugn0ul", "B0ugn0ul!3", "b0ugn0ul!5@t!0n", "b0ugn0ul!53r", "b0ugn0ul!5at!0n", "b0ugn0ul!5er", "B0ugn0ul!e", "b0ugn0ul!s@t!0n", "b0ugn0ul!s3r", "b0ugn0ul!sat!0n", "b0ugn0ul!ser", "B0ugn0ul13", "b0ugn0ul15@t10n", "b0ugn0ul153r", "b0ugn0ul15at10n", "b0ugn0ul15er", "B0ugn0ul1e", "b0ugn0ul1s@t10n", "b0ugn0ul1s3r", "b0ugn0ul1sat10n", "b0ugn0ul1ser", "b0ugn0ul3", "b0ugn0ule", "B0ugn0uli3", "b0ugn0uli5@ti0n", "b0ugn0uli53r", "b0ugn0uli5ati0n", "b0ugn0uli5er", "B0ugn0ulie", "b0ugn0ulis@ti0n", "b0ugn0ulis3r", "b0ugn0ulisati0n", "b0ugn0uliser", "b0ugr3", "b0ugre", "b0uk@k", "b0ukak", "b0un!0ul", "b0un10ul", "b0uni0ul", "b0urd!ll3", "b0urd!lle", "b0urd1ll3", "b0urd1lle", "b0urdill3", "b0urdille", "b0us3ux", "b0useux", "b1@tch", "b1atch", "b1c0t", "b1cot", "b1t3", "b1t3mb015", "b1t3mb01s", "b1t3mbo15", "b1t3mbo1s", "b1te", "b1temb015", "b1temb01s", "b1tembo15", "b1tembo1s", "b3@uf", "b3auf", "b\xE2t@rd", "batard", "b\xE2tard", "be@uf", "beauf", "bi@tch", "biatch", "bic0t", "bicot", "bit3", "bit3mb0i5", "bit3mb0is", "bit3mboi5", "bit3mbois", "bite", "bitemb0i5", "bitemb0is", "bitemboi5", "bitembois", "bord3l", "bordel", "bouffon", "bougnoul", "Bougnoul!3", "bougnoul!5@t!on", "bougnoul!53r", "bougnoul!5at!on", "bougnoul!5er", "Bougnoul!e", "bougnoul!s@t!on", "bougnoul!s3r", "bougnoul!sat!on", "bougnoul!ser", "Bougnoul13", "bougnoul15@t1on", "bougnoul153r", "bougnoul15at1on", "bougnoul15er", "Bougnoul1e", "bougnoul1s@t1on", "bougnoul1s3r", "bougnoul1sat1on", "bougnoul1ser", "bougnoul3", "bougnoule", "Bougnouli3", "bougnouli5@tion", "bougnouli53r", "bougnouli5ation", "bougnouli5er", "Bougnoulie", "bougnoulis@tion", "bougnoulis3r", "bougnoulisation", "bougnouliser", "bougr3", "bougre", "bouk@k", "boukak", "boun!oul", "boun1oul", "bounioul", "bourd!ll3", "bourd!lle", "bourd1ll3", "bourd1lle", "bourdill3", "bourdille", "bous3ux", "bouseux", "br!53-burn35", "br!5e-burne5", "br!s3-burn3s", "br!se-burnes", "br@nl3r", "br@nl3ur", "br@nler", "br@nleur", "br@nqu3", "br@nque", "br153-burn35", "br15e-burne5", "br1s3-burn3s", "br1se-burnes", "branl3r", "branl3ur", "branler", "branleur", "branqu3", "branque", "bri53-burn35", "bri5e-burne5", "bris3-burn3s", "brise-burnes", "c@553-b0nb0n", "c@553-bonbon", "c@553-c0u!ll3", "c@553-c0u!ll35", "c@553-c0u1ll3", "c@553-c0u1ll35", "c@553-c0uill3", "c@553-c0uill35", "c@553-cou!ll3", "c@553-cou!ll35", "c@553-cou1ll3", "c@553-cou1ll35", "c@553-couill3", "c@553-couill35", "c@55e-b0nb0n", "c@55e-bonbon", "c@55e-c0u!lle", "c@55e-c0u!lle5", "c@55e-c0u1lle", "c@55e-c0u1lle5", "c@55e-c0uille", "c@55e-c0uille5", "c@55e-cou!lle", "c@55e-cou!lle5", "c@55e-cou1lle", "c@55e-cou1lle5", "c@55e-couille", "c@55e-couille5", "c@c0u", "c@cou", "c@fr3", "c@fre", "c@ld0ch3", "c@ld0che", "c@ldoch3", "c@ldoche", "c@ss3-b0nb0n", "c@ss3-bonbon", "c@ss3-c0u!ll3", "c@ss3-c0u!ll3s", "c@ss3-c0u1ll3", "c@ss3-c0u1ll3s", "c@ss3-c0uill3", "c@ss3-c0uill3s", "c@ss3-cou!ll3", "c@ss3-cou!ll3s", "c@ss3-cou1ll3", "c@ss3-cou1ll3s", "c@ss3-couill3", "c@ss3-couill3s", "c@sse-b0nb0n", "c@sse-bonbon", "c@sse-c0u!lle", "c@sse-c0u!lles", "c@sse-c0u1lle", "c@sse-c0u1lles", "c@sse-c0uille", "c@sse-c0uilles", "c@sse-cou!lle", "c@sse-cou!lles", "c@sse-cou1lle", "c@sse-cou1lles", "c@sse-couille", "c@sse-couilles", "c0ch3", "c0che", "c0n", "c0n@553", "c0n@55e", "c0n@rd", "c0n@ss3", "c0n@sse", "c0n5", "c0na553", "c0na55e", "c0nard", "c0nass3", "c0nasse", "c0nch!3r", "c0nch!er", "c0nch13r", "c0nch1er", "c0nchi3r", "c0nchier", "c0nn@553", "c0nn@55e", "c0nn@rd", "c0nn@rd3", "c0nn@rde", "c0nn@ss3", "c0nn@sse", "c0nn3", "c0nna553", "c0nna55e", "c0nnard", "c0nnard3", "c0nnarde", "c0nnass3", "c0nnasse", "c0nne", "c0ns", "c0u1ll0n", "c0u1ll0nn3r", "c0u1ll3", "c0u1ll3s", "c0uill0n", "c0uill0nn3r", "c0uill0nner", "c0uill3", "c0uill3s", "c0uille", "c0uilles", "c0un!fl3", "c0un!fle", "c0un1fl3", "c0un1fle", "c0unifl3", "c0unifle", "c0urt@ud", "c0urtaud", "ca553-b0nb0n", "ca553-bonbon", "ca553-c0u!ll3", "ca553-c0u!ll35", "ca553-c0u1ll3", "ca553-c0u1ll35", "ca553-c0uill3", "ca553-c0uill35", "ca553-cou!ll3", "ca553-cou!ll35", "ca553-cou1ll3", "ca553-cou1ll35", "ca553-couill3", "ca553-couill35", "ca55e-b0nb0n", "ca55e-bonbon", "ca55e-c0u!lle", "ca55e-c0u!lle5", "ca55e-c0u1lle", "ca55e-c0u1lle5", "ca55e-c0uille", "ca55e-c0uille5", "ca55e-cou!lle", "ca55e-cou!lle5", "ca55e-cou1lle", "ca55e-cou1lle5", "ca55e-couille", "ca55e-couille5", "cac0u", "cacou", "cafr3", "cafre", "cald0ch3", "cald0che", "caldoch3", "caldoche", "cass3-b0nb0n", "cass3-bonbon", "cass3-c0u!ll3", "cass3-c0u!ll3s", "cass3-c0u1ll3", "cass3-c0u1ll3s", "cass3-c0uill3", "cass3-c0uill3s", "cass3-cou!ll3", "cass3-cou!ll3s", "cass3-cou1ll3", "cass3-cou1ll3s", "cass3-couill3", "cass3-couill3s", "casse-b0nb0n", "casse-bonbon", "casse-c0u!lle", "casse-c0u!lles", "casse-c0u1lle", "casse-c0u1lles", "casse-c0uille", "casse-c0uilles", "casse-cou!lle", "casse-cou!lles", "casse-cou1lle", "casse-cou1lles", "casse-couille", "casse-couilles", "ch!3nn@553", "ch!3nn@ss3", "ch!3nna553", "ch!3nnass3", "ch!3r", "ch!enn@55e", "ch!enn@sse", "ch!enna55e", "ch!ennasse", "ch!er", "ch!n3t0c", "ch!n3t0qu3", "ch!n3toc", "ch!n3toqu3", "ch!net0c", "ch!net0que", "ch!netoc", "ch!netoque", "ch!nt0k", "ch!ntok", "ch@ch@r", "ch@g@553", "ch@g@55e", "ch@g@ss3", "ch@g@sse", "ch@uff@rd", "ch13nn@553", "ch13nn@ss3", "ch13nna553", "ch13nnass3", "ch13r", "ch13ur", "ch13urs", "ch1enn@55e", "ch1enn@sse", "ch1enna55e", "ch1ennasse", "ch1er", "ch1eur", "ch1eurs", "ch1n3t0c", "ch1n3t0qu3", "ch1n3toc", "ch1n3toqu3", "ch1net0c", "ch1net0que", "ch1netoc", "ch1netoque", "ch1nt0k", "ch1ntok", "chachar", "chaga553", "chaga55e", "chagass3", "chagasse", "chauffard", "chi3nn@553", "chi3nn@ss3", "chi3nna553", "chi3nnass3", "chi3r", "chi3ur", "chi3urs", "chienn@55e", "chienn@sse", "chienna55e", "chiennasse", "chier", "chieur", "chieurs", "chin3t0c", "chin3t0qu3", "chin3toc", "chin3toqu3", "chinet0c", "chinet0que", "chinetoc", "chinetoque", "chint0k", "chintok", "chl3uh", "chleuh", "chn0qu3", "chn0que", "chnoqu3", "chnoque", "coch3", "coche", "con", "con@553", "con@55e", "con@rd", "con@ss3", "con@sse", "con5", "cona553", "cona55e", "conard", "conass3", "conasse", "conch!3r", "conch!er", "conch13r", "conch1er", "conchi3r", "conchier", "conn@553", "conn@55e", "conn@rd", "conn@rd3", "conn@rde", "conn@ss3", "conn@sse", "conn3", "conna553", "conna55e", "connard", "connard3", "connarde", "connass3", "connasse", "conne", "cons", "cou1lle", "cou1lles", "cou1llon", "cou1llonner", "couill3", "couill3s", "couille", "couilles", "couillon", "couillonn3r", "couillonner", "coun!fl3", "coun!fle", "coun1fl3", "coun1fle", "counifl3", "counifle", "court@ud", "courtaud", "cr!cr!", "cr0tt3", "cr0tte", "cr0tt\xE9", "cr0u!ll@t", "cr0u!ll3", "cr0u!llat", "cr0u!lle", "cr0u1ll@t", "cr0u1ll3", "cr0u1llat", "cr0u1lle", "cr0uill@t", "cr0uill3", "cr0uillat", "cr0uille", "cr0\xFBt0n", "cr1cr1", "cr3t!n", "cr3t1n", "cr3tin", "cr3v@rd", "cr3vard", "cr3vur3", "cret!n", "cr\xE9t!n", "cret1n", "cr\xE9t1n", "cretin", "cr\xE9tin", "crev@rd", "crevard", "crevure", "cricri", "crott3", "crotte", "crott\xE9", "crou!ll@t", "crou!ll3", "crou!llat", "crou!lle", "crou1ll@t", "crou1ll3", "crou1llat", "crou1lle", "crouill@t", "crouill3", "crouillat", "crouille", "cro\xFBton", "cul", "d3b!l3", "d3b1l3", "d3bil3", "d3gu3l@ss3", "d3gu3lass3", "d3m3rd3r", "deb!l3", "d\xE9b!l3", "deb!le", "d\xE9b!le", "deb1l3", "d\xE9b1l3", "deb1le", "d\xE9b1le", "debil3", "d\xE9bil3", "debile", "d\xE9bile", "d\xE9guel@sse", "deguelasse", "d\xE9guelasse", "demerder", "d\xE9merder", "dr0u!ll3", "dr0u!lle", "dr0u1ll3", "dr0u1lle", "dr0uill3", "dr0uille", "drou!ll3", "drou!lle", "drou1ll3", "drou1lle", "drouill3", "drouille", "du schn0c", "du schnoc", "du5chn0ck", "du5chnock", "duc0n", "duc0nn0t", "ducon", "duconnot", "dug3n0ux", "dug3noux", "dugen0ux", "dugenoux", "dugl@nd", "dugland", "duschn0ck", "duschnock", "e5p!ng0!n", "e5p!ngo!n", "e5p1ng01n", "e5p1ngo1n", "e5ping0in", "e5pingoin", "emm@nche", "emm@nch\xE9", "emmanche", "emmanch\xE9", "emmerder", "emmerdeu5e", "emmerdeur", "emmerdeuse", "emp@fe", "emp@f\xE9", "emp@p@0ute", "emp@p@0ut\xE9", "emp@p@oute", "emp@p@out\xE9", "empafe", "empaf\xE9", "empapa0ute", "empapa0ut\xE9", "empapaoute", "empapaout\xE9", "encule", "encul\xE9", "enculer", "enculeur", "enf0!re", "enf0!r\xE9", "enf01re", "enf01r\xE9", "enf0ire", "enf0ir\xE9", "enflure", "enfo!re", "enfo!r\xE9", "enfo1re", "enfo1r\xE9", "enfoire", "enfoir\xE9", "env@5el!neur", "env@5el1neur", "env@5elineur", "env@sel!neur", "env@sel1neur", "env@selineur", "enva5el!neur", "enva5el1neur", "enva5elineur", "envasel!neur", "envasel1neur", "envaselineur", "ep@!5", "\xE9p@!5", "ep@!s", "\xE9p@!s", "ep@15", "\xE9p@15", "ep@1s", "\xE9p@1s", "ep@i5", "\xE9p@i5", "ep@is", "\xE9p@is", "epa!5", "\xE9pa!5", "epa!s", "\xE9pa!s", "epa15", "\xE9pa15", "epa1s", "\xE9pa1s", "epai5", "\xE9pai5", "epais", "\xE9pais", "esp!ng0!n", "esp!ngo!n", "esp1ng01n", "esp1ngo1n", "esping0in", "espingoin", "etr0n", "\xE9tr0n", "etron", "\xE9tron", "f!0tt3", "f!0tte", "f!ott3", "f!otte", "f0ut3ur", "f0uteur", "f0utr3", "f0utre", "f10tt3", "f10tte", "f1ott3", "f1otte", "f31gn@ss3", "f3ign@ss3", "f3ignass3", "FDP", "fe1gnasse", "feign@sse", "feignasse", "fi0tt3", "fi0tte", "fiott3", "fiotte", "fout3ur", "fouteur", "foutr3", "foutre", "fr!tz", "fr1tz", "fritz", "fum!3r", "fum!er", "fum13r", "fum1er", "fumi3r", "fumier", "g@rc3", "g@rce", "g@up3", "g@upe", "G0d0n", "g0g0l", "g0\xEF", "g0u!ll@nd", "g0u!lland", "g0u!n3", "g0u!ne", "g0u1ll@nd", "g0u1lland", "g0u1n3", "g0u1ne", "g0uill@nd", "g0uilland", "g0uin3", "g0uine", "g0urd3", "g0urde", "g0urg@nd!n3", "g0urg@nd!ne", "g0urg@nd1n3", "g0urg@nd1ne", "g0urg@ndin3", "g0urg@ndine", "g0urgand!n3", "g0urgand!ne", "g0urgand1n3", "g0urgand1ne", "g0urgandin3", "g0urgandine", "garc3", "garce", "gaup3", "gaupe", "GDM", "gl@nd", "gl@nd0u!ll0u", "gl@nd0u1ll0u", "gl@nd0uill0u", "gl@nd3u53", "gl@nd3ur", "gl@nd3us3", "gl@ndeu5e", "gl@ndeur", "gl@ndeuse", "gl@ndou!llou", "gl@ndou1llou", "gl@ndouillou", "gl@ndu", "gland", "gland0u!ll0u", "gland0u1ll0u", "gland0uill0u", "gland3u53", "gland3ur", "gland3us3", "glandeu5e", "glandeur", "glandeuse", "glandou!llou", "glandou1llou", "glandouillou", "glandu", "gn0ul", "gn0ul3", "gn0ule", "gnoul", "gnoul3", "gnoule", "Godon", "gogol", "go\xEF", "gou!ll@nd", "gou!lland", "gou!n3", "gou!ne", "gou1ll@nd", "gou1lland", "gou1n3", "gou1ne", "gouill@nd", "gouilland", "gouin3", "gouine", "gourd3", "gourde", "gourg@nd!n3", "gourg@nd!ne", "gourg@nd1n3", "gourg@nd1ne", "gourg@ndin3", "gourg@ndine", "gourgand!n3", "gourgand!ne", "gourgand1n3", "gourgand1ne", "gourgandin3", "gourgandine", "gr0gn@553", "gr0gn@55e", "gr0gn@ss3", "gr0gn@sse", "gr0gna553", "gr0gna55e", "gr0gnass3", "gr0gnasse", "grogn@553", "grogn@55e", "grogn@ss3", "grogn@sse", "grogna553", "grogna55e", "grognass3", "grognasse", "gu!nd0ul3", "gu!nd0ule", "gu!ndoul3", "gu!ndoule", "gu1nd0ul3", "gu1nd0ule", "gu1ndoul3", "gu1ndoule", "gu3n!ch3", "gu3n1ch3", "gu3nich3", "guen!che", "guen1che", "gueniche", "guind0ul3", "guind0ule", "guindoul3", "guindoule", "imb3cil3", "imbecil3", "imb\xE9cil3", "imbecile", "imb\xE9cile", "j3@n-f0utr3", "j3@n-foutr3", "j3an-f0utr3", "j3an-foutr3", "je@n-f0utre", "je@n-foutre", "jean-f0utre", "jean-foutre", "k!k00", "k!k0u", "k!koo", "k!kou", "k1k00", "k1k0u", "k1koo", "k1kou", "kik00", "kik0u", "kikoo", "kikou", "Kr@ut", "Kraut", "l@ch3ux", "l@cheux", "l@v3tt3", "l@vette", "l0p3tt3", "l0pette", "lach3ux", "l\xE2ch3ux", "lacheux", "l\xE2cheux", "lav3tt3", "lavette", "lop3tt3", "lopette", "m!53r@bl3", "m!53rabl3", "m!5\xE9r@bl3", "m!5er@ble", "m!5\xE9r@ble", "m!5erabl3", "m!5\xE9rabl3", "m!5erable", "m!5\xE9rable", "m!cht0", "m!chto", "m!n@bl3", "m!n@ble", "m!nabl3", "m!nable", "m!nu5", "m!nus", "m!s3r@bl3", "m!s3rabl3", "m!ser@bl3", "m!s\xE9r@bl3", "m!ser@ble", "m!s\xE9r@ble", "m!serabl3", "m!s\xE9rabl3", "m!serable", "m!s\xE9rable", "m@g0t", "m@got", "m@k0um3", "m@k0ume", "m@k0um\xE9", "m@koum3", "m@koume", "m@koum\xE9", "m@nch3", "m@nche", "m@ng3-m3rd3", "m@nge-merde", "m@rch@nd0t", "m@rch@ndot", "m@rg0u!ll!5t3", "m@rg0u!ll!5te", "m@rg0u!ll!st3", "m@rg0u!ll!ste", "m@rg0u1ll15t3", "m@rg0u1ll15te", "m@rg0u1ll1st3", "m@rg0u1ll1ste", "m@rg0uilli5t3", "m@rg0uilli5te", "m@rg0uillist3", "m@rg0uilliste", "m@rgou!ll!5t3", "m@rgou!ll!5te", "m@rgou!ll!st3", "m@rgou!ll!ste", "m@rgou1ll15t3", "m@rgou1ll15te", "m@rgou1ll1st3", "m@rgou1ll1ste", "m@rgouilli5t3", "m@rgouilli5te", "m@rgouillist3", "m@rgouilliste", "m@uv!3tt3", "m@uv!ette", "m@uv13tt3", "m@uv1ette", "m@uvi3tt3", "m@uviette", "m0!n@!ll3", "m0!n@!lle", "m0!n5-qu3-r!3n", "m0!n5-que-r!en", "m0!na!ll3", "m0!na!lle", "m0!ns-qu3-r!3n", "m0!ns-que-r!en", "m01n@1ll3", "m01n@1lle", "m01n5-qu3-r13n", "m01n5-que-r1en", "m01na1ll3", "m01na1lle", "m01ns-qu3-r13n", "m01ns-que-r1en", "m0in@ill3", "m0in@ille", "m0in5-qu3-ri3n", "m0in5-que-rien", "m0inaill3", "m0inaille", "m0ins-qu3-ri3n", "m0ins-que-rien", "m0n@c@!ll3", "m0n@c@!lle", "m0n@c@1ll3", "m0n@c@1lle", "m0n@c@ill3", "m0n@c@ille", "m0naca!ll3", "m0naca!lle", "m0naca1ll3", "m0naca1lle", "m0nacaill3", "m0nacaille", "m0r!c@ud", "m0r!caud", "m0r1c@ud", "m0r1caud", "m0ric@ud", "m0ricaud", "m153r@bl3", "m153rabl3", "m15er@bl3", "m15\xE9r@bl3", "m15er@ble", "m15\xE9r@ble", "m15erabl3", "m15\xE9rabl3", "m15erable", "m15\xE9rable", "m1cht0", "m1chto", "m1n@bl3", "m1n@ble", "m1nabl3", "m1nable", "m1nu5", "m1nus", "m1s3r@bl3", "m1s3rabl3", "m1ser@bl3", "m1s\xE9r@bl3", "m1ser@ble", "m1s\xE9r@ble", "m1serabl3", "m1s\xE9rabl3", "m1serable", "m1s\xE9rable", "m3rd@!ll0n", "m3rd@!ll3", "m3rd@!llon", "m3rd@1ll0n", "m3rd@1ll3", "m3rd@1llon", "m3rd@ill0n", "m3rd@ill3", "m3rd@illon", "m3rd0u!ll@rd", "m3rd0u!llard", "m3rd0u1ll@rd", "m3rd0u1llard", "m3rd0uill@rd", "m3rd0uillard", "m3rd3", "m3rd3ux", "m3rda!ll0n", "m3rda!ll3", "m3rda!llon", "m3rda1ll0n", "m3rda1ll3", "m3rda1llon", "m3rdaill0n", "m3rdaill3", "m3rdaillon", "m3rdou!ll@rd", "m3rdou!llard", "m3rdou1ll@rd", "m3rdou1llard", "m3rdouill@rd", "m3rdouillard", "mag0t", "magot", "mak0um3", "mak0ume", "mak0um\xE9", "makoum3", "makoume", "makoum\xE9", "manch3", "manche", "mang3-m3rd3", "mange-merde", "marchand0t", "marchandot", "marg0u!ll!5t3", "marg0u!ll!5te", "marg0u!ll!st3", "marg0u!ll!ste", "marg0u1ll15t3", "marg0u1ll15te", "marg0u1ll1st3", "marg0u1ll1ste", "marg0uilli5t3", "marg0uilli5te", "marg0uillist3", "marg0uilliste", "margou!ll!5t3", "margou!ll!5te", "margou!ll!st3", "margou!ll!ste", "margou1ll15t3", "margou1ll15te", "margou1ll1st3", "margou1ll1ste", "margouilli5t3", "margouilli5te", "margouillist3", "margouilliste", "mauv!3tt3", "mauv!ette", "mauv13tt3", "mauv1ette", "mauvi3tt3", "mauviette", "merd@!ll0n", "merd@!lle", "merd@!llon", "merd@1ll0n", "merd@1lle", "merd@1llon", "merd@ill0n", "merd@ille", "merd@illon", "merd0u!ll@rd", "merd0u!llard", "merd0u1ll@rd", "merd0u1llard", "merd0uill@rd", "merd0uillard", "merda!ll0n", "merda!lle", "merda!llon", "merda1ll0n", "merda1lle", "merda1llon", "merdaill0n", "merdaille", "merdaillon", "merde", "merdeux", "merdou!ll@rd", "merdou!llard", "merdou1ll@rd", "merdou1llard", "merdouill@rd", "merdouillard", "mi53r@bl3", "mi53rabl3", "mi5er@bl3", "mi5\xE9r@bl3", "mi5er@ble", "mi5\xE9r@ble", "mi5erabl3", "mi5\xE9rabl3", "mi5erable", "mi5\xE9rable", "micht0", "michto", "min@bl3", "min@ble", "minabl3", "minable", "minu5", "minus", "mis3r@bl3", "mis3rabl3", "miser@bl3", "mis\xE9r@bl3", "miser@ble", "mis\xE9r@ble", "miserabl3", "mis\xE9rabl3", "miserable", "mis\xE9rable", "mo!n@!ll3", "mo!n@!lle", "mo!n5-qu3-r!3n", "mo!n5-que-r!en", "mo!na!ll3", "mo!na!lle", "mo!ns-qu3-r!3n", "mo!ns-que-r!en", "mo1n@1ll3", "mo1n@1lle", "mo1n5-qu3-r13n", "mo1n5-que-r1en", "mo1na1ll3", "mo1na1lle", "mo1ns-qu3-r13n", "mo1ns-que-r1en", "moin@ill3", "moin@ille", "moin5-qu3-ri3n", "moin5-que-rien", "moinaill3", "moinaille", "moins-qu3-ri3n", "moins-que-rien", "mon@c@!ll3", "mon@c@!lle", "mon@c@1ll3", "mon@c@1lle", "mon@c@ill3", "mon@c@ille", "monaca!ll3", "monaca!lle", "monaca1ll3", "monaca1lle", "monacaill3", "monacaille", "mor!c@ud", "mor!caud", "mor1c@ud", "mor1caud", "moric@ud", "moricaud", "n!@!53ux", "n!@!5eux", "n!@!s3ux", "n!@!seux", "n!@c", "n!@k0u3", "n!@k0ue", "n!@k0u\xE9", "n!@kou3", "n!@koue", "n!@kou\xE9", "n!a!53ux", "n!a!5eux", "n!a!s3ux", "n!a!seux", "n!ac", "n!ak0u3", "n!ak0ue", "n!ak0u\xE9", "n!akou3", "n!akoue", "n!akou\xE9", "n!qu3", "n!qu3r", "n!que", "n!quer", "n@s3", "n@se", "n@z3", "n@ze", "n1@153ux", "n1@15eux", "n1@1s3ux", "n1@1seux", "n1@c", "n1@k0u3", "n1@k0ue", "n1@k0u\xE9", "n1@kou3", "n1@koue", "n1@kou\xE9", "n1a153ux", "n1a15eux", "n1a1s3ux", "n1a1seux", "n1ac", "n1ak0u3", "n1ak0ue", "n1ak0u\xE9", "n1akou3", "n1akoue", "n1akou\xE9", "n1qu3", "n1qu3r", "n1que", "n1quer", "n3gr0", "n3gro", "nas3", "nase", "naz3", "naze", "negr0", "n\xE9gr0", "negro", "n\xE9gro", "ni@c", "ni@i53ux", "ni@i5eux", "ni@is3ux", "ni@iseux", "ni@k0u3", "ni@k0ue", "ni@k0u\xE9", "ni@kou3", "ni@koue", "ni@kou\xE9", "niac", "niai53ux", "niai5eux", "niais3ux", "niaiseux", "niak0u3", "niak0ue", "niak0u\xE9", "niakou3", "niakoue", "niakou\xE9", "niqu3", "niqu3r", "nique", "niquer", "NTM", "p!550u", "p!55ou", "p!gn0uf", "p!gnouf", "p!ss0u", "p!ssou", "p@k05", "p@k0s", "p@ko5", "p@kos", "p@n0ufl3", "p@n0ufle", "p@noufl3", "p@noufle", "p@t@r!n", "p@t@r1n", "p@t@rin", "p0rc@5", "p0rc@553", "p0rc@55e", "p0rc@s", "p0rc@ss3", "p0rc@sse", "p0rca5", "p0rca553", "p0rca55e", "p0rcas", "p0rcass3", "p0rcasse", "p0uc@v", "p0ucav", "p0uf", "p0uf!@553", "p0uf!@55e", "p0uf!@ss3", "p0uf!@sse", "p0uf!a553", "p0uf!a55e", "p0uf!ass3", "p0uf!asse", "p0uf1@553", "p0uf1@55e", "p0uf1@ss3", "p0uf1@sse", "p0uf1a553", "p0uf1a55e", "p0uf1ass3", "p0uf1asse", "p0uff!@553", "p0uff!@55e", "p0uff!@ss3", "p0uff!@sse", "p0uff!a553", "p0uff!a55e", "p0uff!ass3", "p0uff!asse", "p0uff1@553", "p0uff1@55e", "p0uff1@ss3", "p0uff1@sse", "p0uff1a553", "p0uff1a55e", "p0uff1ass3", "p0uff1asse", "p0uffi@553", "p0uffi@55e", "p0uffi@ss3", "p0uffi@sse", "p0uffia553", "p0uffia55e", "p0uffiass3", "p0uffiasse", "p0ufi@553", "p0ufi@55e", "p0ufi@ss3", "p0ufi@sse", "p0ufia553", "p0ufia55e", "p0ufiass3", "p0ufiasse", "p0und3", "p0unde", "p0und\xE9", "p0urr!tur3", "p0urr!ture", "p0urr1tur3", "p0urr1ture", "p0urritur3", "p0urriture", "p1550u", "p155ou", "p1gn0uf", "p1gnouf", "p1mb\xEAch3", "p1mb\xEAche", "p1ss0u", "p1ss3ux", "p1sseux", "p1ssou", "p3cqu3", "p3d@l3", "p3d0qu3", "p3d3", "p3dal3", "p3doqu3", "p3qu3n@ud", "p3qu3naud", "p3t", "p3t@553", "p3t@ss3", "p3t3ux", "p3ta553", "p3tass3", "pak05", "pak0s", "pako5", "pakos", "pan0ufl3", "pan0ufle", "panoufl3", "panoufle", "patar!n", "patar1n", "patarin", "PD", "pecque", "ped@l3", "p\xE9d@l3", "ped@le", "p\xE9d@le", "ped0qu3", "p\xE9d0qu3", "ped0que", "p\xE9d0que", "pedal3", "p\xE9dal3", "pedale", "p\xE9dale", "pede", "p\xE9d\xE9", "pedoqu3", "p\xE9doqu3", "pedoque", "p\xE9doque", "pequ3n@ud", "p\xE9qu3n@ud", "pequ3naud", "p\xE9qu3naud", "pequen@ud", "p\xE9quen@ud", "pequenaud", "p\xE9quenaud", "pet", "p\xE9t@553", "pet@55e", "p\xE9t@55e", "pet@ss3", "p\xE9t@ss3", "pet@sse", "p\xE9t@sse", "peta553", "p\xE9ta553", "peta55e", "p\xE9ta55e", "petass3", "p\xE9tass3", "petasse", "p\xE9tasse", "peteux", "p\xE9teux", "pi550u", "pi55ou", "pign0uf", "pignouf", "pimb\xEAch3", "pimb\xEAche", "piss0u", "piss3ux", "pisseux", "pissou", "pl0uc", "pl3utr3", "pleutre", "plouc", "porc@5", "porc@553", "porc@55e", "porc@s", "porc@ss3", "porc@sse", "porca5", "porca553", "porca55e", "porcas", "porcass3", "porcasse", "pouc@v", "poucav", "pouf", "pouf!@553", "pouf!@55e", "pouf!@ss3", "pouf!@sse", "pouf!a553", "pouf!a55e", "pouf!ass3", "pouf!asse", "pouf1@553", "pouf1@55e", "pouf1@ss3", "pouf1@sse", "pouf1a553", "pouf1a55e", "pouf1ass3", "pouf1asse", "pouff!@553", "pouff!@55e", "pouff!@ss3", "pouff!@sse", "pouff!a553", "pouff!a55e", "pouff!ass3", "pouff!asse", "pouff1@553", "pouff1@55e", "pouff1@ss3", "pouff1@sse", "pouff1a553", "pouff1a55e", "pouff1ass3", "pouff1asse", "pouffi@553", "pouffi@55e", "pouffi@ss3", "pouffi@sse", "pouffia553", "pouffia55e", "pouffiass3", "pouffiasse", "poufi@553", "poufi@55e", "poufi@ss3", "poufi@sse", "poufia553", "poufia55e", "poufiass3", "poufiasse", "pound3", "pounde", "pound\xE9", "pourr!tur3", "pourr!ture", "pourr1tur3", "pourr1ture", "pourritur3", "pourriture", "pun@!53", "pun@!5e", "pun@!s3", "pun@!se", "pun@153", "pun@15e", "pun@1s3", "pun@1se", "pun@i53", "pun@i5e", "pun@is3", "pun@ise", "puna!53", "puna!5e", "puna!s3", "puna!se", "puna153", "puna15e", "puna1s3", "puna1se", "punai53", "punai5e", "punais3", "punaise", "put!n", "put@!n", "put@1n", "put@in", "put1n", "put3", "puta!n", "puta1n", "putain", "pute", "putin", "qu3ut@rd", "qu3utard", "queut@rd", "queutard", "r!p0p33", "r!p0pe3", "r!p0p\xE93", "r!p0pee", "r!p0p\xE9e", "r!pop33", "r!pope3", "r!pop\xE93", "r!popee", "r!pop\xE9e", "r@clur3", "r@clure", "r@t0n", "r@ton", "r05b!f", "r05b1f", "r05bif", "r0b35p!3rr0t", "r0b35p13rr0t", "r0b35pi3rr0t", "r0b3sp!3rr0t", "r0b3sp13rr0t", "r0b3spi3rr0t", "r0be5p!err0t", "r0be5p1err0t", "r0be5pierr0t", "r0besp!err0t", "r0besp1err0t", "r0bespierr0t", "r0sb!f", "r0sb1f", "r0sbif", "r0ulur3", "r0ulure", "r1p0p33", "r1p0pe3", "r1p0p\xE93", "r1p0pee", "r1p0p\xE9e", "r1pop33", "r1pope3", "r1pop\xE93", "r1popee", "r1pop\xE9e", "raclur3", "raclure", "rat0n", "raton", "rip0p33", "rip0pe3", "rip0p\xE93", "rip0pee", "rip0p\xE9e", "ripop33", "ripope3", "ripop\xE93", "ripopee", "ripop\xE9e", "ro5b!f", "ro5b1f", "ro5bif", "rob35p!3rrot", "rob35p13rrot", "rob35pi3rrot", "rob3sp!3rrot", "rob3sp13rrot", "rob3spi3rrot", "robe5p!errot", "robe5p1errot", "robe5pierrot", "robesp!errot", "robesp1errot", "robespierrot", "rosb!f", "rosb1f", "rosbif", "roulur3", "roulure", "s@g0u!n", "s@g0u1n", "s@g0uin", "s@gou!n", "s@gou1n", "s@gouin", "s@l@ud", "s@l0p", "s@l0p@rd", "s@l0p3", "s@l0p3r13", "s@l0p3ri3", "s@l0pe", "s@l3", "s@le", "s@lop", "s@lop@rd", "s@lop3", "s@lop3ri3", "s@lope", "s@loperie", "s@tr0u!ll3", "s@tr0u!lle", "s@tr0u1ll3", "s@tr0u1lle", "s@tr0uill3", "s@tr0uille", "s@trou!ll3", "s@trou!lle", "s@trou1ll3", "s@trou1lle", "s@trouill3", "s@trouille", "s0tt!s3ux", "s0tt!seux", "s0tt1s3ux", "s0tt1seux", "s0ttis3ux", "s0ttiseux", "s0us-m3rd3", "s0us-merde", "s3nt-l@-p!ss3", "s3nt-l@-p1ss3", "s3nt-l@-piss3", "s3nt-la-p!ss3", "s3nt-la-p1ss3", "s3nt-la-piss3", "sag0u!n", "sag0u1n", "sag0uin", "sagou!n", "sagou1n", "sagouin", "sal0p", "sal0p3", "sal0pard", "sal0pe", "sal0perie", "sal3", "salaud", "sale", "salop", "salop3", "salop3ri3", "salopard", "salope", "saloper1e", "saloperie", "satr0u!ll3", "satr0u!lle", "satr0u1ll3", "satr0u1lle", "satr0uill3", "satr0uille", "satrou!ll3", "satrou!lle", "satrou1ll3", "satrou1lle", "satrouill3", "satrouille", "schb3b", "schbeb", "schl3u", "schleu", "schn0c", "schn0ck", "schn0qu3", "schn0que", "schnoc", "schnock", "schnoqu3", "schnoque", "sent-l@-p!sse", "sent-l@-p1sse", "sent-l@-pisse", "sent-la-p!sse", "sent-la-p1sse", "sent-la-pisse", "sott!s3ux", "sott!seux", "sott1s3ux", "sott1seux", "sottis3ux", "sottiseux", "sous-m3rd3", "sous-merde", "st3@r!qu3", "st3@r1qu3", "st3@riqu3", "st3ar!qu3", "st3ar1qu3", "st3ariqu3", "ste@r!qu3", "st\xE9@r!qu3", "ste@r!que", "st\xE9@r!que", "ste@r1qu3", "st\xE9@r1qu3", "ste@r1que", "st\xE9@r1que", "ste@riqu3", "st\xE9@riqu3", "ste@rique", "st\xE9@rique", "stear!qu3", "st\xE9ar!qu3", "stear!que", "st\xE9ar!que", "stear1qu3", "st\xE9ar1qu3", "stear1que", "st\xE9ar1que", "steariqu3", "st\xE9ariqu3", "stearique", "st\xE9arique", "t@f!0l3", "t@f!0le", "t@f!ol3", "t@f!ole", "t@f10l3", "t@f10le", "t@f1ol3", "t@f1ole", "t@fi0l3", "t@fi0le", "t@fiol3", "t@fiole", "t@nt0u53r!3", "t@nt0u53r13", "t@nt0u53ri3", "t@nt0u5er!e", "t@nt0u5er1e", "t@nt0u5erie", "t@nt0us3r!3", "t@nt0us3r13", "t@nt0us3ri3", "t@nt0user!e", "t@nt0user1e", "t@nt0userie", "t@nt0uz3", "t@nt0uze", "t@ntou53r!3", "t@ntou53r13", "t@ntou53ri3", "t@ntou5er!e", "t@ntou5er1e", "t@ntou5erie", "t@ntous3r!3", "t@ntous3r13", "t@ntous3ri3", "t@ntouser!e", "t@ntouser1e", "t@ntouserie", "t@ntouz3", "t@ntouze", "t@p3tt3", "t@pette", "t@rl0uz3", "t@rl0uze", "t@rlouz3", "t@rlouze", "t0c@rd", "t0card", "t3b3", "t3be", "t3b\xE9", "t3t3ux", "t3ub3", "t3ube", "t3ub\xE9", "taf!0l3", "taf!0le", "taf!ol3", "taf!ole", "taf10l3", "taf10le", "taf1ol3", "taf1ole", "tafi0l3", "tafi0le", "tafiol3", "tafiole", "tant0u53r!3", "tant0u53r13", "tant0u53ri3", "tant0u5er!e", "tant0u5er1e", "tant0u5erie", "tant0us3r!3", "tant0us3r13", "tant0us3ri3", "tant0user!e", "tant0user1e", "tant0userie", "tant0uz3", "tant0uze", "tantou53r!3", "tantou53r13", "tantou53ri3", "tantou5er!e", "tantou5er1e", "tantou5erie", "tantous3r!3", "tantous3r13", "tantous3ri3", "tantouser!e", "tantouser1e", "tantouserie", "tantouz3", "tantouze", "tap3tt3", "tapette", "tarl0uz3", "tarl0uze", "tarlouz3", "tarlouze", "tebe", "teb\xE9", "tet3ux", "t\xE9t3ux", "teteux", "t\xE9teux", "teube", "teub\xE9", "toc@rd", "tocard", "tr@!n33", "tr@!nee", "tr@1n33", "tr@1nee", "tr@in33", "tr@\xEEn33", "tr@\xEEne3", "tr@\xEEn\xE93", "tr@inee", "tr@\xEEnee", "tr@\xEEn\xE9e", "tr0uduc", "tra!n33", "tra!nee", "tra1n33", "tra1nee", "train33", "tra\xEEn33", "tra\xEEne3", "tra\xEEn\xE93", "trainee", "tra\xEEnee", "tra\xEEn\xE9e", "trouduc", "tru!@553", "tru!@55e", "tru!@ss3", "tru!@sse", "tru!a553", "tru!a55e", "tru!ass3", "tru!asse", "tru1@553", "tru1@55e", "tru1@ss3", "tru1@sse", "tru1a553", "tru1a55e", "tru1ass3", "tru1asse", "trui@553", "trui@55e", "trui@ss3", "trui@sse", "truia553", "truia55e", "truiass3", "truiasse", "v!3d@53", "v!3d@s3", "v!3da53", "v!3das3", "v!3r", "v!d3-c0u!ll35", "v!d3-c0u!ll3s", "v!d3-cou!ll35", "v!d3-cou!ll3s", "v!de-c0u!lle5", "v!de-c0u!lles", "v!de-cou!lle5", "v!de-cou!lles", "v!\xE9d@53", "v!ed@5e", "v!\xE9d@5e", "v!ed@s3", "v!\xE9d@s3", "v!ed@se", "v!\xE9d@se", "v!eda53", "v!\xE9da53", "v!eda5e", "v!\xE9da5e", "v!edas3", "v!\xE9das3", "v!edase", "v!\xE9dase", "v!er", "v@ur!3n", "v@ur!en", "v@ur13n", "v@ur1en", "v@uri3n", "v@urien", "v13d@53", "v13d@s3", "v13da53", "v13das3", "v13r", "v1d3-c0u1ll35", "v1d3-c0u1ll3s", "v1d3-cou1ll35", "v1d3-cou1ll3s", "v1de-c0u1lle5", "v1de-c0u1lles", "v1de-cou1lle5", "v1de-cou1lles", "v1ed@53", "v1\xE9d@53", "v1ed@5e", "v1\xE9d@5e", "v1ed@s3", "v1\xE9d@s3", "v1ed@se", "v1\xE9d@se", "v1eda53", "v1\xE9da53", "v1eda5e", "v1\xE9da5e", "v1edas3", "v1\xE9das3", "v1edase", "v1\xE9dase", "v1er", "vaur!3n", "vaur!en", "vaur13n", "vaur1en", "vauri3n", "vaurien", "vi3d@53", "vi3d@s3", "vi3da53", "vi3das3", "vi3r", "vid3-c0uill35", "vid3-c0uill3s", "vid3-couill35", "vid3-couill3s", "vide-c0uille5", "vide-c0uilles", "vide-couille5", "vide-couilles", "vied@53", "vi\xE9d@53", "vied@5e", "vi\xE9d@5e", "vied@s3", "vi\xE9d@s3", "vied@se", "vi\xE9d@se", "vieda53", "vi\xE9da53", "vieda5e", "vi\xE9da5e", "viedas3", "vi\xE9das3", "viedase", "vi\xE9dase", "vier", "x3r0p!n3ur", "x3r0p1n3ur", "x3r0pin3ur", "x3rop!n3ur", "x3rop1n3ur", "x3ropin3ur", "xer0p!n3ur", "x\xE9r0p!n3ur", "xer0p!neur", "x\xE9r0p!neur", "xer0p1n3ur", "x\xE9r0p1n3ur", "xer0p1neur", "x\xE9r0p1neur", "xer0pin3ur", "x\xE9r0pin3ur", "xer0pineur", "x\xE9r0pineur", "xerop!n3ur", "x\xE9rop!n3ur", "xerop!neur", "x\xE9rop!neur", "xerop1n3ur", "x\xE9rop1n3ur", "xerop1neur", "x\xE9rop1neur", "xeropin3ur", "x\xE9ropin3ur", "xeropineur", "x\xE9ropineur", "y0ud", "y0up!n", "y0up!n!5@t!0n", "y0up!n!5at!0n", "y0up!n!s@t!0n", "y0up!n!sat!0n", "y0up!n3", "y0up!ne", "y0up1n", "y0up1n15@t10n", "y0up1n15at10n", "y0up1n1s@t10n", "y0up1n1sat10n", "y0up1n3", "y0up1ne", "y0upin", "y0upin3", "y0upine", "y0upini5@ti0n", "y0upini5ati0n", "y0upinis@ti0n", "y0upinisati0n", "y0utr3", "y0utre", "y3ul3", "yeule", "youd", "youp!n", "youp!n!5@t!on", "youp!n!5at!on", "youp!n!s@t!on", "youp!n!sat!on", "youp!n3", "youp!ne", "youp1n", "youp1n15@t1on", "youp1n15at1on", "youp1n1s@t1on", "youp1n1sat1on", "youp1n3", "youp1ne", "youpin", "youpin3", "youpine", "youpini5@tion", "youpini5ation", "youpinis@tion", "youpinisation", "youtr3", "youtre", "zgu3gu3", "zguegu3", "zgu\xE8gu3", "zguegue", "zgu\xE8gue"];
+  }
+});
+
+// node_modules/french-badwords-list/dist/regexp.js
+var require_regexp = __commonJS({
+  "node_modules/french-badwords-list/dist/regexp.js"(exports, module) {
+    module.exports = /\b(!mb3c!l3|!mbec!l3|!mbéc!l3|!mbec!le|!mbéc!le|@brut!|@brut1|@bruti|@nd0u!ll3|@nd0u!lle|@nd0u1ll3|@nd0u1lle|@nd0uill3|@nd0uille|@ndou!ll3|@ndou!lle|@ndou1ll3|@ndou1lle|@ndouill3|@ndouille|@v0rt0n|@vorton|1mb3c1l3|1mbec1l3|1mbéc1l3|1mbec1le|1mbéc1le|35p!ng0!n|35p!ngo!n|35p1ng01n|35p1ngo1n|35ping0in|35pingoin|3mm@nch3|3mm@nche|3mm@nché|3mm3rd3r|3mm3rd3u53|3mm3rd3ur|3mm3rd3us3|3mmanch3|3mmanche|3mmanché|3mp@f3|3mp@fe|3mp@fé|3mp@p@0ut3|3mp@p@0ute|3mp@p@0uté|3mp@p@out3|3mp@p@oute|3mp@p@outé|3mpaf3|3mpafe|3mpafé|3mpapa0ut3|3mpapa0ute|3mpapa0uté|3mpapaout3|3mpapaoute|3mpapaouté|3ncul3|3ncul3r|3ncul3ur|3ncule|3nculé|3nf0!r3|3nf0!re|3nf0!ré|3nf01r3|3nf01re|3nf01ré|3nf0ir3|3nf0ire|3nf0iré|3nflur3|3nfo!r3|3nfo!re|3nfo!ré|3nfo1r3|3nfo1re|3nfo1ré|3nfoir3|3nfoire|3nfoiré|3nv@53l!n3ur|3nv@53l1n3ur|3nv@53lin3ur|3nv@s3l!n3ur|3nv@s3l1n3ur|3nv@s3lin3ur|3nva53l!n3ur|3nva53l1n3ur|3nva53lin3ur|3nvas3l!n3ur|3nvas3l1n3ur|3nvas3lin3ur|3p@!5|3p@!s|3p@15|3p@1s|3p@i5|3p@is|3pa!5|3pa!s|3pa15|3pa1s|3pai5|3pais|3sp!ng0!n|3sp!ngo!n|3sp1ng01n|3sp1ngo1n|3sping0in|3spingoin|3tr0n|3tron|5@g0u!n|5@g0u1n|5@g0uin|5@gou!n|5@gou1n|5@gouin|5@l@ud|5@l0p|5@l0p@rd|5@l0p3|5@l0pe|5@l3|5@le|5@lop|5@lop@rd|5@lop3|5@lope|5@tr0u!ll3|5@tr0u!lle|5@tr0u1ll3|5@tr0u1lle|5@tr0uill3|5@tr0uille|5@trou!ll3|5@trou!lle|5@trou1ll3|5@trou1lle|5@trouill3|5@trouille|50tt!53ux|50tt!5eux|50tt153ux|50tt15eux|50tti53ux|50tti5eux|50u5-m3rd3|50u5-merde|53nt-l@-p!553|53nt-l@-p1553|53nt-l@-pi553|53nt-la-p!553|53nt-la-p1553|53nt-la-pi553|5ag0u!n|5ag0u1n|5ag0uin|5agou!n|5agou1n|5agouin|5al0p|5al0p3|5al0pard|5al0pe|5al3|5alaud|5ale|5alop|5alop3|5alopard|5alope|5atr0u!ll3|5atr0u!lle|5atr0u1ll3|5atr0u1lle|5atr0uill3|5atr0uille|5atrou!ll3|5atrou!lle|5atrou1ll3|5atrou1lle|5atrouill3|5atrouille|5chb3b|5chbeb|5chl3u|5chleu|5chn0c|5chn0ck|5chn0qu3|5chn0que|5chnoc|5chnock|5chnoqu3|5chnoque|5ent-l@-p!55e|5ent-l@-p155e|5ent-l@-pi55e|5ent-la-p!55e|5ent-la-p155e|5ent-la-pi55e|5ott!53ux|5ott!5eux|5ott153ux|5ott15eux|5otti53ux|5otti5eux|5ou5-m3rd3|5ou5-merde|5t3@r!qu3|5t3@r1qu3|5t3@riqu3|5t3ar!qu3|5t3ar1qu3|5t3ariqu3|5té@r!qu3|5te@r!que|5té@r!que|5te@r1qu3|5té@r1qu3|5te@r1que|5té@r1que|5te@riqu3|5té@riqu3|5te@rique|5té@rique|5tear!qu3|5téar!qu3|5tear!que|5téar!que|5tear1qu3|5téar1qu3|5tear1que|5téar1que|5teariqu3|5téariqu3|5tearique|5téarique|abrut!|abrut1|abruti|and0u!ll3|and0u!lle|and0u1ll3|and0u1lle|and0uill3|and0uille|andou!ll3|andou!lle|andou1ll3|andou1lle|andouill3|andouille|av0rt0n|avorton|b!@tch|b!atch|b!c0t|b!cot|b!t3|b!t3mb0!5|b!t3mb0!s|b!t3mbo!5|b!t3mbo!s|b!te|b!temb0!5|b!temb0!s|b!tembo!5|b!tembo!s|b@t@rd|b0rd3l|b0rdel|b0uff0n|b0ugn0ul|B0ugn0ul!3|b0ugn0ul!5@t!0n|b0ugn0ul!53r|b0ugn0ul!5at!0n|b0ugn0ul!5er|B0ugn0ul!e|b0ugn0ul!s@t!0n|b0ugn0ul!s3r|b0ugn0ul!sat!0n|b0ugn0ul!ser|B0ugn0ul13|b0ugn0ul15@t10n|b0ugn0ul153r|b0ugn0ul15at10n|b0ugn0ul15er|B0ugn0ul1e|b0ugn0ul1s@t10n|b0ugn0ul1s3r|b0ugn0ul1sat10n|b0ugn0ul1ser|b0ugn0ul3|b0ugn0ule|B0ugn0uli3|b0ugn0uli5@ti0n|b0ugn0uli53r|b0ugn0uli5ati0n|b0ugn0uli5er|B0ugn0ulie|b0ugn0ulis@ti0n|b0ugn0ulis3r|b0ugn0ulisati0n|b0ugn0uliser|b0ugr3|b0ugre|b0uk@k|b0ukak|b0un!0ul|b0un10ul|b0uni0ul|b0urd!ll3|b0urd!lle|b0urd1ll3|b0urd1lle|b0urdill3|b0urdille|b0us3ux|b0useux|b1@tch|b1atch|b1c0t|b1cot|b1t3|b1t3mb015|b1t3mb01s|b1t3mbo15|b1t3mbo1s|b1te|b1temb015|b1temb01s|b1tembo15|b1tembo1s|b3@uf|b3auf|bât@rd|batard|bâtard|be@uf|beauf|bi@tch|biatch|bic0t|bicot|bit3|bit3mb0i5|bit3mb0is|bit3mboi5|bit3mbois|bite|bitemb0i5|bitemb0is|bitemboi5|bitembois|bord3l|bordel|bouffon|bougnoul|Bougnoul!3|bougnoul!5@t!on|bougnoul!53r|bougnoul!5at!on|bougnoul!5er|Bougnoul!e|bougnoul!s@t!on|bougnoul!s3r|bougnoul!sat!on|bougnoul!ser|Bougnoul13|bougnoul15@t1on|bougnoul153r|bougnoul15at1on|bougnoul15er|Bougnoul1e|bougnoul1s@t1on|bougnoul1s3r|bougnoul1sat1on|bougnoul1ser|bougnoul3|bougnoule|Bougnouli3|bougnouli5@tion|bougnouli53r|bougnouli5ation|bougnouli5er|Bougnoulie|bougnoulis@tion|bougnoulis3r|bougnoulisation|bougnouliser|bougr3|bougre|bouk@k|boukak|boun!oul|boun1oul|bounioul|bourd!ll3|bourd!lle|bourd1ll3|bourd1lle|bourdill3|bourdille|bous3ux|bouseux|br!53-burn35|br!5e-burne5|br!s3-burn3s|br!se-burnes|br@nl3r|br@nl3ur|br@nler|br@nleur|br@nqu3|br@nque|br153-burn35|br15e-burne5|br1s3-burn3s|br1se-burnes|branl3r|branl3ur|branler|branleur|branqu3|branque|bri53-burn35|bri5e-burne5|bris3-burn3s|brise-burnes|c@553-b0nb0n|c@553-bonbon|c@553-c0u!ll3|c@553-c0u!ll35|c@553-c0u1ll3|c@553-c0u1ll35|c@553-c0uill3|c@553-c0uill35|c@553-cou!ll3|c@553-cou!ll35|c@553-cou1ll3|c@553-cou1ll35|c@553-couill3|c@553-couill35|c@55e-b0nb0n|c@55e-bonbon|c@55e-c0u!lle|c@55e-c0u!lle5|c@55e-c0u1lle|c@55e-c0u1lle5|c@55e-c0uille|c@55e-c0uille5|c@55e-cou!lle|c@55e-cou!lle5|c@55e-cou1lle|c@55e-cou1lle5|c@55e-couille|c@55e-couille5|c@c0u|c@cou|c@fr3|c@fre|c@ld0ch3|c@ld0che|c@ldoch3|c@ldoche|c@ss3-b0nb0n|c@ss3-bonbon|c@ss3-c0u!ll3|c@ss3-c0u!ll3s|c@ss3-c0u1ll3|c@ss3-c0u1ll3s|c@ss3-c0uill3|c@ss3-c0uill3s|c@ss3-cou!ll3|c@ss3-cou!ll3s|c@ss3-cou1ll3|c@ss3-cou1ll3s|c@ss3-couill3|c@ss3-couill3s|c@sse-b0nb0n|c@sse-bonbon|c@sse-c0u!lle|c@sse-c0u!lles|c@sse-c0u1lle|c@sse-c0u1lles|c@sse-c0uille|c@sse-c0uilles|c@sse-cou!lle|c@sse-cou!lles|c@sse-cou1lle|c@sse-cou1lles|c@sse-couille|c@sse-couilles|c0ch3|c0che|c0n|c0n@553|c0n@55e|c0n@rd|c0n@ss3|c0n@sse|c0n5|c0na553|c0na55e|c0nard|c0nass3|c0nasse|c0nch!3r|c0nch!er|c0nch13r|c0nch1er|c0nchi3r|c0nchier|c0nn@553|c0nn@55e|c0nn@rd|c0nn@rd3|c0nn@rde|c0nn@ss3|c0nn@sse|c0nn3|c0nna553|c0nna55e|c0nnard|c0nnard3|c0nnarde|c0nnass3|c0nnasse|c0nne|c0ns|c0u1ll0n|c0u1ll0nn3r|c0u1ll3|c0u1ll3s|c0uill0n|c0uill0nn3r|c0uill0nner|c0uill3|c0uill3s|c0uille|c0uilles|c0un!fl3|c0un!fle|c0un1fl3|c0un1fle|c0unifl3|c0unifle|c0urt@ud|c0urtaud|ca553-b0nb0n|ca553-bonbon|ca553-c0u!ll3|ca553-c0u!ll35|ca553-c0u1ll3|ca553-c0u1ll35|ca553-c0uill3|ca553-c0uill35|ca553-cou!ll3|ca553-cou!ll35|ca553-cou1ll3|ca553-cou1ll35|ca553-couill3|ca553-couill35|ca55e-b0nb0n|ca55e-bonbon|ca55e-c0u!lle|ca55e-c0u!lle5|ca55e-c0u1lle|ca55e-c0u1lle5|ca55e-c0uille|ca55e-c0uille5|ca55e-cou!lle|ca55e-cou!lle5|ca55e-cou1lle|ca55e-cou1lle5|ca55e-couille|ca55e-couille5|cac0u|cacou|cafr3|cafre|cald0ch3|cald0che|caldoch3|caldoche|cass3-b0nb0n|cass3-bonbon|cass3-c0u!ll3|cass3-c0u!ll3s|cass3-c0u1ll3|cass3-c0u1ll3s|cass3-c0uill3|cass3-c0uill3s|cass3-cou!ll3|cass3-cou!ll3s|cass3-cou1ll3|cass3-cou1ll3s|cass3-couill3|cass3-couill3s|casse-b0nb0n|casse-bonbon|casse-c0u!lle|casse-c0u!lles|casse-c0u1lle|casse-c0u1lles|casse-c0uille|casse-c0uilles|casse-cou!lle|casse-cou!lles|casse-cou1lle|casse-cou1lles|casse-couille|casse-couilles|ch!3nn@553|ch!3nn@ss3|ch!3nna553|ch!3nnass3|ch!3r|ch!enn@55e|ch!enn@sse|ch!enna55e|ch!ennasse|ch!er|ch!n3t0c|ch!n3t0qu3|ch!n3toc|ch!n3toqu3|ch!net0c|ch!net0que|ch!netoc|ch!netoque|ch!nt0k|ch!ntok|ch@ch@r|ch@g@553|ch@g@55e|ch@g@ss3|ch@g@sse|ch@uff@rd|ch13nn@553|ch13nn@ss3|ch13nna553|ch13nnass3|ch13r|ch13ur|ch13urs|ch1enn@55e|ch1enn@sse|ch1enna55e|ch1ennasse|ch1er|ch1eur|ch1eurs|ch1n3t0c|ch1n3t0qu3|ch1n3toc|ch1n3toqu3|ch1net0c|ch1net0que|ch1netoc|ch1netoque|ch1nt0k|ch1ntok|chachar|chaga553|chaga55e|chagass3|chagasse|chauffard|chi3nn@553|chi3nn@ss3|chi3nna553|chi3nnass3|chi3r|chi3ur|chi3urs|chienn@55e|chienn@sse|chienna55e|chiennasse|chier|chieur|chieurs|chin3t0c|chin3t0qu3|chin3toc|chin3toqu3|chinet0c|chinet0que|chinetoc|chinetoque|chint0k|chintok|chl3uh|chleuh|chn0qu3|chn0que|chnoqu3|chnoque|coch3|coche|con|con@553|con@55e|con@rd|con@ss3|con@sse|con5|cona553|cona55e|conard|conass3|conasse|conch!3r|conch!er|conch13r|conch1er|conchi3r|conchier|conn@553|conn@55e|conn@rd|conn@rd3|conn@rde|conn@ss3|conn@sse|conn3|conna553|conna55e|connard|connard3|connarde|connass3|connasse|conne|cons|cou1lle|cou1lles|cou1llon|cou1llonner|couill3|couill3s|couille|couilles|couillon|couillonn3r|couillonner|coun!fl3|coun!fle|coun1fl3|coun1fle|counifl3|counifle|court@ud|courtaud|cr!cr!|cr0tt3|cr0tte|cr0tté|cr0u!ll@t|cr0u!ll3|cr0u!llat|cr0u!lle|cr0u1ll@t|cr0u1ll3|cr0u1llat|cr0u1lle|cr0uill@t|cr0uill3|cr0uillat|cr0uille|cr0ût0n|cr1cr1|cr3t!n|cr3t1n|cr3tin|cr3v@rd|cr3vard|cr3vur3|cret!n|crét!n|cret1n|crét1n|cretin|crétin|crev@rd|crevard|crevure|cricri|crott3|crotte|crotté|crou!ll@t|crou!ll3|crou!llat|crou!lle|crou1ll@t|crou1ll3|crou1llat|crou1lle|crouill@t|crouill3|crouillat|crouille|croûton|cul|d3b!l3|d3b1l3|d3bil3|d3gu3l@ss3|d3gu3lass3|d3m3rd3r|deb!l3|déb!l3|deb!le|déb!le|deb1l3|déb1l3|deb1le|déb1le|debil3|débil3|debile|débile|déguel@sse|deguelasse|déguelasse|demerder|démerder|dr0u!ll3|dr0u!lle|dr0u1ll3|dr0u1lle|dr0uill3|dr0uille|drou!ll3|drou!lle|drou1ll3|drou1lle|drouill3|drouille|du schn0c|du schnoc|du5chn0ck|du5chnock|duc0n|duc0nn0t|ducon|duconnot|dug3n0ux|dug3noux|dugen0ux|dugenoux|dugl@nd|dugland|duschn0ck|duschnock|e5p!ng0!n|e5p!ngo!n|e5p1ng01n|e5p1ngo1n|e5ping0in|e5pingoin|emm@nche|emm@nché|emmanche|emmanché|emmerder|emmerdeu5e|emmerdeur|emmerdeuse|emp@fe|emp@fé|emp@p@0ute|emp@p@0uté|emp@p@oute|emp@p@outé|empafe|empafé|empapa0ute|empapa0uté|empapaoute|empapaouté|encule|enculé|enculer|enculeur|enf0!re|enf0!ré|enf01re|enf01ré|enf0ire|enf0iré|enflure|enfo!re|enfo!ré|enfo1re|enfo1ré|enfoire|enfoiré|env@5el!neur|env@5el1neur|env@5elineur|env@sel!neur|env@sel1neur|env@selineur|enva5el!neur|enva5el1neur|enva5elineur|envasel!neur|envasel1neur|envaselineur|ep@!5|ép@!5|ep@!s|ép@!s|ep@15|ép@15|ep@1s|ép@1s|ep@i5|ép@i5|ep@is|ép@is|epa!5|épa!5|epa!s|épa!s|epa15|épa15|epa1s|épa1s|epai5|épai5|epais|épais|esp!ng0!n|esp!ngo!n|esp1ng01n|esp1ngo1n|esping0in|espingoin|etr0n|étr0n|etron|étron|f!0tt3|f!0tte|f!ott3|f!otte|f0ut3ur|f0uteur|f0utr3|f0utre|f10tt3|f10tte|f1ott3|f1otte|f31gn@ss3|f3ign@ss3|f3ignass3|FDP|fe1gnasse|feign@sse|feignasse|fi0tt3|fi0tte|fiott3|fiotte|fout3ur|fouteur|foutr3|foutre|fr!tz|fr1tz|fritz|fum!3r|fum!er|fum13r|fum1er|fumi3r|fumier|g@rc3|g@rce|g@up3|g@upe|G0d0n|g0g0l|g0ï|g0u!ll@nd|g0u!lland|g0u!n3|g0u!ne|g0u1ll@nd|g0u1lland|g0u1n3|g0u1ne|g0uill@nd|g0uilland|g0uin3|g0uine|g0urd3|g0urde|g0urg@nd!n3|g0urg@nd!ne|g0urg@nd1n3|g0urg@nd1ne|g0urg@ndin3|g0urg@ndine|g0urgand!n3|g0urgand!ne|g0urgand1n3|g0urgand1ne|g0urgandin3|g0urgandine|garc3|garce|gaup3|gaupe|GDM|gl@nd|gl@nd0u!ll0u|gl@nd0u1ll0u|gl@nd0uill0u|gl@nd3u53|gl@nd3ur|gl@nd3us3|gl@ndeu5e|gl@ndeur|gl@ndeuse|gl@ndou!llou|gl@ndou1llou|gl@ndouillou|gl@ndu|gland|gland0u!ll0u|gland0u1ll0u|gland0uill0u|gland3u53|gland3ur|gland3us3|glandeu5e|glandeur|glandeuse|glandou!llou|glandou1llou|glandouillou|glandu|gn0ul|gn0ul3|gn0ule|gnoul|gnoul3|gnoule|Godon|gogol|goï|gou!ll@nd|gou!lland|gou!n3|gou!ne|gou1ll@nd|gou1lland|gou1n3|gou1ne|gouill@nd|gouilland|gouin3|gouine|gourd3|gourde|gourg@nd!n3|gourg@nd!ne|gourg@nd1n3|gourg@nd1ne|gourg@ndin3|gourg@ndine|gourgand!n3|gourgand!ne|gourgand1n3|gourgand1ne|gourgandin3|gourgandine|gr0gn@553|gr0gn@55e|gr0gn@ss3|gr0gn@sse|gr0gna553|gr0gna55e|gr0gnass3|gr0gnasse|grogn@553|grogn@55e|grogn@ss3|grogn@sse|grogna553|grogna55e|grognass3|grognasse|gu!nd0ul3|gu!nd0ule|gu!ndoul3|gu!ndoule|gu1nd0ul3|gu1nd0ule|gu1ndoul3|gu1ndoule|gu3n!ch3|gu3n1ch3|gu3nich3|guen!che|guen1che|gueniche|guind0ul3|guind0ule|guindoul3|guindoule|imb3cil3|imbecil3|imbécil3|imbecile|imbécile|j3@n-f0utr3|j3@n-foutr3|j3an-f0utr3|j3an-foutr3|je@n-f0utre|je@n-foutre|jean-f0utre|jean-foutre|k!k00|k!k0u|k!koo|k!kou|k1k00|k1k0u|k1koo|k1kou|kik00|kik0u|kikoo|kikou|Kr@ut|Kraut|l@ch3ux|l@cheux|l@v3tt3|l@vette|l0p3tt3|l0pette|lach3ux|lâch3ux|lacheux|lâcheux|lav3tt3|lavette|lop3tt3|lopette|m!53r@bl3|m!53rabl3|m!5ér@bl3|m!5er@ble|m!5ér@ble|m!5erabl3|m!5érabl3|m!5erable|m!5érable|m!cht0|m!chto|m!n@bl3|m!n@ble|m!nabl3|m!nable|m!nu5|m!nus|m!s3r@bl3|m!s3rabl3|m!ser@bl3|m!sér@bl3|m!ser@ble|m!sér@ble|m!serabl3|m!sérabl3|m!serable|m!sérable|m@g0t|m@got|m@k0um3|m@k0ume|m@k0umé|m@koum3|m@koume|m@koumé|m@nch3|m@nche|m@ng3-m3rd3|m@nge-merde|m@rch@nd0t|m@rch@ndot|m@rg0u!ll!5t3|m@rg0u!ll!5te|m@rg0u!ll!st3|m@rg0u!ll!ste|m@rg0u1ll15t3|m@rg0u1ll15te|m@rg0u1ll1st3|m@rg0u1ll1ste|m@rg0uilli5t3|m@rg0uilli5te|m@rg0uillist3|m@rg0uilliste|m@rgou!ll!5t3|m@rgou!ll!5te|m@rgou!ll!st3|m@rgou!ll!ste|m@rgou1ll15t3|m@rgou1ll15te|m@rgou1ll1st3|m@rgou1ll1ste|m@rgouilli5t3|m@rgouilli5te|m@rgouillist3|m@rgouilliste|m@uv!3tt3|m@uv!ette|m@uv13tt3|m@uv1ette|m@uvi3tt3|m@uviette|m0!n@!ll3|m0!n@!lle|m0!n5-qu3-r!3n|m0!n5-que-r!en|m0!na!ll3|m0!na!lle|m0!ns-qu3-r!3n|m0!ns-que-r!en|m01n@1ll3|m01n@1lle|m01n5-qu3-r13n|m01n5-que-r1en|m01na1ll3|m01na1lle|m01ns-qu3-r13n|m01ns-que-r1en|m0in@ill3|m0in@ille|m0in5-qu3-ri3n|m0in5-que-rien|m0inaill3|m0inaille|m0ins-qu3-ri3n|m0ins-que-rien|m0n@c@!ll3|m0n@c@!lle|m0n@c@1ll3|m0n@c@1lle|m0n@c@ill3|m0n@c@ille|m0naca!ll3|m0naca!lle|m0naca1ll3|m0naca1lle|m0nacaill3|m0nacaille|m0r!c@ud|m0r!caud|m0r1c@ud|m0r1caud|m0ric@ud|m0ricaud|m153r@bl3|m153rabl3|m15er@bl3|m15ér@bl3|m15er@ble|m15ér@ble|m15erabl3|m15érabl3|m15erable|m15érable|m1cht0|m1chto|m1n@bl3|m1n@ble|m1nabl3|m1nable|m1nu5|m1nus|m1s3r@bl3|m1s3rabl3|m1ser@bl3|m1sér@bl3|m1ser@ble|m1sér@ble|m1serabl3|m1sérabl3|m1serable|m1sérable|m3rd@!ll0n|m3rd@!ll3|m3rd@!llon|m3rd@1ll0n|m3rd@1ll3|m3rd@1llon|m3rd@ill0n|m3rd@ill3|m3rd@illon|m3rd0u!ll@rd|m3rd0u!llard|m3rd0u1ll@rd|m3rd0u1llard|m3rd0uill@rd|m3rd0uillard|m3rd3|m3rd3ux|m3rda!ll0n|m3rda!ll3|m3rda!llon|m3rda1ll0n|m3rda1ll3|m3rda1llon|m3rdaill0n|m3rdaill3|m3rdaillon|m3rdou!ll@rd|m3rdou!llard|m3rdou1ll@rd|m3rdou1llard|m3rdouill@rd|m3rdouillard|mag0t|magot|mak0um3|mak0ume|mak0umé|makoum3|makoume|makoumé|manch3|manche|mang3-m3rd3|mange-merde|marchand0t|marchandot|marg0u!ll!5t3|marg0u!ll!5te|marg0u!ll!st3|marg0u!ll!ste|marg0u1ll15t3|marg0u1ll15te|marg0u1ll1st3|marg0u1ll1ste|marg0uilli5t3|marg0uilli5te|marg0uillist3|marg0uilliste|margou!ll!5t3|margou!ll!5te|margou!ll!st3|margou!ll!ste|margou1ll15t3|margou1ll15te|margou1ll1st3|margou1ll1ste|margouilli5t3|margouilli5te|margouillist3|margouilliste|mauv!3tt3|mauv!ette|mauv13tt3|mauv1ette|mauvi3tt3|mauviette|merd@!ll0n|merd@!lle|merd@!llon|merd@1ll0n|merd@1lle|merd@1llon|merd@ill0n|merd@ille|merd@illon|merd0u!ll@rd|merd0u!llard|merd0u1ll@rd|merd0u1llard|merd0uill@rd|merd0uillard|merda!ll0n|merda!lle|merda!llon|merda1ll0n|merda1lle|merda1llon|merdaill0n|merdaille|merdaillon|merde|merdeux|merdou!ll@rd|merdou!llard|merdou1ll@rd|merdou1llard|merdouill@rd|merdouillard|mi53r@bl3|mi53rabl3|mi5er@bl3|mi5ér@bl3|mi5er@ble|mi5ér@ble|mi5erabl3|mi5érabl3|mi5erable|mi5érable|micht0|michto|min@bl3|min@ble|minabl3|minable|minu5|minus|mis3r@bl3|mis3rabl3|miser@bl3|misér@bl3|miser@ble|misér@ble|miserabl3|misérabl3|miserable|misérable|mo!n@!ll3|mo!n@!lle|mo!n5-qu3-r!3n|mo!n5-que-r!en|mo!na!ll3|mo!na!lle|mo!ns-qu3-r!3n|mo!ns-que-r!en|mo1n@1ll3|mo1n@1lle|mo1n5-qu3-r13n|mo1n5-que-r1en|mo1na1ll3|mo1na1lle|mo1ns-qu3-r13n|mo1ns-que-r1en|moin@ill3|moin@ille|moin5-qu3-ri3n|moin5-que-rien|moinaill3|moinaille|moins-qu3-ri3n|moins-que-rien|mon@c@!ll3|mon@c@!lle|mon@c@1ll3|mon@c@1lle|mon@c@ill3|mon@c@ille|monaca!ll3|monaca!lle|monaca1ll3|monaca1lle|monacaill3|monacaille|mor!c@ud|mor!caud|mor1c@ud|mor1caud|moric@ud|moricaud|n!@!53ux|n!@!5eux|n!@!s3ux|n!@!seux|n!@c|n!@k0u3|n!@k0ue|n!@k0ué|n!@kou3|n!@koue|n!@koué|n!a!53ux|n!a!5eux|n!a!s3ux|n!a!seux|n!ac|n!ak0u3|n!ak0ue|n!ak0ué|n!akou3|n!akoue|n!akoué|n!qu3|n!qu3r|n!que|n!quer|n@s3|n@se|n@z3|n@ze|n1@153ux|n1@15eux|n1@1s3ux|n1@1seux|n1@c|n1@k0u3|n1@k0ue|n1@k0ué|n1@kou3|n1@koue|n1@koué|n1a153ux|n1a15eux|n1a1s3ux|n1a1seux|n1ac|n1ak0u3|n1ak0ue|n1ak0ué|n1akou3|n1akoue|n1akoué|n1qu3|n1qu3r|n1que|n1quer|n3gr0|n3gro|nas3|nase|naz3|naze|negr0|négr0|negro|négro|ni@c|ni@i53ux|ni@i5eux|ni@is3ux|ni@iseux|ni@k0u3|ni@k0ue|ni@k0ué|ni@kou3|ni@koue|ni@koué|niac|niai53ux|niai5eux|niais3ux|niaiseux|niak0u3|niak0ue|niak0ué|niakou3|niakoue|niakoué|niqu3|niqu3r|nique|niquer|NTM|p!550u|p!55ou|p!gn0uf|p!gnouf|p!ss0u|p!ssou|p@k05|p@k0s|p@ko5|p@kos|p@n0ufl3|p@n0ufle|p@noufl3|p@noufle|p@t@r!n|p@t@r1n|p@t@rin|p0rc@5|p0rc@553|p0rc@55e|p0rc@s|p0rc@ss3|p0rc@sse|p0rca5|p0rca553|p0rca55e|p0rcas|p0rcass3|p0rcasse|p0uc@v|p0ucav|p0uf|p0uf!@553|p0uf!@55e|p0uf!@ss3|p0uf!@sse|p0uf!a553|p0uf!a55e|p0uf!ass3|p0uf!asse|p0uf1@553|p0uf1@55e|p0uf1@ss3|p0uf1@sse|p0uf1a553|p0uf1a55e|p0uf1ass3|p0uf1asse|p0uff!@553|p0uff!@55e|p0uff!@ss3|p0uff!@sse|p0uff!a553|p0uff!a55e|p0uff!ass3|p0uff!asse|p0uff1@553|p0uff1@55e|p0uff1@ss3|p0uff1@sse|p0uff1a553|p0uff1a55e|p0uff1ass3|p0uff1asse|p0uffi@553|p0uffi@55e|p0uffi@ss3|p0uffi@sse|p0uffia553|p0uffia55e|p0uffiass3|p0uffiasse|p0ufi@553|p0ufi@55e|p0ufi@ss3|p0ufi@sse|p0ufia553|p0ufia55e|p0ufiass3|p0ufiasse|p0und3|p0unde|p0undé|p0urr!tur3|p0urr!ture|p0urr1tur3|p0urr1ture|p0urritur3|p0urriture|p1550u|p155ou|p1gn0uf|p1gnouf|p1mbêch3|p1mbêche|p1ss0u|p1ss3ux|p1sseux|p1ssou|p3cqu3|p3d@l3|p3d0qu3|p3d3|p3dal3|p3doqu3|p3qu3n@ud|p3qu3naud|p3t|p3t@553|p3t@ss3|p3t3ux|p3ta553|p3tass3|pak05|pak0s|pako5|pakos|pan0ufl3|pan0ufle|panoufl3|panoufle|patar!n|patar1n|patarin|PD|pecque|ped@l3|péd@l3|ped@le|péd@le|ped0qu3|péd0qu3|ped0que|péd0que|pedal3|pédal3|pedale|pédale|pede|pédé|pedoqu3|pédoqu3|pedoque|pédoque|pequ3n@ud|péqu3n@ud|pequ3naud|péqu3naud|pequen@ud|péquen@ud|pequenaud|péquenaud|pet|pét@553|pet@55e|pét@55e|pet@ss3|pét@ss3|pet@sse|pét@sse|peta553|péta553|peta55e|péta55e|petass3|pétass3|petasse|pétasse|peteux|péteux|pi550u|pi55ou|pign0uf|pignouf|pimbêch3|pimbêche|piss0u|piss3ux|pisseux|pissou|pl0uc|pl3utr3|pleutre|plouc|porc@5|porc@553|porc@55e|porc@s|porc@ss3|porc@sse|porca5|porca553|porca55e|porcas|porcass3|porcasse|pouc@v|poucav|pouf|pouf!@553|pouf!@55e|pouf!@ss3|pouf!@sse|pouf!a553|pouf!a55e|pouf!ass3|pouf!asse|pouf1@553|pouf1@55e|pouf1@ss3|pouf1@sse|pouf1a553|pouf1a55e|pouf1ass3|pouf1asse|pouff!@553|pouff!@55e|pouff!@ss3|pouff!@sse|pouff!a553|pouff!a55e|pouff!ass3|pouff!asse|pouff1@553|pouff1@55e|pouff1@ss3|pouff1@sse|pouff1a553|pouff1a55e|pouff1ass3|pouff1asse|pouffi@553|pouffi@55e|pouffi@ss3|pouffi@sse|pouffia553|pouffia55e|pouffiass3|pouffiasse|poufi@553|poufi@55e|poufi@ss3|poufi@sse|poufia553|poufia55e|poufiass3|poufiasse|pound3|pounde|poundé|pourr!tur3|pourr!ture|pourr1tur3|pourr1ture|pourritur3|pourriture|pun@!53|pun@!5e|pun@!s3|pun@!se|pun@153|pun@15e|pun@1s3|pun@1se|pun@i53|pun@i5e|pun@is3|pun@ise|puna!53|puna!5e|puna!s3|puna!se|puna153|puna15e|puna1s3|puna1se|punai53|punai5e|punais3|punaise|put!n|put@!n|put@1n|put@in|put1n|put3|puta!n|puta1n|putain|pute|putin|qu3ut@rd|qu3utard|queut@rd|queutard|r!p0p33|r!p0pe3|r!p0pé3|r!p0pee|r!p0pée|r!pop33|r!pope3|r!popé3|r!popee|r!popée|r@clur3|r@clure|r@t0n|r@ton|r05b!f|r05b1f|r05bif|r0b35p!3rr0t|r0b35p13rr0t|r0b35pi3rr0t|r0b3sp!3rr0t|r0b3sp13rr0t|r0b3spi3rr0t|r0be5p!err0t|r0be5p1err0t|r0be5pierr0t|r0besp!err0t|r0besp1err0t|r0bespierr0t|r0sb!f|r0sb1f|r0sbif|r0ulur3|r0ulure|r1p0p33|r1p0pe3|r1p0pé3|r1p0pee|r1p0pée|r1pop33|r1pope3|r1popé3|r1popee|r1popée|raclur3|raclure|rat0n|raton|rip0p33|rip0pe3|rip0pé3|rip0pee|rip0pée|ripop33|ripope3|ripopé3|ripopee|ripopée|ro5b!f|ro5b1f|ro5bif|rob35p!3rrot|rob35p13rrot|rob35pi3rrot|rob3sp!3rrot|rob3sp13rrot|rob3spi3rrot|robe5p!errot|robe5p1errot|robe5pierrot|robesp!errot|robesp1errot|robespierrot|rosb!f|rosb1f|rosbif|roulur3|roulure|s@g0u!n|s@g0u1n|s@g0uin|s@gou!n|s@gou1n|s@gouin|s@l@ud|s@l0p|s@l0p@rd|s@l0p3|s@l0p3r13|s@l0p3ri3|s@l0pe|s@l3|s@le|s@lop|s@lop@rd|s@lop3|s@lop3ri3|s@lope|s@loperie|s@tr0u!ll3|s@tr0u!lle|s@tr0u1ll3|s@tr0u1lle|s@tr0uill3|s@tr0uille|s@trou!ll3|s@trou!lle|s@trou1ll3|s@trou1lle|s@trouill3|s@trouille|s0tt!s3ux|s0tt!seux|s0tt1s3ux|s0tt1seux|s0ttis3ux|s0ttiseux|s0us-m3rd3|s0us-merde|s3nt-l@-p!ss3|s3nt-l@-p1ss3|s3nt-l@-piss3|s3nt-la-p!ss3|s3nt-la-p1ss3|s3nt-la-piss3|sag0u!n|sag0u1n|sag0uin|sagou!n|sagou1n|sagouin|sal0p|sal0p3|sal0pard|sal0pe|sal0perie|sal3|salaud|sale|salop|salop3|salop3ri3|salopard|salope|saloper1e|saloperie|satr0u!ll3|satr0u!lle|satr0u1ll3|satr0u1lle|satr0uill3|satr0uille|satrou!ll3|satrou!lle|satrou1ll3|satrou1lle|satrouill3|satrouille|schb3b|schbeb|schl3u|schleu|schn0c|schn0ck|schn0qu3|schn0que|schnoc|schnock|schnoqu3|schnoque|sent-l@-p!sse|sent-l@-p1sse|sent-l@-pisse|sent-la-p!sse|sent-la-p1sse|sent-la-pisse|sott!s3ux|sott!seux|sott1s3ux|sott1seux|sottis3ux|sottiseux|sous-m3rd3|sous-merde|st3@r!qu3|st3@r1qu3|st3@riqu3|st3ar!qu3|st3ar1qu3|st3ariqu3|ste@r!qu3|sté@r!qu3|ste@r!que|sté@r!que|ste@r1qu3|sté@r1qu3|ste@r1que|sté@r1que|ste@riqu3|sté@riqu3|ste@rique|sté@rique|stear!qu3|stéar!qu3|stear!que|stéar!que|stear1qu3|stéar1qu3|stear1que|stéar1que|steariqu3|stéariqu3|stearique|stéarique|t@f!0l3|t@f!0le|t@f!ol3|t@f!ole|t@f10l3|t@f10le|t@f1ol3|t@f1ole|t@fi0l3|t@fi0le|t@fiol3|t@fiole|t@nt0u53r!3|t@nt0u53r13|t@nt0u53ri3|t@nt0u5er!e|t@nt0u5er1e|t@nt0u5erie|t@nt0us3r!3|t@nt0us3r13|t@nt0us3ri3|t@nt0user!e|t@nt0user1e|t@nt0userie|t@nt0uz3|t@nt0uze|t@ntou53r!3|t@ntou53r13|t@ntou53ri3|t@ntou5er!e|t@ntou5er1e|t@ntou5erie|t@ntous3r!3|t@ntous3r13|t@ntous3ri3|t@ntouser!e|t@ntouser1e|t@ntouserie|t@ntouz3|t@ntouze|t@p3tt3|t@pette|t@rl0uz3|t@rl0uze|t@rlouz3|t@rlouze|t0c@rd|t0card|t3b3|t3be|t3bé|t3t3ux|t3ub3|t3ube|t3ubé|taf!0l3|taf!0le|taf!ol3|taf!ole|taf10l3|taf10le|taf1ol3|taf1ole|tafi0l3|tafi0le|tafiol3|tafiole|tant0u53r!3|tant0u53r13|tant0u53ri3|tant0u5er!e|tant0u5er1e|tant0u5erie|tant0us3r!3|tant0us3r13|tant0us3ri3|tant0user!e|tant0user1e|tant0userie|tant0uz3|tant0uze|tantou53r!3|tantou53r13|tantou53ri3|tantou5er!e|tantou5er1e|tantou5erie|tantous3r!3|tantous3r13|tantous3ri3|tantouser!e|tantouser1e|tantouserie|tantouz3|tantouze|tap3tt3|tapette|tarl0uz3|tarl0uze|tarlouz3|tarlouze|tebe|tebé|tet3ux|tét3ux|teteux|téteux|teube|teubé|toc@rd|tocard|tr@!n33|tr@!nee|tr@1n33|tr@1nee|tr@in33|tr@în33|tr@îne3|tr@îné3|tr@inee|tr@înee|tr@înée|tr0uduc|tra!n33|tra!nee|tra1n33|tra1nee|train33|traîn33|traîne3|traîné3|trainee|traînee|traînée|trouduc|tru!@553|tru!@55e|tru!@ss3|tru!@sse|tru!a553|tru!a55e|tru!ass3|tru!asse|tru1@553|tru1@55e|tru1@ss3|tru1@sse|tru1a553|tru1a55e|tru1ass3|tru1asse|trui@553|trui@55e|trui@ss3|trui@sse|truia553|truia55e|truiass3|truiasse|v!3d@53|v!3d@s3|v!3da53|v!3das3|v!3r|v!d3-c0u!ll35|v!d3-c0u!ll3s|v!d3-cou!ll35|v!d3-cou!ll3s|v!de-c0u!lle5|v!de-c0u!lles|v!de-cou!lle5|v!de-cou!lles|v!éd@53|v!ed@5e|v!éd@5e|v!ed@s3|v!éd@s3|v!ed@se|v!éd@se|v!eda53|v!éda53|v!eda5e|v!éda5e|v!edas3|v!édas3|v!edase|v!édase|v!er|v@ur!3n|v@ur!en|v@ur13n|v@ur1en|v@uri3n|v@urien|v13d@53|v13d@s3|v13da53|v13das3|v13r|v1d3-c0u1ll35|v1d3-c0u1ll3s|v1d3-cou1ll35|v1d3-cou1ll3s|v1de-c0u1lle5|v1de-c0u1lles|v1de-cou1lle5|v1de-cou1lles|v1ed@53|v1éd@53|v1ed@5e|v1éd@5e|v1ed@s3|v1éd@s3|v1ed@se|v1éd@se|v1eda53|v1éda53|v1eda5e|v1éda5e|v1edas3|v1édas3|v1edase|v1édase|v1er|vaur!3n|vaur!en|vaur13n|vaur1en|vauri3n|vaurien|vi3d@53|vi3d@s3|vi3da53|vi3das3|vi3r|vid3-c0uill35|vid3-c0uill3s|vid3-couill35|vid3-couill3s|vide-c0uille5|vide-c0uilles|vide-couille5|vide-couilles|vied@53|viéd@53|vied@5e|viéd@5e|vied@s3|viéd@s3|vied@se|viéd@se|vieda53|viéda53|vieda5e|viéda5e|viedas3|viédas3|viedase|viédase|vier|x3r0p!n3ur|x3r0p1n3ur|x3r0pin3ur|x3rop!n3ur|x3rop1n3ur|x3ropin3ur|xer0p!n3ur|xér0p!n3ur|xer0p!neur|xér0p!neur|xer0p1n3ur|xér0p1n3ur|xer0p1neur|xér0p1neur|xer0pin3ur|xér0pin3ur|xer0pineur|xér0pineur|xerop!n3ur|xérop!n3ur|xerop!neur|xérop!neur|xerop1n3ur|xérop1n3ur|xerop1neur|xérop1neur|xeropin3ur|xéropin3ur|xeropineur|xéropineur|y0ud|y0up!n|y0up!n!5@t!0n|y0up!n!5at!0n|y0up!n!s@t!0n|y0up!n!sat!0n|y0up!n3|y0up!ne|y0up1n|y0up1n15@t10n|y0up1n15at10n|y0up1n1s@t10n|y0up1n1sat10n|y0up1n3|y0up1ne|y0upin|y0upin3|y0upine|y0upini5@ti0n|y0upini5ati0n|y0upinis@ti0n|y0upinisati0n|y0utr3|y0utre|y3ul3|yeule|youd|youp!n|youp!n!5@t!on|youp!n!5at!on|youp!n!s@t!on|youp!n!sat!on|youp!n3|youp!ne|youp1n|youp1n15@t1on|youp1n15at1on|youp1n1s@t1on|youp1n1sat1on|youp1n3|youp1ne|youpin|youpin3|youpine|youpini5@tion|youpini5ation|youpinis@tion|youpinisation|youtr3|youtre|zgu3gu3|zguegu3|zguègu3|zguegue|zguègue)\b/gi;
+  }
+});
+
+// node_modules/french-badwords-list/dist/index.js
+var require_dist = __commonJS({
+  "node_modules/french-badwords-list/dist/index.js"(exports, module) {
+    module.exports = { object: require_object(), array: require_array(), regex: require_regexp() };
+  }
+});
+
+// node_modules/russian-bad-words/dist/russian-bad-words.cjs.production.min.js
+var require_russian_bad_words_cjs_production_min = __commonJS({
+  "node_modules/russian-bad-words/dist/russian-bad-words.cjs.production.min.js"(exports) {
+    "use strict";
+    Object.defineProperty(exports, "__esModule", { value: true });
+    var i = [].concat([{ type: "non qualifying adverb", adverb: "\u0437\u0430\u0435\u0431\u0438\u0441\u044C" }, { type: "non qualifying adverb", adverb: "\u043D\u0430\u0445" }, { type: "non qualifying adverb", adverb: "\u043D\u0430\u0445\u0443\u0439" }, { type: "qualifying adverb", adverb: "\u043E\u0445\u0443\u0435\u043D\u043D\u043E", comparative: "\u043E\u0445\u0443\u0435\u043D\u043D\u0435\u0435", superlative: "\u043E\u0445\u0443\u0435\u043D\u043D\u0435\u0439" }, { type: "qualifying adverb", adverb: "\u0445\u0443\u0451\u0432\u043E", comparative: "\u0445\u0443\u0451\u0432\u0435\u0435", superlative: "\u0445\u0443\u0451\u0432\u0435\u0439\u0448\u0435" }], [{ type: "interjection", interjection: "\u0431\u043B\u044F" }, { type: "interjection", interjection: "\u0431\u043B\u044F\u0442\u044C" }, { type: "interjection", interjection: "\u0451\u0431\u0430" }, { type: "interjection", interjection: "\u0451\u043F\u0442" }], [{ type: "noun", nominativeSingular: "\u0431\u043B\u044F\u0434\u044C", genitiveSingular: "\u0431\u043B\u044F\u0434\u0438", dativeSingular: "\u0431\u043B\u044F\u0434\u0438", accusativeSingular: "\u0431\u043B\u044F\u0434\u044C", instrumentalSingular: "\u0431\u043B\u044F\u0434\u044C\u044E", prepositionalSingular: "\u0431\u043B\u044F\u0434\u0438", nominativePlural: "\u0431\u043B\u044F\u0434\u0438", genitivePlural: "\u0431\u043B\u044F\u0434\u0435\u0439", dativePlural: "\u0431\u043B\u044F\u0434\u044F\u043C", accusativePlural: "\u0431\u043B\u044F\u0434\u0435\u0439", instrumentalPlural: "\u0431\u043B\u044F\u0434\u044F\u043C\u0438", prepositionalPlural: "\u0431\u043B\u044F\u0434\u044F\u0445" }, { type: "noun", nominativeSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431", genitiveSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0430", dativeSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0443", accusativeSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0430", instrumentalSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u043E\u043C", prepositionalSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0435", nominativePlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u044B", genitivePlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u043E\u0432", dativePlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0430\u043C", accusativePlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u043E\u0432", instrumentalPlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0430\u043C\u0438", prepositionalPlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0430\u0445" }, { type: "singular noun", nominativeSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u0430", genitiveSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u044B", dativeSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u0435", accusativeSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u0443", instrumentalSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u043E\u0439", prepositionalSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u0435" }, { type: "singular noun", nominativeSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u043E", genitiveSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u0430", dativeSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u0443", accusativeSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u043E", instrumentalSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u043E\u043C", prepositionalSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u0435" }, { type: "noun", nominativeSingular: "\u043F\u0438\u0437\u0434\u0430", genitiveSingular: "\u043F\u0438\u0437\u0434\u044B", dativeSingular: "\u043F\u0438\u0437\u0434\u0435", accusativeSingular: "\u043F\u0438\u0437\u0434\u0443", instrumentalSingular: "\u043F\u0438\u0437\u0434\u043E\u0439", prepositionalSingular: "\u043F\u0438\u0437\u0434\u0435", nominativePlural: "\u043F\u0438\u0437\u0434\u044B", genitivePlural: "\u043F\u0438\u0437\u0434", dativePlural: "\u043F\u0438\u0437\u0434\u0430\u043C", accusativePlural: "\u043F\u0438\u0437\u0434\u044B", instrumentalPlural: "\u043F\u0438\u0437\u0434\u0430\u043C\u0438", prepositionalPlural: "\u043F\u0438\u0437\u0434\u0430\u0445" }, { type: "noun", nominativeSingular: "\u043F\u0438\u0437\u0434\u0435\u0446", genitiveSingular: "\u043F\u0438\u0437\u0434\u0435\u0446\u0430", dativeSingular: "\u043F\u0438\u0437\u0434\u0435\u0446\u0443", accusativeSingular: "\u043F\u0438\u0437\u0434\u0435\u0446", instrumentalSingular: "\u043F\u0438\u0437\u0434\u0435\u0446\u043E\u043C", prepositionalSingular: "\u043F\u0438\u0437\u0434\u0435\u0446\u0435", nominativePlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u044B", genitivePlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u043E\u0432", dativePlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u0430\u043C", accusativePlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u044B", instrumentalPlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u0430\u043C\u0438", prepositionalPlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u0430\u0445" }, { type: "noun", nominativeSingular: "\u0441\u0443\u043A\u0430", genitiveSingular: "\u0441\u0443\u043A\u0438", dativeSingular: "\u0441\u0443\u043A\u0435", accusativeSingular: "\u0441\u0443\u043A\u0443", instrumentalSingular: "\u0441\u0443\u043A\u043E\u0439", prepositionalSingular: "\u0441\u0443\u043A\u0435", nominativePlural: "\u0441\u0443\u043A\u0438", genitivePlural: "\u0441\u0443\u043A", dativePlural: "\u0441\u0443\u043A\u0430\u043C", accusativePlural: "\u0441\u0443\u043A", instrumentalPlural: "\u0441\u0443\u043A\u0430\u043C\u0438", prepositionalPlural: "\u0441\u0443\u043A\u0430\u0445" }, { type: "noun", nominativeSingular: "\u0445\u0443\u0435\u0442\u0430", genitiveSingular: "\u0445\u0443\u0435\u0442\u044B", dativeSingular: "\u0445\u0443\u0435\u0442\u0435", accusativeSingular: "\u0445\u0443\u0435\u0442\u0443", instrumentalSingular: "\u0445\u0443\u0435\u0442\u043E\u0439", prepositionalSingular: "\u0445\u0443\u0435\u0442\u0435", nominativePlural: "\u0445\u0443\u0435\u0442\u044B", genitivePlural: "\u0445\u0443\u0435\u0442", dativePlural: "\u0445\u0443\u0435\u0442\u0430\u043C", accusativePlural: "\u0445\u0443\u0435\u0442\u044B", instrumentalPlural: "\u0445\u0443\u0435\u0442\u0430\u043C\u0438", prepositionalPlural: "\u0445\u0443\u0435\u0442\u0430\u0445" }, { type: "noun", nominativeSingular: "\u0445\u0443\u0439", genitiveSingular: "\u0445\u0443\u044F", dativeSingular: "\u0445\u0443\u044E", accusativeSingular: "\u0445\u0443\u0439", instrumentalSingular: "\u0445\u0443\u0451\u043C", prepositionalSingular: "\u0445\u0443\u0435", nominativePlural: "\u0445\u0443\u0438", genitivePlural: "\u0445\u0443\u0451\u0432", dativePlural: "\u0445\u0443\u044F\u043C", accusativePlural: "\u0445\u0443\u0438", instrumentalPlural: "\u0445\u0443\u044F\u043C\u0438", prepositionalPlural: "\u0445\u0443\u044F\u0445" }, { type: "singular noun", nominativeSingular: "\u0445\u0443\u0439\u043D\u044F", genitiveSingular: "\u0445\u0443\u0439\u043D\u0438", dativeSingular: "\u0445\u0443\u0439\u043D\u0435", accusativeSingular: "\u0445\u0443\u0439\u043D\u044E", instrumentalSingular: "\u0445\u0443\u0439\u043D\u0451\u0439", prepositionalSingular: "\u0445\u0443\u0439\u043D\u0435" }], [{ type: "imperfective verb", infinitive: "\u0435\u0431\u0430\u0442\u044C", indicativePastSingularMasculine: "\u0435\u0431\u0430\u043B", indicativePastSingularFeminine: "\u0435\u0431\u0430\u043B\u0430", indicativePastSingularNeuter: "\u0435\u0431\u0430\u043B\u043E", indicativePastPlural: "\u0435\u0431\u0430\u043B\u0438", indicativePresentSingularFirstPerson: "\u0435\u0431\u0443", indicativePresentSingularSecondPerson: "\u0435\u0431\u0451\u0448\u044C", indicativePresentSingularThirdPerson: "\u0435\u0431\u0451\u0442", indicativePresentPluralFirstPerson: "\u0435\u0431\u0451\u043C", indicativePresentPluralSecondPerson: "\u0435\u0431\u0451\u0442\u0435", indicativePresentPluralThirdPerson: "\u0435\u0431\u0443\u0442", imperativeSingularSecondPerson: "\u0435\u0431\u0438", imperativePluralSecondPerson: "\u0435\u0431\u0438\u0442\u0435" }, { type: "imperfective verb", infinitive: "\u0435\u0431\u0430\u0442\u044C\u0441\u044F", indicativePastSingularMasculine: "\u0435\u0431\u0430\u043B\u0441\u044F", indicativePastSingularFeminine: "\u0435\u0431\u0430\u043B\u0430\u0441\u044C", indicativePastSingularNeuter: "\u0435\u0431\u0430\u043B\u043E\u0441\u044C", indicativePastPlural: "\u0435\u0431\u0430\u043B\u0438\u0441\u044C", indicativePresentSingularFirstPerson: "\u0435\u0431\u0443\u0441\u044C", indicativePresentSingularSecondPerson: "\u0435\u0431\u0451\u0448\u044C\u0441\u044F", indicativePresentSingularThirdPerson: "\u0435\u0431\u0451\u0442\u0441\u044F", indicativePresentPluralFirstPerson: "\u0435\u0431\u0451\u043C\u0441\u044F", indicativePresentPluralSecondPerson: "\u0435\u0431\u0451\u0442\u0435\u0441\u044C", indicativePresentPluralThirdPerson: "\u0435\u0431\u0443\u0442\u0441\u044F", imperativeSingularSecondPerson: "\u0435\u0431\u0438\u0441\u044C", imperativePluralSecondPerson: "\u0435\u0431\u0438\u0442\u0435\u0441\u044C" }, { type: "imperfective verb", infinitive: "\u0435\u0431\u0430\u0448\u0438\u0442\u044C", imperativePluralSecondPerson: "\u0435\u0431\u0430\u0448\u044C\u0442\u0435", imperativeSingularSecondPerson: "\u0435\u0431\u0430\u0448\u044C", indicativePastPlural: "\u0435\u0431\u0430\u0448\u0438\u043B\u0438", indicativePastSingularFeminine: "\u0435\u0431\u0430\u0448\u0438\u043B\u0430", indicativePastSingularMasculine: "\u0435\u0431\u0430\u0448\u0438\u043B", indicativePastSingularNeuter: "\u0435\u0431\u0430\u0448\u0438\u043B\u043E", indicativePresentPluralFirstPerson: "\u0435\u0431\u0430\u0448\u0438\u043C", indicativePresentPluralSecondPerson: "\u0435\u0431\u0430\u0448\u0438\u0442\u0435", indicativePresentPluralThirdPerson: "\u0435\u0431\u0430\u0448\u0430\u0442", indicativePresentSingularFirstPerson: "\u0435\u0431\u0430\u0448\u0443", indicativePresentSingularSecondPerson: "\u0435\u0431\u0430\u0448\u0438\u0448\u044C", indicativePresentSingularThirdPerson: "\u0435\u0431\u0430\u0448\u0438\u0442" }, { type: "perfective verb", infinitive: "\u0451\u0431\u043D\u0443\u0442\u044C", imperativePluralSecondPerson: "\u0451\u0431\u043D\u0438\u0442\u0435", imperativeSingularSecondPerson: "\u0451\u0431\u043D\u0438", indicativeFuturePluralFirstPerson: "\u0451\u0431\u043D\u0435\u043C", indicativeFuturePluralSecondPerson: "\u0451\u0431\u043D\u0435\u0442\u0435", indicativeFuturePluralThirdPerson: "\u0451\u0431\u043D\u0443\u0442", indicativeFutureSingularFirstPerson: "\u0451\u0431\u043D\u0443", indicativeFutureSingularSecondPerson: "\u0451\u0431\u043D\u0435\u0448\u044C", indicativeFutureSingularThirdPerson: "\u0451\u0431\u043D\u0435\u0442", indicativePastPlural: "\u0451\u0431\u043D\u0443\u043B\u0438", indicativePastSingularFeminine: "\u0451\u0431\u043D\u0443\u043B\u0430", indicativePastSingularMasculine: "\u0451\u0431\u043D\u0443\u043B", indicativePastSingularNeuter: "\u0451\u0431\u043D\u0443\u043B\u043E" }, { type: "perfective verb", infinitive: "\u0437\u0430\u0435\u0431\u0430\u0442\u044C", imperativePluralSecondPerson: "\u0437\u0430\u0435\u0431\u0438\u0442\u0435", imperativeSingularSecondPerson: "\u0437\u0430\u0435\u0431\u0438", indicativeFuturePluralFirstPerson: "\u0437\u0430\u0435\u0431\u0451\u043C", indicativeFuturePluralSecondPerson: "\u0437\u0430\u0435\u0431\u0451\u0442\u0435", indicativeFuturePluralThirdPerson: "\u0437\u0430\u0435\u0431\u0443\u0442", indicativeFutureSingularFirstPerson: "\u0437\u0430\u0435\u0431\u0443", indicativeFutureSingularSecondPerson: "\u0437\u0430\u0435\u0431\u0451\u0448\u044C", indicativeFutureSingularThirdPerson: "\u0437\u0430\u0435\u0431\u0451\u0442", indicativePastPlural: "\u0437\u0430\u0435\u0431\u0430\u043B\u0438", indicativePastSingularFeminine: "\u0437\u0430\u0435\u0431\u0430\u043B\u0430", indicativePastSingularMasculine: "\u0437\u0430\u0435\u0431\u0430\u043B", indicativePastSingularNeuter: "\u0437\u0430\u0435\u0431\u0430\u043B\u043E" }, { type: "imperfective verb", infinitive: "\u043F\u0438\u0437\u0434\u0435\u0442\u044C", imperativePluralSecondPerson: "\u043F\u0438\u0437\u0434\u0438\u0442\u0435", imperativeSingularSecondPerson: "\u043F\u0438\u0437\u0434\u0438", indicativePastPlural: "\u043F\u0438\u0437\u0434\u0435\u043B\u0438", indicativePastSingularFeminine: "\u043F\u0438\u0437\u0434\u0435\u043B\u0430", indicativePastSingularMasculine: "\u043F\u0438\u0437\u0434\u0435\u043B", indicativePastSingularNeuter: "\u043F\u0438\u0437\u0434\u0435\u043B\u043E", indicativePresentPluralFirstPerson: "\u043F\u0438\u0437\u0434\u0438\u043C", indicativePresentPluralSecondPerson: "\u043F\u0438\u0437\u0434\u0438\u0442\u0435", indicativePresentPluralThirdPerson: "\u043F\u0438\u0437\u0434\u044F\u0442", indicativePresentSingularFirstPerson: "\u043F\u0438\u0437\u0436\u0443", indicativePresentSingularSecondPerson: "\u043F\u0438\u0437\u0434\u0438\u0448\u044C", indicativePresentSingularThirdPerson: "\u043F\u0438\u0437\u0434\u0438\u0442" }, { type: "perfective verb", infinitive: "\u043F\u0440\u043E\u0435\u0431\u0430\u0442\u044C", imperativePluralSecondPerson: "\u043F\u0440\u043E\u0435\u0431\u0438\u0442\u0435", imperativeSingularSecondPerson: "\u043F\u0440\u043E\u0435\u0431\u0438", indicativeFuturePluralFirstPerson: "\u043F\u0440\u043E\u0435\u0431\u0451\u043C", indicativeFuturePluralSecondPerson: "\u043F\u0440\u043E\u0435\u0431\u0451\u0442\u0435", indicativeFuturePluralThirdPerson: "\u043F\u0440\u043E\u0435\u0431\u0443\u0442", indicativeFutureSingularFirstPerson: "\u043F\u0440\u043E\u0435\u0431\u0443", indicativeFutureSingularSecondPerson: "\u043F\u0440\u043E\u0435\u0431\u0451\u0448\u044C", indicativeFutureSingularThirdPerson: "\u043F\u0440\u043E\u0435\u0431\u0451\u0442", indicativePastPlural: "\u043F\u0440\u043E\u0435\u0431\u0430\u043B\u0438", indicativePastSingularFeminine: "\u043F\u0440\u043E\u0435\u0431\u0430\u043B\u0430", indicativePastSingularMasculine: "\u043F\u0440\u043E\u0435\u0431\u0430\u043B", indicativePastSingularNeuter: "\u043F\u0440\u043E\u0435\u0431\u0430\u043B\u043E" }, { type: "perfective verb", infinitive: "\u0441\u043F\u0438\u0437\u0434\u0438\u0442\u044C", imperativePluralSecondPerson: "\u0441\u043F\u0438\u0437\u0434\u0438\u0442\u0435", imperativeSingularSecondPerson: "\u0441\u043F\u0438\u0437\u0434\u0438", indicativeFuturePluralFirstPerson: "\u0441\u043F\u0438\u0437\u0434\u0438\u043C", indicativeFuturePluralSecondPerson: "\u0441\u043F\u0438\u0437\u0434\u0438\u0442\u0435", indicativeFuturePluralThirdPerson: "\u0441\u043F\u0438\u0437\u0434\u044F\u0442", indicativeFutureSingularFirstPerson: "\u0441\u043F\u0438\u0437\u0436\u0443", indicativeFutureSingularSecondPerson: "\u0441\u043F\u0438\u0437\u0434\u0438\u0448\u044C", indicativeFutureSingularThirdPerson: "\u0441\u043F\u0438\u0437\u0434\u0438\u0442", indicativePastPlural: "\u0441\u043F\u0438\u0437\u0434\u0438\u043B\u0438", indicativePastSingularFeminine: "\u0441\u043F\u0438\u0437\u0434\u0438\u043B\u0430", indicativePastSingularMasculine: "\u0441\u043F\u0438\u0437\u0434\u0438\u043B", indicativePastSingularNeuter: "\u0441\u043F\u0438\u0437\u0434\u0438\u043B\u043E" }], [{ type: "predicative", predicative: "\u043F\u043E\u0445\u0443\u0439" }]);
+    exports.flatWords = (function(i2) {
+      return i2.reduce((function(i3, e) {
+        return Object.values(e).forEach((function(e2) {
+          return i3.push(e2);
+        })), i3;
+      }), []);
+    })(i), exports.words = i;
+  }
+});
+
+// node_modules/russian-bad-words/dist/russian-bad-words.cjs.development.js
+var require_russian_bad_words_cjs_development = __commonJS({
+  "node_modules/russian-bad-words/dist/russian-bad-words.cjs.development.js"(exports) {
+    "use strict";
+    Object.defineProperty(exports, "__esModule", { value: true });
+    var \u043D\u0430\u0445\u0443\u0439 = {
+      type: "non qualifying adverb",
+      adverb: "\u043D\u0430\u0445\u0443\u0439"
+    };
+    var \u0445\u0443\u0451\u0432\u043E = {
+      type: "qualifying adverb",
+      adverb: "\u0445\u0443\u0451\u0432\u043E",
+      comparative: "\u0445\u0443\u0451\u0432\u0435\u0435",
+      superlative: "\u0445\u0443\u0451\u0432\u0435\u0439\u0448\u0435"
+    };
+    var \u043D\u0430\u0445 = {
+      type: "non qualifying adverb",
+      adverb: "\u043D\u0430\u0445"
+    };
+    var \u0437\u0430\u0435\u0431\u0438\u0441\u044C = {
+      type: "non qualifying adverb",
+      adverb: "\u0437\u0430\u0435\u0431\u0438\u0441\u044C"
+    };
+    var \u043E\u0445\u0443\u0435\u043D\u043D\u043E = {
+      type: "qualifying adverb",
+      adverb: "\u043E\u0445\u0443\u0435\u043D\u043D\u043E",
+      comparative: "\u043E\u0445\u0443\u0435\u043D\u043D\u0435\u0435",
+      superlative: "\u043E\u0445\u0443\u0435\u043D\u043D\u0435\u0439"
+    };
+    var adverbs = [\u0437\u0430\u0435\u0431\u0438\u0441\u044C, \u043D\u0430\u0445, \u043D\u0430\u0445\u0443\u0439, \u043E\u0445\u0443\u0435\u043D\u043D\u043E, \u0445\u0443\u0451\u0432\u043E];
+    var \u0451\u0431\u0430 = {
+      type: "interjection",
+      interjection: "\u0451\u0431\u0430"
+    };
+    var \u0431\u043B\u044F = {
+      type: "interjection",
+      interjection: "\u0431\u043B\u044F"
+    };
+    var \u0431\u043B\u044F\u0442\u044C = {
+      type: "interjection",
+      interjection: "\u0431\u043B\u044F\u0442\u044C"
+    };
+    var \u0451\u043F\u0442 = {
+      type: "interjection",
+      interjection: "\u0451\u043F\u0442"
+    };
+    var interjections = [\u0431\u043B\u044F, \u0431\u043B\u044F\u0442\u044C, \u0451\u0431\u0430, \u0451\u043F\u0442];
+    var \u0431\u043B\u044F\u0434\u044C = {
+      type: "noun",
+      nominativeSingular: "\u0431\u043B\u044F\u0434\u044C",
+      genitiveSingular: "\u0431\u043B\u044F\u0434\u0438",
+      dativeSingular: "\u0431\u043B\u044F\u0434\u0438",
+      accusativeSingular: "\u0431\u043B\u044F\u0434\u044C",
+      instrumentalSingular: "\u0431\u043B\u044F\u0434\u044C\u044E",
+      prepositionalSingular: "\u0431\u043B\u044F\u0434\u0438",
+      nominativePlural: "\u0431\u043B\u044F\u0434\u0438",
+      genitivePlural: "\u0431\u043B\u044F\u0434\u0435\u0439",
+      dativePlural: "\u0431\u043B\u044F\u0434\u044F\u043C",
+      accusativePlural: "\u0431\u043B\u044F\u0434\u0435\u0439",
+      instrumentalPlural: "\u0431\u043B\u044F\u0434\u044F\u043C\u0438",
+      prepositionalPlural: "\u0431\u043B\u044F\u0434\u044F\u0445"
+    };
+    var \u043F\u0438\u0437\u0434\u0430 = {
+      type: "noun",
+      nominativeSingular: "\u043F\u0438\u0437\u0434\u0430",
+      genitiveSingular: "\u043F\u0438\u0437\u0434\u044B",
+      dativeSingular: "\u043F\u0438\u0437\u0434\u0435",
+      accusativeSingular: "\u043F\u0438\u0437\u0434\u0443",
+      instrumentalSingular: "\u043F\u0438\u0437\u0434\u043E\u0439",
+      prepositionalSingular: "\u043F\u0438\u0437\u0434\u0435",
+      nominativePlural: "\u043F\u0438\u0437\u0434\u044B",
+      genitivePlural: "\u043F\u0438\u0437\u0434",
+      dativePlural: "\u043F\u0438\u0437\u0434\u0430\u043C",
+      accusativePlural: "\u043F\u0438\u0437\u0434\u044B",
+      instrumentalPlural: "\u043F\u0438\u0437\u0434\u0430\u043C\u0438",
+      prepositionalPlural: "\u043F\u0438\u0437\u0434\u0430\u0445"
+    };
+    var \u043F\u0438\u0437\u0434\u0435\u0446 = {
+      type: "noun",
+      nominativeSingular: "\u043F\u0438\u0437\u0434\u0435\u0446",
+      genitiveSingular: "\u043F\u0438\u0437\u0434\u0435\u0446\u0430",
+      dativeSingular: "\u043F\u0438\u0437\u0434\u0435\u0446\u0443",
+      accusativeSingular: "\u043F\u0438\u0437\u0434\u0435\u0446",
+      instrumentalSingular: "\u043F\u0438\u0437\u0434\u0435\u0446\u043E\u043C",
+      prepositionalSingular: "\u043F\u0438\u0437\u0434\u0435\u0446\u0435",
+      nominativePlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u044B",
+      genitivePlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u043E\u0432",
+      dativePlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u0430\u043C",
+      accusativePlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u044B",
+      instrumentalPlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u0430\u043C\u0438",
+      prepositionalPlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u0430\u0445"
+    };
+    var \u0441\u0443\u043A\u0430 = {
+      type: "noun",
+      nominativeSingular: "\u0441\u0443\u043A\u0430",
+      genitiveSingular: "\u0441\u0443\u043A\u0438",
+      dativeSingular: "\u0441\u0443\u043A\u0435",
+      accusativeSingular: "\u0441\u0443\u043A\u0443",
+      instrumentalSingular: "\u0441\u0443\u043A\u043E\u0439",
+      prepositionalSingular: "\u0441\u0443\u043A\u0435",
+      nominativePlural: "\u0441\u0443\u043A\u0438",
+      genitivePlural: "\u0441\u0443\u043A",
+      dativePlural: "\u0441\u0443\u043A\u0430\u043C",
+      accusativePlural: "\u0441\u0443\u043A",
+      instrumentalPlural: "\u0441\u0443\u043A\u0430\u043C\u0438",
+      prepositionalPlural: "\u0441\u0443\u043A\u0430\u0445"
+    };
+    var \u0445\u0443\u0439 = {
+      type: "noun",
+      nominativeSingular: "\u0445\u0443\u0439",
+      genitiveSingular: "\u0445\u0443\u044F",
+      dativeSingular: "\u0445\u0443\u044E",
+      accusativeSingular: "\u0445\u0443\u0439",
+      instrumentalSingular: "\u0445\u0443\u0451\u043C",
+      prepositionalSingular: "\u0445\u0443\u0435",
+      nominativePlural: "\u0445\u0443\u0438",
+      genitivePlural: "\u0445\u0443\u0451\u0432",
+      dativePlural: "\u0445\u0443\u044F\u043C",
+      accusativePlural: "\u0445\u0443\u0438",
+      instrumentalPlural: "\u0445\u0443\u044F\u043C\u0438",
+      prepositionalPlural: "\u0445\u0443\u044F\u0445"
+    };
+    var \u0434\u043E\u043B\u0431\u043E\u0451\u0431 = {
+      type: "noun",
+      nominativeSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431",
+      genitiveSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0430",
+      dativeSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0443",
+      accusativeSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0430",
+      instrumentalSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u043E\u043C",
+      prepositionalSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0435",
+      nominativePlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u044B",
+      genitivePlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u043E\u0432",
+      dativePlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0430\u043C",
+      accusativePlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u043E\u0432",
+      instrumentalPlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0430\u043C\u0438",
+      prepositionalPlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0430\u0445"
+    };
+    var \u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u043E = {
+      type: "singular noun",
+      nominativeSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u043E",
+      genitiveSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u0430",
+      dativeSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u0443",
+      accusativeSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u043E",
+      instrumentalSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u043E\u043C",
+      prepositionalSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u0435"
+    };
+    var \u0445\u0443\u0435\u0442\u0430 = {
+      type: "noun",
+      nominativeSingular: "\u0445\u0443\u0435\u0442\u0430",
+      genitiveSingular: "\u0445\u0443\u0435\u0442\u044B",
+      dativeSingular: "\u0445\u0443\u0435\u0442\u0435",
+      accusativeSingular: "\u0445\u0443\u0435\u0442\u0443",
+      instrumentalSingular: "\u0445\u0443\u0435\u0442\u043E\u0439",
+      prepositionalSingular: "\u0445\u0443\u0435\u0442\u0435",
+      nominativePlural: "\u0445\u0443\u0435\u0442\u044B",
+      genitivePlural: "\u0445\u0443\u0435\u0442",
+      dativePlural: "\u0445\u0443\u0435\u0442\u0430\u043C",
+      accusativePlural: "\u0445\u0443\u0435\u0442\u044B",
+      instrumentalPlural: "\u0445\u0443\u0435\u0442\u0430\u043C\u0438",
+      prepositionalPlural: "\u0445\u0443\u0435\u0442\u0430\u0445"
+    };
+    var \u0445\u0443\u0439\u043D\u044F = {
+      type: "singular noun",
+      nominativeSingular: "\u0445\u0443\u0439\u043D\u044F",
+      genitiveSingular: "\u0445\u0443\u0439\u043D\u0438",
+      dativeSingular: "\u0445\u0443\u0439\u043D\u0435",
+      accusativeSingular: "\u0445\u0443\u0439\u043D\u044E",
+      instrumentalSingular: "\u0445\u0443\u0439\u043D\u0451\u0439",
+      prepositionalSingular: "\u0445\u0443\u0439\u043D\u0435"
+    };
+    var \u0437\u0430\u0435\u0431\u0443\u043C\u0431\u0430 = {
+      type: "singular noun",
+      nominativeSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u0430",
+      genitiveSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u044B",
+      dativeSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u0435",
+      accusativeSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u0443",
+      instrumentalSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u043E\u0439",
+      prepositionalSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u0435"
+    };
+    var nouns = [\u0431\u043B\u044F\u0434\u044C, \u0434\u043E\u043B\u0431\u043E\u0451\u0431, \u0437\u0430\u0435\u0431\u0443\u043C\u0431\u0430, \u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u043E, \u043F\u0438\u0437\u0434\u0430, \u043F\u0438\u0437\u0434\u0435\u0446, \u0441\u0443\u043A\u0430, \u0445\u0443\u0435\u0442\u0430, \u0445\u0443\u0439, \u0445\u0443\u0439\u043D\u044F];
+    var \u0451\u0431\u043D\u0443\u0442\u044C = {
+      type: "perfective verb",
+      infinitive: "\u0451\u0431\u043D\u0443\u0442\u044C",
+      imperativePluralSecondPerson: "\u0451\u0431\u043D\u0438\u0442\u0435",
+      imperativeSingularSecondPerson: "\u0451\u0431\u043D\u0438",
+      indicativeFuturePluralFirstPerson: "\u0451\u0431\u043D\u0435\u043C",
+      indicativeFuturePluralSecondPerson: "\u0451\u0431\u043D\u0435\u0442\u0435",
+      indicativeFuturePluralThirdPerson: "\u0451\u0431\u043D\u0443\u0442",
+      indicativeFutureSingularFirstPerson: "\u0451\u0431\u043D\u0443",
+      indicativeFutureSingularSecondPerson: "\u0451\u0431\u043D\u0435\u0448\u044C",
+      indicativeFutureSingularThirdPerson: "\u0451\u0431\u043D\u0435\u0442",
+      indicativePastPlural: "\u0451\u0431\u043D\u0443\u043B\u0438",
+      indicativePastSingularFeminine: "\u0451\u0431\u043D\u0443\u043B\u0430",
+      indicativePastSingularMasculine: "\u0451\u0431\u043D\u0443\u043B",
+      indicativePastSingularNeuter: "\u0451\u0431\u043D\u0443\u043B\u043E"
+    };
+    var \u0435\u0431\u0430\u0442\u044C = {
+      type: "imperfective verb",
+      infinitive: "\u0435\u0431\u0430\u0442\u044C",
+      indicativePastSingularMasculine: "\u0435\u0431\u0430\u043B",
+      indicativePastSingularFeminine: "\u0435\u0431\u0430\u043B\u0430",
+      indicativePastSingularNeuter: "\u0435\u0431\u0430\u043B\u043E",
+      indicativePastPlural: "\u0435\u0431\u0430\u043B\u0438",
+      indicativePresentSingularFirstPerson: "\u0435\u0431\u0443",
+      indicativePresentSingularSecondPerson: "\u0435\u0431\u0451\u0448\u044C",
+      indicativePresentSingularThirdPerson: "\u0435\u0431\u0451\u0442",
+      indicativePresentPluralFirstPerson: "\u0435\u0431\u0451\u043C",
+      indicativePresentPluralSecondPerson: "\u0435\u0431\u0451\u0442\u0435",
+      indicativePresentPluralThirdPerson: "\u0435\u0431\u0443\u0442",
+      imperativeSingularSecondPerson: "\u0435\u0431\u0438",
+      imperativePluralSecondPerson: "\u0435\u0431\u0438\u0442\u0435"
+    };
+    var \u0435\u0431\u0430\u0442\u044C\u0441\u044F = {
+      type: "imperfective verb",
+      infinitive: "\u0435\u0431\u0430\u0442\u044C\u0441\u044F",
+      indicativePastSingularMasculine: "\u0435\u0431\u0430\u043B\u0441\u044F",
+      indicativePastSingularFeminine: "\u0435\u0431\u0430\u043B\u0430\u0441\u044C",
+      indicativePastSingularNeuter: "\u0435\u0431\u0430\u043B\u043E\u0441\u044C",
+      indicativePastPlural: "\u0435\u0431\u0430\u043B\u0438\u0441\u044C",
+      indicativePresentSingularFirstPerson: "\u0435\u0431\u0443\u0441\u044C",
+      indicativePresentSingularSecondPerson: "\u0435\u0431\u0451\u0448\u044C\u0441\u044F",
+      indicativePresentSingularThirdPerson: "\u0435\u0431\u0451\u0442\u0441\u044F",
+      indicativePresentPluralFirstPerson: "\u0435\u0431\u0451\u043C\u0441\u044F",
+      indicativePresentPluralSecondPerson: "\u0435\u0431\u0451\u0442\u0435\u0441\u044C",
+      indicativePresentPluralThirdPerson: "\u0435\u0431\u0443\u0442\u0441\u044F",
+      imperativeSingularSecondPerson: "\u0435\u0431\u0438\u0441\u044C",
+      imperativePluralSecondPerson: "\u0435\u0431\u0438\u0442\u0435\u0441\u044C"
+    };
+    var \u0435\u0431\u0430\u0448\u0438\u0442\u044C = {
+      type: "imperfective verb",
+      infinitive: "\u0435\u0431\u0430\u0448\u0438\u0442\u044C",
+      imperativePluralSecondPerson: "\u0435\u0431\u0430\u0448\u044C\u0442\u0435",
+      imperativeSingularSecondPerson: "\u0435\u0431\u0430\u0448\u044C",
+      indicativePastPlural: "\u0435\u0431\u0430\u0448\u0438\u043B\u0438",
+      indicativePastSingularFeminine: "\u0435\u0431\u0430\u0448\u0438\u043B\u0430",
+      indicativePastSingularMasculine: "\u0435\u0431\u0430\u0448\u0438\u043B",
+      indicativePastSingularNeuter: "\u0435\u0431\u0430\u0448\u0438\u043B\u043E",
+      indicativePresentPluralFirstPerson: "\u0435\u0431\u0430\u0448\u0438\u043C",
+      indicativePresentPluralSecondPerson: "\u0435\u0431\u0430\u0448\u0438\u0442\u0435",
+      indicativePresentPluralThirdPerson: "\u0435\u0431\u0430\u0448\u0430\u0442",
+      indicativePresentSingularFirstPerson: "\u0435\u0431\u0430\u0448\u0443",
+      indicativePresentSingularSecondPerson: "\u0435\u0431\u0430\u0448\u0438\u0448\u044C",
+      indicativePresentSingularThirdPerson: "\u0435\u0431\u0430\u0448\u0438\u0442"
+    };
+    var \u0437\u0430\u0435\u0431\u0430\u0442\u044C = {
+      type: "perfective verb",
+      infinitive: "\u0437\u0430\u0435\u0431\u0430\u0442\u044C",
+      imperativePluralSecondPerson: "\u0437\u0430\u0435\u0431\u0438\u0442\u0435",
+      imperativeSingularSecondPerson: "\u0437\u0430\u0435\u0431\u0438",
+      indicativeFuturePluralFirstPerson: "\u0437\u0430\u0435\u0431\u0451\u043C",
+      indicativeFuturePluralSecondPerson: "\u0437\u0430\u0435\u0431\u0451\u0442\u0435",
+      indicativeFuturePluralThirdPerson: "\u0437\u0430\u0435\u0431\u0443\u0442",
+      indicativeFutureSingularFirstPerson: "\u0437\u0430\u0435\u0431\u0443",
+      indicativeFutureSingularSecondPerson: "\u0437\u0430\u0435\u0431\u0451\u0448\u044C",
+      indicativeFutureSingularThirdPerson: "\u0437\u0430\u0435\u0431\u0451\u0442",
+      indicativePastPlural: "\u0437\u0430\u0435\u0431\u0430\u043B\u0438",
+      indicativePastSingularFeminine: "\u0437\u0430\u0435\u0431\u0430\u043B\u0430",
+      indicativePastSingularMasculine: "\u0437\u0430\u0435\u0431\u0430\u043B",
+      indicativePastSingularNeuter: "\u0437\u0430\u0435\u0431\u0430\u043B\u043E"
+    };
+    var \u043F\u0438\u0437\u0434\u0435\u0442\u044C = {
+      type: "imperfective verb",
+      infinitive: "\u043F\u0438\u0437\u0434\u0435\u0442\u044C",
+      imperativePluralSecondPerson: "\u043F\u0438\u0437\u0434\u0438\u0442\u0435",
+      imperativeSingularSecondPerson: "\u043F\u0438\u0437\u0434\u0438",
+      indicativePastPlural: "\u043F\u0438\u0437\u0434\u0435\u043B\u0438",
+      indicativePastSingularFeminine: "\u043F\u0438\u0437\u0434\u0435\u043B\u0430",
+      indicativePastSingularMasculine: "\u043F\u0438\u0437\u0434\u0435\u043B",
+      indicativePastSingularNeuter: "\u043F\u0438\u0437\u0434\u0435\u043B\u043E",
+      indicativePresentPluralFirstPerson: "\u043F\u0438\u0437\u0434\u0438\u043C",
+      indicativePresentPluralSecondPerson: "\u043F\u0438\u0437\u0434\u0438\u0442\u0435",
+      indicativePresentPluralThirdPerson: "\u043F\u0438\u0437\u0434\u044F\u0442",
+      indicativePresentSingularFirstPerson: "\u043F\u0438\u0437\u0436\u0443",
+      indicativePresentSingularSecondPerson: "\u043F\u0438\u0437\u0434\u0438\u0448\u044C",
+      indicativePresentSingularThirdPerson: "\u043F\u0438\u0437\u0434\u0438\u0442"
+    };
+    var \u043F\u0440\u043E\u0435\u0431\u0430\u0442\u044C = {
+      type: "perfective verb",
+      infinitive: "\u043F\u0440\u043E\u0435\u0431\u0430\u0442\u044C",
+      imperativePluralSecondPerson: "\u043F\u0440\u043E\u0435\u0431\u0438\u0442\u0435",
+      imperativeSingularSecondPerson: "\u043F\u0440\u043E\u0435\u0431\u0438",
+      indicativeFuturePluralFirstPerson: "\u043F\u0440\u043E\u0435\u0431\u0451\u043C",
+      indicativeFuturePluralSecondPerson: "\u043F\u0440\u043E\u0435\u0431\u0451\u0442\u0435",
+      indicativeFuturePluralThirdPerson: "\u043F\u0440\u043E\u0435\u0431\u0443\u0442",
+      indicativeFutureSingularFirstPerson: "\u043F\u0440\u043E\u0435\u0431\u0443",
+      indicativeFutureSingularSecondPerson: "\u043F\u0440\u043E\u0435\u0431\u0451\u0448\u044C",
+      indicativeFutureSingularThirdPerson: "\u043F\u0440\u043E\u0435\u0431\u0451\u0442",
+      indicativePastPlural: "\u043F\u0440\u043E\u0435\u0431\u0430\u043B\u0438",
+      indicativePastSingularFeminine: "\u043F\u0440\u043E\u0435\u0431\u0430\u043B\u0430",
+      indicativePastSingularMasculine: "\u043F\u0440\u043E\u0435\u0431\u0430\u043B",
+      indicativePastSingularNeuter: "\u043F\u0440\u043E\u0435\u0431\u0430\u043B\u043E"
+    };
+    var \u0441\u043F\u0438\u0437\u0434\u0438\u0442\u044C = {
+      type: "perfective verb",
+      infinitive: "\u0441\u043F\u0438\u0437\u0434\u0438\u0442\u044C",
+      imperativePluralSecondPerson: "\u0441\u043F\u0438\u0437\u0434\u0438\u0442\u0435",
+      imperativeSingularSecondPerson: "\u0441\u043F\u0438\u0437\u0434\u0438",
+      indicativeFuturePluralFirstPerson: "\u0441\u043F\u0438\u0437\u0434\u0438\u043C",
+      indicativeFuturePluralSecondPerson: "\u0441\u043F\u0438\u0437\u0434\u0438\u0442\u0435",
+      indicativeFuturePluralThirdPerson: "\u0441\u043F\u0438\u0437\u0434\u044F\u0442",
+      indicativeFutureSingularFirstPerson: "\u0441\u043F\u0438\u0437\u0436\u0443",
+      indicativeFutureSingularSecondPerson: "\u0441\u043F\u0438\u0437\u0434\u0438\u0448\u044C",
+      indicativeFutureSingularThirdPerson: "\u0441\u043F\u0438\u0437\u0434\u0438\u0442",
+      indicativePastPlural: "\u0441\u043F\u0438\u0437\u0434\u0438\u043B\u0438",
+      indicativePastSingularFeminine: "\u0441\u043F\u0438\u0437\u0434\u0438\u043B\u0430",
+      indicativePastSingularMasculine: "\u0441\u043F\u0438\u0437\u0434\u0438\u043B",
+      indicativePastSingularNeuter: "\u0441\u043F\u0438\u0437\u0434\u0438\u043B\u043E"
+    };
+    var verbs = [\u0435\u0431\u0430\u0442\u044C, \u0435\u0431\u0430\u0442\u044C\u0441\u044F, \u0435\u0431\u0430\u0448\u0438\u0442\u044C, \u0451\u0431\u043D\u0443\u0442\u044C, \u0437\u0430\u0435\u0431\u0430\u0442\u044C, \u043F\u0438\u0437\u0434\u0435\u0442\u044C, \u043F\u0440\u043E\u0435\u0431\u0430\u0442\u044C, \u0441\u043F\u0438\u0437\u0434\u0438\u0442\u044C];
+    var \u043F\u043E\u0445\u0443\u0439 = {
+      type: "predicative",
+      predicative: "\u043F\u043E\u0445\u0443\u0439"
+    };
+    var predicatives = [\u043F\u043E\u0445\u0443\u0439];
+    var words = /* @__PURE__ */ [].concat(adverbs, interjections, nouns, verbs, predicatives);
+    var flatten = function flatten2(words2) {
+      return words2.reduce(function(result, word) {
+        Object.values(word).forEach(function(wordForm) {
+          return result.push(wordForm);
+        });
+        return result;
+      }, []);
+    };
+    var flatWords = /* @__PURE__ */ flatten(words);
+    exports.flatWords = flatWords;
+    exports.words = words;
+  }
+});
+
+// node_modules/russian-bad-words/dist/index.js
+var require_dist2 = __commonJS({
+  "node_modules/russian-bad-words/dist/index.js"(exports, module) {
+    "use strict";
+    if (process.env.NODE_ENV === "production") {
+      module.exports = require_russian_bad_words_cjs_production_min();
+    } else {
+      module.exports = require_russian_bad_words_cjs_development();
+    }
+  }
+});
+
+// node_modules/leo-profanity/src/index.js
+var require_src = __commonJS({
+  "node_modules/leo-profanity/src/index.js"(exports, module) {
+    var LeoProfanity = {
+      /** @type {Object.<string, Array.string>} */
+      wordDictionary: {},
+      /** @type {Array.string} */
+      words: [],
+      /** @type {Set<string>} Internal Set for O(1) lookups */
+      _wordsSet: /* @__PURE__ */ new Set(),
+      /** @type {Set<string>} Whitelist of words to exclude from filtering */
+      _whitelist: /* @__PURE__ */ new Set(),
+      /**
+       * Sync the internal Set with the words array
+       *
+       * @private
+       */
+      _syncSet: function() {
+        this._wordsSet = new Set(this.words);
+      },
+      /**
+       * Remove word from the list
+       *
+       * @private
+       * @param {string} str - word
+       */
+      removeWord: function(str2) {
+        const index = this.words.indexOf(str2);
+        if (index !== -1) {
+          this.words.splice(index, 1);
+          this._syncSet();
+        }
+        return this;
+      },
+      /**
+       * Add word into the list
+       *
+       * @private
+       * @param {string} str - word
+       */
+      addWord: function(str2) {
+        if (this.words.indexOf(str2) === -1) {
+          this.words.push(str2);
+          this._syncSet();
+        }
+        return this;
+      },
+      /**
+       * Return replacement word from key
+       *
+       * @example
+       * // output: '***'
+       * getReplacementWord('*', 3)
+       *
+       * // output: '----'
+       * getReplacementWord('-', 4)
+       *
+       * @private
+       * @param {string} key
+       * @param {number} n
+       * @returns string
+       */
+      getReplacementWord: function(key, n) {
+        let replacementWord = "";
+        for (let i = 0; i < n; i++) {
+          replacementWord += key;
+        }
+        return replacementWord;
+      },
+      /**
+       * Sanitize string for this project
+       * 1. Convert to lower case
+       * 2. Replace comma and dot with space
+       *
+       * @private
+       * @param {string} str
+       * @returns {string}
+       */
+      sanitize: function(str2) {
+        return str2.toLowerCase().replace(/\.|,/g, " ");
+      },
+      /**
+       * Return all current profanity words
+       *
+       * @example
+       * filter.list();
+       *
+       * @public
+       * @returns {Array.string}
+       */
+      list: function() {
+        return this.words;
+      },
+      /**
+       * Check the string contain profanity words or not
+       * Approach, to make it fast ASAP.
+       * Check out more cases on "clean" method
+       *
+       * @example
+       * // output: true
+       * filter.check('I have boob');
+       *
+       * @see http://stackoverflow.com/questions/26425637/javascript-split-string-with-white-space
+       * @see http://stackoverflow.com/questions/6116474/how-to-find-if-an-array-contains-a-specific-string-in-javascript-jquery
+       * @see http://stackoverflow.com/questions/9141951/splitting-string-by-whitespace-without-empty-elements
+       * @public
+       * @param {string} str
+       * @returns {boolean}
+       */
+      check: function(str2) {
+        if (!str2) return false;
+        const sanitizedStr = this.sanitize(str2);
+        const strs = sanitizedStr.match(/[^ ]+/g) || [];
+        for (const word of strs) {
+          if (this._wordsSet.has(word) && !this._whitelist.has(word)) return true;
+        }
+        return false;
+      },
+      /**
+       * Internal proceeding method
+       *
+       * @todo improve algorithm
+       * @see http://stackoverflow.com/questions/26425637/javascript-split-string-with-white-space
+       * @private
+       * @param {string} str
+       * @param {string} [replaceKey=*] one character only
+       * @param {string} [nbLetters=0] number of ignoring letters from the beginning
+       * @returns {string}
+       */
+      proceed: function(str2, replaceKey, nbLetters) {
+        if (!str2) return "";
+        if (typeof replaceKey === "undefined") replaceKey = "*";
+        if (typeof nbLetters === "undefined") nbLetters = 0;
+        const sanitizedStr = this.sanitize(str2);
+        const sanitizedArr = sanitizedStr.split(/(\s)/);
+        const resultArr = str2.split(/(\s|,|\.)/);
+        const badWords = [];
+        sanitizedArr.forEach((item, index) => {
+          if (this._wordsSet.has(item) && !this._whitelist.has(item)) {
+            const replacementWord = item.slice(0, nbLetters) + this.getReplacementWord(replaceKey, item.length - nbLetters);
+            badWords.push(resultArr[index]);
+            resultArr[index] = replacementWord;
+          }
+        });
+        const result = resultArr.join("");
+        return [result, badWords];
+      },
+      /**
+       * Replace profanity words
+       *
+       * @example
+       * // no bad word
+       * // output: I have 2 eyes
+       * filter.clean('I have 2 eyes');
+       *
+       * // normal case
+       * // output: I have ****, etc.
+       * filter.clean('I have boob, etc.');
+       *
+       * // case sensitive
+       * // output: I have ****
+       * filter.clean('I have BoOb');
+       *
+       * // separated by comma and dot
+       * // output: I have ****.
+       * filter.clean('I have BoOb.');
+       *
+       * // multi occurrence
+       * // output: I have ****,****, ***, and etc.
+       * filter.clean('I have boob,boob, ass, and etc.');
+       *
+       * // should not detect unspaced-word
+       * // output: Buy classic watches online
+       * filter.clean('Buy classic watches online');
+       *
+       * // clean with custom replacement-character
+       * // output: I have ++++
+       * filter.clean('I have boob', '+');
+       *
+       * // support "clear letter" in the beginning of the word
+       * // output: I have bo++
+       * filter.clean('I have boob', '+', 2);
+       *
+       * // using options object
+       * // output: I have bo++
+       * filter.clean('I have boob', { replaceKey: '+', nbLetters: 2 });
+       *
+       * @public
+       * @param {string} str
+       * @param {string|Object} [replaceKeyOrOptions=*] one character or options object
+       * @param {string} [replaceKeyOrOptions.replaceKey=*] replacement character
+       * @param {number} [replaceKeyOrOptions.nbLetters=0] letters to keep from beginning
+       * @param {number} [nbLetters=0] number of ignoring letters from the beginning
+       * @returns {string}
+       */
+      clean: function(str2, replaceKeyOrOptions, nbLetters) {
+        if (!str2) return "";
+        let replaceKey = "*";
+        let letters = 0;
+        if (typeof replaceKeyOrOptions === "object" && replaceKeyOrOptions !== null) {
+          replaceKey = replaceKeyOrOptions.replaceKey || "*";
+          letters = replaceKeyOrOptions.nbLetters || 0;
+        } else {
+          replaceKey = replaceKeyOrOptions || "*";
+          letters = nbLetters || 0;
+        }
+        return this.proceed(str2, replaceKey, letters)[0];
+      },
+      /**
+       * Get list of used bad/profanity words
+       *
+       * @example
+       * // should return original string if string not contain profanity word
+       * // output: []
+       * filter.badWordsUsed('I have 2 eyes')
+       *
+       * // should found profanity word
+       * // output: ['zoophilia']
+       * filter.badWordsUsed('lorem zoophilia ipsum')
+       *
+       * // should detect case sensitive
+       * // output: ['BoOb']
+       * filter.badWordsUsed('I have BoOb')
+       *
+       * // should detect multi occurrence
+       * // output: ['boob', 'boob', 'ass']
+       * filter.badWordsUsed('I have boob,boob, ass, and etc.')
+       *
+       * // should not detect unspaced-word
+       * // output: []
+       * filter.badWordsUsed('Buy classic watches online')
+       *
+       * // should detect multi-length-space and multi-space
+       * // output: ['BoOb']
+       * filter.badWordsUsed(',I h  a.   v e BoOb.')
+       *
+       * @public
+       * @param {string} str
+       * @returns {Array.string}
+       */
+      badWordsUsed: function(str2) {
+        if (!str2) return [];
+        return this.proceed(str2, "*")[1];
+      },
+      /**
+       * Add word to the list
+       *
+       * @example
+       * // add word
+       * filter.add('b00b');
+       *
+       * // add word's array
+       * // check duplication automatically
+       * filter.add(['b00b', 'b@@b']);
+       *
+       * @public
+       * @param {string|Array.string} data
+       */
+      add: function(data) {
+        if (typeof data === "string") {
+          this.addWord(data);
+        } else if (data.constructor === Array) {
+          data.forEach((word) => {
+            this.addWord(word);
+          });
+        }
+        return this;
+      },
+      /**
+       * Remove word from the list
+       *
+       * @example
+       * // remove word
+       * filter.remove('b00b');
+       *
+       * // remove word's array
+       * filter.remove(['b00b', 'b@@b']);
+       *
+       * @public
+       * @param {string|Array.string} data
+       */
+      remove: function(data) {
+        if (typeof data === "string") {
+          this.removeWord(data);
+        } else if (data.constructor === Array) {
+          data.forEach((word) => {
+            this.removeWord(word);
+          });
+        }
+        return this;
+      },
+      /**
+       * Reset word list by using en dictionary
+       * (also remove word that manually add)
+       *
+       * @public
+       */
+      reset: function() {
+        this.loadDictionary("en");
+        return this;
+      },
+      /**
+       * Clear all words in the list
+       *
+       * @public
+       */
+      clearList: function() {
+        this.words = [];
+        this._syncSet();
+        return this;
+      },
+      /**
+       * Return word list from dictionary
+       *
+       * @example
+       * // returns words in en dictionary
+       * filter.getDictionary();
+       *
+       * // returns words in fr dictionary
+       * filter.getDictionary('fr');
+       *
+       * @public
+       * @param {string} [name=en] dictionary name
+       * @returns {Array.string}
+       */
+      getDictionary: function(name = "en") {
+        name = name in this.wordDictionary ? name : "en";
+        return this.wordDictionary[name];
+      },
+      /**
+       * Load word list from dictionary to using in the filter
+       *
+       * @example
+       * // replace current dictionary with the french one
+       * filter.loadDictionary('fr');
+       *
+       * // replace dictionary with the default one (same as filter.reset())
+       * filter.loadDictionary();
+       *
+       * @public
+       * @param {string} [name=en]
+       */
+      loadDictionary: function(name = "en") {
+        this.words = JSON.parse(JSON.stringify(this.getDictionary(name)));
+        this._syncSet();
+      },
+      /**
+       * Add or create dictionary
+       *
+       * @example
+       * // create new dictionary
+       * filter.addDictionary('th', ['หนึ่ง', 'สอง', 'สาม', 'สี่', 'ห้า'])
+       *
+       * @public
+       * @param {string} name dictionary name
+       * @param {Array.string} words dictionary words
+       */
+      addDictionary: function(name, words) {
+        this.wordDictionary[name] = words;
+        this.loadDictionary(name);
+        return this;
+      },
+      /**
+       * Remove dictionary
+       *
+       * @example
+       * // remove dictionary
+       * filter.removeDictionary('th')
+       *
+       * @public
+       * @param {string} name dictionary name
+       */
+      removeDictionary: function(name) {
+        delete this.wordDictionary[name];
+        return this;
+      },
+      /**
+       * Add word(s) to whitelist (words that should not be filtered)
+       *
+       * @example
+       * // whitelist a word
+       * filter.addWhitelist('classic');
+       *
+       * // whitelist multiple words
+       * filter.addWhitelist(['classic', 'assess']);
+       *
+       * @public
+       * @param {string|Array.string} data
+       * @returns this for chaining
+       */
+      addWhitelist: function(data) {
+        if (typeof data === "string") {
+          this._whitelist.add(data.toLowerCase());
+        } else if (Array.isArray(data)) {
+          data.forEach((word) => {
+            this._whitelist.add(word.toLowerCase());
+          });
+        }
+        return this;
+      },
+      /**
+       * Remove word(s) from whitelist
+       *
+       * @example
+       * // remove from whitelist
+       * filter.removeWhitelist('classic');
+       *
+       * // remove multiple words
+       * filter.removeWhitelist(['classic', 'assess']);
+       *
+       * @public
+       * @param {string|Array.string} data
+       * @returns this for chaining
+       */
+      removeWhitelist: function(data) {
+        if (typeof data === "string") {
+          this._whitelist.delete(data.toLowerCase());
+        } else if (Array.isArray(data)) {
+          data.forEach((word) => {
+            this._whitelist.delete(word.toLowerCase());
+          });
+        }
+        return this;
+      },
+      /**
+       * Clear all words from whitelist
+       *
+       * @example
+       * filter.clearWhitelist();
+       *
+       * @public
+       * @returns this for chaining
+       */
+      clearWhitelist: function() {
+        this._whitelist.clear();
+        return this;
+      },
+      /**
+       * Get all whitelisted words
+       *
+       * @example
+       * filter.getWhitelist();
+       *
+       * @public
+       * @returns {Array.string}
+       */
+      getWhitelist: function() {
+        return Array.from(this._whitelist);
+      }
+    };
+    if (typeof module !== "undefined" && module.exports != null) {
+      LeoProfanity.wordDictionary["en"] = require_default();
+      try {
+        LeoProfanity.wordDictionary["fr"] = require_dist().array;
+      } catch (e) {
+      }
+      try {
+        LeoProfanity.wordDictionary["ru"] = require_dist2().flatWords;
+      } catch (e) {
+      }
+      LeoProfanity.words = JSON.parse(JSON.stringify(LeoProfanity.wordDictionary ? LeoProfanity.wordDictionary["en"] : []));
+      LeoProfanity._syncSet();
+      module.exports = LeoProfanity;
+      exports.default = LeoProfanity;
+    }
+  }
+});
+
 // node_modules/ajv/dist/compile/codegen/code.js
 var require_code = __commonJS({
   "node_modules/ajv/dist/compile/codegen/code.js"(exports) {
@@ -415,11 +1529,11 @@ var require_codegen = __commonJS({
         const rhs = this.rhs === void 0 ? "" : ` = ${this.rhs}`;
         return `${varKind} ${this.name}${rhs};` + _n;
       }
-      optimizeNames(names, constants) {
+      optimizeNames(names, constants2) {
         if (!names[this.name.str])
           return;
         if (this.rhs)
-          this.rhs = optimizeExpr(this.rhs, names, constants);
+          this.rhs = optimizeExpr(this.rhs, names, constants2);
         return this;
       }
       get names() {
@@ -436,10 +1550,10 @@ var require_codegen = __commonJS({
       render({ _n }) {
         return `${this.lhs} = ${this.rhs};` + _n;
       }
-      optimizeNames(names, constants) {
+      optimizeNames(names, constants2) {
         if (this.lhs instanceof code_1.Name && !names[this.lhs.str] && !this.sideEffects)
           return;
-        this.rhs = optimizeExpr(this.rhs, names, constants);
+        this.rhs = optimizeExpr(this.rhs, names, constants2);
         return this;
       }
       get names() {
@@ -500,8 +1614,8 @@ var require_codegen = __commonJS({
       optimizeNodes() {
         return `${this.code}` ? this : void 0;
       }
-      optimizeNames(names, constants) {
-        this.code = optimizeExpr(this.code, names, constants);
+      optimizeNames(names, constants2) {
+        this.code = optimizeExpr(this.code, names, constants2);
         return this;
       }
       get names() {
@@ -530,12 +1644,12 @@ var require_codegen = __commonJS({
         }
         return nodes.length > 0 ? this : void 0;
       }
-      optimizeNames(names, constants) {
+      optimizeNames(names, constants2) {
         const { nodes } = this;
         let i = nodes.length;
         while (i--) {
           const n = nodes[i];
-          if (n.optimizeNames(names, constants))
+          if (n.optimizeNames(names, constants2))
             continue;
           subtractNames(names, n.names);
           nodes.splice(i, 1);
@@ -588,12 +1702,12 @@ var require_codegen = __commonJS({
           return void 0;
         return this;
       }
-      optimizeNames(names, constants) {
+      optimizeNames(names, constants2) {
         var _a3;
-        this.else = (_a3 = this.else) === null || _a3 === void 0 ? void 0 : _a3.optimizeNames(names, constants);
-        if (!(super.optimizeNames(names, constants) || this.else))
+        this.else = (_a3 = this.else) === null || _a3 === void 0 ? void 0 : _a3.optimizeNames(names, constants2);
+        if (!(super.optimizeNames(names, constants2) || this.else))
           return;
-        this.condition = optimizeExpr(this.condition, names, constants);
+        this.condition = optimizeExpr(this.condition, names, constants2);
         return this;
       }
       get names() {
@@ -616,10 +1730,10 @@ var require_codegen = __commonJS({
       render(opts) {
         return `for(${this.iteration})` + super.render(opts);
       }
-      optimizeNames(names, constants) {
-        if (!super.optimizeNames(names, constants))
+      optimizeNames(names, constants2) {
+        if (!super.optimizeNames(names, constants2))
           return;
-        this.iteration = optimizeExpr(this.iteration, names, constants);
+        this.iteration = optimizeExpr(this.iteration, names, constants2);
         return this;
       }
       get names() {
@@ -655,10 +1769,10 @@ var require_codegen = __commonJS({
       render(opts) {
         return `for(${this.varKind} ${this.name} ${this.loop} ${this.iterable})` + super.render(opts);
       }
-      optimizeNames(names, constants) {
-        if (!super.optimizeNames(names, constants))
+      optimizeNames(names, constants2) {
+        if (!super.optimizeNames(names, constants2))
           return;
-        this.iterable = optimizeExpr(this.iterable, names, constants);
+        this.iterable = optimizeExpr(this.iterable, names, constants2);
         return this;
       }
       get names() {
@@ -700,11 +1814,11 @@ var require_codegen = __commonJS({
         (_b = this.finally) === null || _b === void 0 ? void 0 : _b.optimizeNodes();
         return this;
       }
-      optimizeNames(names, constants) {
+      optimizeNames(names, constants2) {
         var _a3, _b;
-        super.optimizeNames(names, constants);
-        (_a3 = this.catch) === null || _a3 === void 0 ? void 0 : _a3.optimizeNames(names, constants);
-        (_b = this.finally) === null || _b === void 0 ? void 0 : _b.optimizeNames(names, constants);
+        super.optimizeNames(names, constants2);
+        (_a3 = this.catch) === null || _a3 === void 0 ? void 0 : _a3.optimizeNames(names, constants2);
+        (_b = this.finally) === null || _b === void 0 ? void 0 : _b.optimizeNames(names, constants2);
         return this;
       }
       get names() {
@@ -1005,7 +2119,7 @@ var require_codegen = __commonJS({
     function addExprNames(names, from) {
       return from instanceof code_1._CodeOrName ? addNames(names, from.names) : names;
     }
-    function optimizeExpr(expr, names, constants) {
+    function optimizeExpr(expr, names, constants2) {
       if (expr instanceof code_1.Name)
         return replaceName(expr);
       if (!canOptimize(expr))
@@ -1020,14 +2134,14 @@ var require_codegen = __commonJS({
         return items;
       }, []));
       function replaceName(n) {
-        const c = constants[n.str];
+        const c = constants2[n.str];
         if (c === void 0 || names[n.str] !== 1)
           return n;
         delete names[n.str];
         return c;
       }
       function canOptimize(e) {
-        return e instanceof code_1._Code && e._items.some((c) => c instanceof code_1.Name && names[c.str] === 1 && constants[c.str] !== void 0);
+        return e instanceof code_1._Code && e._items.some((c) => c instanceof code_1.Name && names[c.str] === 1 && constants2[c.str] !== void 0);
       }
     }
     function subtractNames(names, from) {
@@ -2989,7 +4103,7 @@ var require_compile = __commonJS({
       const schOrFunc = root.refs[ref];
       if (schOrFunc)
         return schOrFunc;
-      let _sch = resolve3.call(this, root, ref);
+      let _sch = resolve5.call(this, root, ref);
       if (_sch === void 0) {
         const schema = (_a3 = root.localRefs) === null || _a3 === void 0 ? void 0 : _a3[ref];
         const { schemaId } = this.opts;
@@ -3016,7 +4130,7 @@ var require_compile = __commonJS({
     function sameSchemaEnv(s1, s2) {
       return s1.schema === s2.schema && s1.root === s2.root && s1.baseId === s2.baseId;
     }
-    function resolve3(root, ref) {
+    function resolve5(root, ref) {
       let sch;
       while (typeof (sch = this.refs[ref]) == "string")
         ref = sch;
@@ -3234,8 +4348,8 @@ var require_utils = __commonJS({
       }
       return ind;
     }
-    function removeDotSegments(path15) {
-      let input = path15;
+    function removeDotSegments(path18) {
+      let input = path18;
       const output = [];
       let nextSlash = -1;
       let len = 0;
@@ -3487,8 +4601,8 @@ var require_schemes = __commonJS({
         wsComponent.secure = void 0;
       }
       if (wsComponent.resourceName) {
-        const [path15, query] = wsComponent.resourceName.split("?");
-        wsComponent.path = path15 && path15 !== "/" ? path15 : void 0;
+        const [path18, query] = wsComponent.resourceName.split("?");
+        wsComponent.path = path18 && path18 !== "/" ? path18 : void 0;
         wsComponent.query = query;
         wsComponent.resourceName = void 0;
       }
@@ -3647,9 +4761,14 @@ var require_fast_uri = __commonJS({
       }
       return uri;
     }
-    function resolve3(baseURI, relativeURI, options) {
+    function resolve5(baseURI, relativeURI, options) {
       const schemelessOptions = options ? Object.assign({ scheme: "null" }, options) : { scheme: "null" };
-      const resolved = resolveComponent(parse4(baseURI, schemelessOptions), parse4(relativeURI, schemelessOptions), schemelessOptions, true);
+      const { parsed: baseParsed, malformedAuthorityOrPort: baseMalformed } = parseWithStatus(baseURI, schemelessOptions);
+      const { parsed: relativeParsed, malformedAuthorityOrPort: relativeMalformed } = parseWithStatus(relativeURI, schemelessOptions);
+      if (baseMalformed || relativeMalformed) {
+        throw new Error(baseParsed.error || relativeParsed.error || "URI is malformed.");
+      }
+      const resolved = resolveComponent(baseParsed, relativeParsed, schemelessOptions, true);
       schemelessOptions.skipEscape = true;
       return serialize(resolved, schemelessOptions);
     }
@@ -3774,6 +4893,8 @@ var require_fast_uri = __commonJS({
       return uriTokens.join("");
     }
     var URI_PARSE = /^(?:([^#/:?]+):)?(?:\/\/((?:([^#/?@]*)@)?(\[[^#/?\]]+\]|[^#/:?]*)(?::(\d*))?))?([^#?]*)(?:\?([^#]*))?(?:#((?:.|[\n\r])*))?/u;
+    var AUTHORITY_PREFIX = /^(?:[^#/:?]+:)?\/\/([^/?#]*)/;
+    var AUTHORITY_INTRODUCER_REGION = /^(?:[^#/:?]+:)?([/\\\t\n\r]*)/;
     function getParseError(parsed, matches) {
       if (matches[2] !== void 0 && parsed.path && parsed.path[0] !== "/") {
         return 'URI path must start with "/" when authority is present.';
@@ -3801,6 +4922,25 @@ var require_fast_uri = __commonJS({
           uri = options.scheme + ":" + uri;
         } else {
           uri = "//" + uri;
+        }
+      }
+      const authorityMatch = uri.match(AUTHORITY_PREFIX);
+      if (authorityMatch !== null && authorityMatch[1].indexOf("\\") !== -1) {
+        parsed.error = "URI authority must not contain a literal backslash.";
+        malformedAuthorityOrPort = true;
+      }
+      const introducerMatch = uri.match(AUTHORITY_INTRODUCER_REGION);
+      if (introducerMatch !== null) {
+        const region = introducerMatch[1];
+        const normalizedRegion = region.replace(/[\t\n\r]/g, "");
+        if (normalizedRegion.length >= 2) {
+          if (normalizedRegion.slice(0, 2) !== "//") {
+            parsed.error = parsed.error || "URI authority must not contain a literal backslash.";
+            malformedAuthorityOrPort = true;
+          } else if (region.length !== normalizedRegion.length) {
+            parsed.error = parsed.error || "URI authority introducer must not contain whitespace.";
+            malformedAuthorityOrPort = true;
+          }
         }
       }
       const matches = uri.match(URI_PARSE);
@@ -3846,7 +4986,7 @@ var require_fast_uri = __commonJS({
         if (!options.unicodeSupport && (!schemeHandler || !schemeHandler.unicodeSupport)) {
           if (parsed.host && (options.domainHost || schemeHandler && schemeHandler.domainHost) && isIP === false && nonSimpleDomain(parsed.host)) {
             try {
-              parsed.host = URL.domainToASCII(parsed.host.toLowerCase());
+              parsed.host = new URL("http://" + parsed.host).hostname;
             } catch (e) {
               parsed.error = parsed.error || "Host's domain name can not be converted to ASCII: " + e;
             }
@@ -3905,7 +5045,7 @@ var require_fast_uri = __commonJS({
     var fastUri = {
       SCHEMES,
       normalize,
-      resolve: resolve3,
+      resolve: resolve5,
       resolveComponent,
       equal,
       serialize,
@@ -6853,7 +7993,7 @@ var require_limit = __commonJS({
 });
 
 // node_modules/ajv-formats/dist/index.js
-var require_dist = __commonJS({
+var require_dist3 = __commonJS({
   "node_modules/ajv-formats/dist/index.js"(exports, module) {
     "use strict";
     Object.defineProperty(exports, "__esModule", { value: true });
@@ -6881,12 +8021,12 @@ var require_dist = __commonJS({
         throw new Error(`Unknown format "${name}"`);
       return f;
     };
-    function addFormats(ajv, list, fs11, exportName) {
+    function addFormats(ajv, list, fs13, exportName) {
       var _a3;
       var _b;
       (_a3 = (_b = ajv.opts.code).formats) !== null && _a3 !== void 0 ? _a3 : _b.formats = (0, codegen_1._)`require("ajv-formats/dist/formats").${exportName}`;
       for (const f of list)
-        ajv.addFormat(f, fs11[f]);
+        ajv.addFormat(f, fs13[f]);
     }
     module.exports = exports = formatsPlugin;
     Object.defineProperty(exports, "__esModule", { value: true });
@@ -6894,1119 +8034,3175 @@ var require_dist = __commonJS({
   }
 });
 
-// node_modules/leo-profanity/dictionary/default.json
-var require_default = __commonJS({
-  "node_modules/leo-profanity/dictionary/default.json"(exports, module) {
-    module.exports = [
-      "2g1c",
-      "acrotomophilia",
-      "anal",
-      "anilingus",
-      "anus",
-      "apeshit",
-      "arsehole",
-      "ass",
-      "asshole",
-      "assmunch",
-      "autoerotic",
-      "babeland",
-      "bangbros",
-      "bareback",
-      "barenaked",
-      "bastard",
-      "bastardo",
-      "bastinado",
-      "bbw",
-      "bdsm",
-      "beaner",
-      "beaners",
-      "bestiality",
-      "bimbos",
-      "birdlock",
-      "bitch",
-      "bitches",
-      "blowjob",
-      "blumpkin",
-      "bollocks",
-      "bondage",
-      "boner",
-      "boob",
-      "boobs",
-      "bukkake",
-      "bulldyke",
-      "bullshit",
-      "bunghole",
-      "busty",
-      "butt",
-      "buttcheeks",
-      "butthole",
-      "camgirl",
-      "camslut",
-      "camwhore",
-      "carpetmuncher",
-      "circlejerk",
-      "clit",
-      "clitoris",
-      "clusterfuck",
-      "cock",
-      "cocks",
-      "coprolagnia",
-      "coprophilia",
-      "cornhole",
-      "coon",
-      "coons",
-      "creampie",
-      "cum",
-      "cumming",
-      "cunnilingus",
-      "cunt",
-      "darkie",
-      "daterape",
-      "deepthroat",
-      "dendrophilia",
-      "dick",
-      "dildo",
-      "dingleberry",
-      "dingleberries",
-      "doggiestyle",
-      "doggystyle",
-      "dolcett",
-      "domination",
-      "dominatrix",
-      "dommes",
-      "dvda",
-      "ecchi",
-      "ejaculation",
-      "erotic",
-      "erotism",
-      "escort",
-      "eunuch",
-      "faggot",
-      "fecal",
-      "felch",
-      "fellatio",
-      "feltch",
-      "femdom",
-      "figging",
-      "fingerbang",
-      "fingering",
-      "fisting",
-      "footjob",
-      "frotting",
-      "fuck",
-      "fucked",
-      "fuckin",
-      "fucking",
-      "fucktards",
-      "fudgepacker",
-      "futanari",
-      "genitals",
-      "goatcx",
-      "goatse",
-      "gokkun",
-      "goodpoop",
-      "goregasm",
-      "grope",
-      "g-spot",
-      "guro",
-      "handjob",
-      "hardcore",
-      "hentai",
-      "homoerotic",
-      "honkey",
-      "hooker",
-      "humping",
-      "incest",
-      "intercourse",
-      "jailbait",
-      "jigaboo",
-      "jiggaboo",
-      "jiggerboo",
-      "jizz",
-      "juggs",
-      "kike",
-      "kinbaku",
-      "kinkster",
-      "kinky",
-      "knobbing",
-      "lolita",
-      "lovemaking",
-      "masturbate",
-      "milf",
-      "motherfucker",
-      "muffdiving",
-      "nambla",
-      "nawashi",
-      "negro",
-      "neonazi",
-      "nigga",
-      "nigger",
-      "nimphomania",
-      "nipple",
-      "nipples",
-      "nude",
-      "nudity",
-      "nympho",
-      "nymphomania",
-      "octopussy",
-      "omorashi",
-      "orgasm",
-      "orgy",
-      "paedophile",
-      "paki",
-      "panties",
-      "panty",
-      "pedobear",
-      "pedophile",
-      "pegging",
-      "penis",
-      "pissing",
-      "pisspig",
-      "playboy",
-      "ponyplay",
-      "poof",
-      "poon",
-      "poontang",
-      "punany",
-      "poopchute",
-      "porn",
-      "porno",
-      "pornography",
-      "pthc",
-      "pubes",
-      "pussy",
-      "queaf",
-      "queef",
-      "quim",
-      "raghead",
-      "rape",
-      "raping",
-      "rapist",
-      "rectum",
-      "rimjob",
-      "rimming",
-      "sadism",
-      "santorum",
-      "scat",
-      "schlong",
-      "scissoring",
-      "semen",
-      "sex",
-      "sexo",
-      "sexy",
-      "shemale",
-      "shibari",
-      "shit",
-      "shitblimp",
-      "shitty",
-      "shota",
-      "shrimping",
-      "skeet",
-      "slanteye",
-      "slut",
-      "s&m",
-      "smut",
-      "snatch",
-      "snowballing",
-      "sodomize",
-      "sodomy",
-      "spic",
-      "splooge",
-      "spooge",
-      "spunk",
-      "strapon",
-      "strappado",
-      "suck",
-      "sucks",
-      "swastika",
-      "swinger",
-      "threesome",
-      "throating",
-      "tit",
-      "tits",
-      "titties",
-      "titty",
-      "topless",
-      "tosser",
-      "towelhead",
-      "tranny",
-      "tribadism",
-      "tubgirl",
-      "tushy",
-      "twat",
-      "twink",
-      "twinkie",
-      "undressing",
-      "upskirt",
-      "urophilia",
-      "vagina",
-      "vibrator",
-      "vorarephilia",
-      "voyeur",
-      "vulva",
-      "wank",
-      "wetback",
-      "xx",
-      "xxx",
-      "yaoi",
-      "yiffy",
-      "zoophilia"
-    ];
-  }
-});
+// mcp/trust.ts
+import * as fs2 from "node:fs";
+import * as path3 from "node:path";
+import * as os2 from "node:os";
 
-// node_modules/french-badwords-list/dist/object.js
-var require_object = __commonJS({
-  "node_modules/french-badwords-list/dist/object.js"(exports, module) {
-    module.exports = { "!mb3c!l3": 1, "!mbec!l3": 1, "!mb\xE9c!l3": 1, "!mbec!le": 1, "!mb\xE9c!le": 1, "@brut!": 1, "@brut1": 1, "@bruti": 1, "@nd0u!ll3": 1, "@nd0u!lle": 1, "@nd0u1ll3": 1, "@nd0u1lle": 1, "@nd0uill3": 1, "@nd0uille": 1, "@ndou!ll3": 1, "@ndou!lle": 1, "@ndou1ll3": 1, "@ndou1lle": 1, "@ndouill3": 1, "@ndouille": 1, "@v0rt0n": 1, "@vorton": 1, "1mb3c1l3": 1, "1mbec1l3": 1, "1mb\xE9c1l3": 1, "1mbec1le": 1, "1mb\xE9c1le": 1, "35p!ng0!n": 1, "35p!ngo!n": 1, "35p1ng01n": 1, "35p1ngo1n": 1, "35ping0in": 1, "35pingoin": 1, "3mm@nch3": 1, "3mm@nche": 1, "3mm@nch\xE9": 1, "3mm3rd3r": 1, "3mm3rd3u53": 1, "3mm3rd3ur": 1, "3mm3rd3us3": 1, "3mmanch3": 1, "3mmanche": 1, "3mmanch\xE9": 1, "3mp@f3": 1, "3mp@fe": 1, "3mp@f\xE9": 1, "3mp@p@0ut3": 1, "3mp@p@0ute": 1, "3mp@p@0ut\xE9": 1, "3mp@p@out3": 1, "3mp@p@oute": 1, "3mp@p@out\xE9": 1, "3mpaf3": 1, "3mpafe": 1, "3mpaf\xE9": 1, "3mpapa0ut3": 1, "3mpapa0ute": 1, "3mpapa0ut\xE9": 1, "3mpapaout3": 1, "3mpapaoute": 1, "3mpapaout\xE9": 1, "3ncul3": 1, "3ncul3r": 1, "3ncul3ur": 1, "3ncule": 1, "3ncul\xE9": 1, "3nf0!r3": 1, "3nf0!re": 1, "3nf0!r\xE9": 1, "3nf01r3": 1, "3nf01re": 1, "3nf01r\xE9": 1, "3nf0ir3": 1, "3nf0ire": 1, "3nf0ir\xE9": 1, "3nflur3": 1, "3nfo!r3": 1, "3nfo!re": 1, "3nfo!r\xE9": 1, "3nfo1r3": 1, "3nfo1re": 1, "3nfo1r\xE9": 1, "3nfoir3": 1, "3nfoire": 1, "3nfoir\xE9": 1, "3nv@53l!n3ur": 1, "3nv@53l1n3ur": 1, "3nv@53lin3ur": 1, "3nv@s3l!n3ur": 1, "3nv@s3l1n3ur": 1, "3nv@s3lin3ur": 1, "3nva53l!n3ur": 1, "3nva53l1n3ur": 1, "3nva53lin3ur": 1, "3nvas3l!n3ur": 1, "3nvas3l1n3ur": 1, "3nvas3lin3ur": 1, "3p@!5": 1, "3p@!s": 1, "3p@15": 1, "3p@1s": 1, "3p@i5": 1, "3p@is": 1, "3pa!5": 1, "3pa!s": 1, "3pa15": 1, "3pa1s": 1, "3pai5": 1, "3pais": 1, "3sp!ng0!n": 1, "3sp!ngo!n": 1, "3sp1ng01n": 1, "3sp1ngo1n": 1, "3sping0in": 1, "3spingoin": 1, "3tr0n": 1, "3tron": 1, "5@g0u!n": 1, "5@g0u1n": 1, "5@g0uin": 1, "5@gou!n": 1, "5@gou1n": 1, "5@gouin": 1, "5@l@ud": 1, "5@l0p": 1, "5@l0p@rd": 1, "5@l0p3": 1, "5@l0pe": 1, "5@l3": 1, "5@le": 1, "5@lop": 1, "5@lop@rd": 1, "5@lop3": 1, "5@lope": 1, "5@tr0u!ll3": 1, "5@tr0u!lle": 1, "5@tr0u1ll3": 1, "5@tr0u1lle": 1, "5@tr0uill3": 1, "5@tr0uille": 1, "5@trou!ll3": 1, "5@trou!lle": 1, "5@trou1ll3": 1, "5@trou1lle": 1, "5@trouill3": 1, "5@trouille": 1, "50tt!53ux": 1, "50tt!5eux": 1, "50tt153ux": 1, "50tt15eux": 1, "50tti53ux": 1, "50tti5eux": 1, "50u5-m3rd3": 1, "50u5-merde": 1, "53nt-l@-p!553": 1, "53nt-l@-p1553": 1, "53nt-l@-pi553": 1, "53nt-la-p!553": 1, "53nt-la-p1553": 1, "53nt-la-pi553": 1, "5ag0u!n": 1, "5ag0u1n": 1, "5ag0uin": 1, "5agou!n": 1, "5agou1n": 1, "5agouin": 1, "5al0p": 1, "5al0p3": 1, "5al0pard": 1, "5al0pe": 1, "5al3": 1, "5alaud": 1, "5ale": 1, "5alop": 1, "5alop3": 1, "5alopard": 1, "5alope": 1, "5atr0u!ll3": 1, "5atr0u!lle": 1, "5atr0u1ll3": 1, "5atr0u1lle": 1, "5atr0uill3": 1, "5atr0uille": 1, "5atrou!ll3": 1, "5atrou!lle": 1, "5atrou1ll3": 1, "5atrou1lle": 1, "5atrouill3": 1, "5atrouille": 1, "5chb3b": 1, "5chbeb": 1, "5chl3u": 1, "5chleu": 1, "5chn0c": 1, "5chn0ck": 1, "5chn0qu3": 1, "5chn0que": 1, "5chnoc": 1, "5chnock": 1, "5chnoqu3": 1, "5chnoque": 1, "5ent-l@-p!55e": 1, "5ent-l@-p155e": 1, "5ent-l@-pi55e": 1, "5ent-la-p!55e": 1, "5ent-la-p155e": 1, "5ent-la-pi55e": 1, "5ott!53ux": 1, "5ott!5eux": 1, "5ott153ux": 1, "5ott15eux": 1, "5otti53ux": 1, "5otti5eux": 1, "5ou5-m3rd3": 1, "5ou5-merde": 1, "5t3@r!qu3": 1, "5t3@r1qu3": 1, "5t3@riqu3": 1, "5t3ar!qu3": 1, "5t3ar1qu3": 1, "5t3ariqu3": 1, "5t\xE9@r!qu3": 1, "5te@r!que": 1, "5t\xE9@r!que": 1, "5te@r1qu3": 1, "5t\xE9@r1qu3": 1, "5te@r1que": 1, "5t\xE9@r1que": 1, "5te@riqu3": 1, "5t\xE9@riqu3": 1, "5te@rique": 1, "5t\xE9@rique": 1, "5tear!qu3": 1, "5t\xE9ar!qu3": 1, "5tear!que": 1, "5t\xE9ar!que": 1, "5tear1qu3": 1, "5t\xE9ar1qu3": 1, "5tear1que": 1, "5t\xE9ar1que": 1, "5teariqu3": 1, "5t\xE9ariqu3": 1, "5tearique": 1, "5t\xE9arique": 1, "abrut!": 1, abrut1: 1, abruti: 1, "and0u!ll3": 1, "and0u!lle": 1, and0u1ll3: 1, and0u1lle: 1, and0uill3: 1, and0uille: 1, "andou!ll3": 1, "andou!lle": 1, andou1ll3: 1, andou1lle: 1, andouill3: 1, andouille: 1, av0rt0n: 1, avorton: 1, "b!@tch": 1, "b!atch": 1, "b!c0t": 1, "b!cot": 1, "b!t3": 1, "b!t3mb0!5": 1, "b!t3mb0!s": 1, "b!t3mbo!5": 1, "b!t3mbo!s": 1, "b!te": 1, "b!temb0!5": 1, "b!temb0!s": 1, "b!tembo!5": 1, "b!tembo!s": 1, "b@t@rd": 1, b0rd3l: 1, b0rdel: 1, b0uff0n: 1, b0ugn0ul: 1, "B0ugn0ul!3": 1, "b0ugn0ul!5@t!0n": 1, "b0ugn0ul!53r": 1, "b0ugn0ul!5at!0n": 1, "b0ugn0ul!5er": 1, "B0ugn0ul!e": 1, "b0ugn0ul!s@t!0n": 1, "b0ugn0ul!s3r": 1, "b0ugn0ul!sat!0n": 1, "b0ugn0ul!ser": 1, B0ugn0ul13: 1, "b0ugn0ul15@t10n": 1, b0ugn0ul153r: 1, b0ugn0ul15at10n: 1, b0ugn0ul15er: 1, B0ugn0ul1e: 1, "b0ugn0ul1s@t10n": 1, b0ugn0ul1s3r: 1, b0ugn0ul1sat10n: 1, b0ugn0ul1ser: 1, b0ugn0ul3: 1, b0ugn0ule: 1, B0ugn0uli3: 1, "b0ugn0uli5@ti0n": 1, b0ugn0uli53r: 1, b0ugn0uli5ati0n: 1, b0ugn0uli5er: 1, B0ugn0ulie: 1, "b0ugn0ulis@ti0n": 1, b0ugn0ulis3r: 1, b0ugn0ulisati0n: 1, b0ugn0uliser: 1, b0ugr3: 1, b0ugre: 1, "b0uk@k": 1, b0ukak: 1, "b0un!0ul": 1, b0un10ul: 1, b0uni0ul: 1, "b0urd!ll3": 1, "b0urd!lle": 1, b0urd1ll3: 1, b0urd1lle: 1, b0urdill3: 1, b0urdille: 1, b0us3ux: 1, b0useux: 1, "b1@tch": 1, b1atch: 1, b1c0t: 1, b1cot: 1, b1t3: 1, b1t3mb015: 1, b1t3mb01s: 1, b1t3mbo15: 1, b1t3mbo1s: 1, b1te: 1, b1temb015: 1, b1temb01s: 1, b1tembo15: 1, b1tembo1s: 1, "b3@uf": 1, b3auf: 1, "b\xE2t@rd": 1, batard: 1, "b\xE2tard": 1, "be@uf": 1, beauf: 1, "bi@tch": 1, biatch: 1, bic0t: 1, bicot: 1, bit3: 1, bit3mb0i5: 1, bit3mb0is: 1, bit3mboi5: 1, bit3mbois: 1, bite: 1, bitemb0i5: 1, bitemb0is: 1, bitemboi5: 1, bitembois: 1, bord3l: 1, bordel: 1, bouffon: 1, bougnoul: 1, "Bougnoul!3": 1, "bougnoul!5@t!on": 1, "bougnoul!53r": 1, "bougnoul!5at!on": 1, "bougnoul!5er": 1, "Bougnoul!e": 1, "bougnoul!s@t!on": 1, "bougnoul!s3r": 1, "bougnoul!sat!on": 1, "bougnoul!ser": 1, Bougnoul13: 1, "bougnoul15@t1on": 1, bougnoul153r: 1, bougnoul15at1on: 1, bougnoul15er: 1, Bougnoul1e: 1, "bougnoul1s@t1on": 1, bougnoul1s3r: 1, bougnoul1sat1on: 1, bougnoul1ser: 1, bougnoul3: 1, bougnoule: 1, Bougnouli3: 1, "bougnouli5@tion": 1, bougnouli53r: 1, bougnouli5ation: 1, bougnouli5er: 1, Bougnoulie: 1, "bougnoulis@tion": 1, bougnoulis3r: 1, bougnoulisation: 1, bougnouliser: 1, bougr3: 1, bougre: 1, "bouk@k": 1, boukak: 1, "boun!oul": 1, boun1oul: 1, bounioul: 1, "bourd!ll3": 1, "bourd!lle": 1, bourd1ll3: 1, bourd1lle: 1, bourdill3: 1, bourdille: 1, bous3ux: 1, bouseux: 1, "br!53-burn35": 1, "br!5e-burne5": 1, "br!s3-burn3s": 1, "br!se-burnes": 1, "br@nl3r": 1, "br@nl3ur": 1, "br@nler": 1, "br@nleur": 1, "br@nqu3": 1, "br@nque": 1, "br153-burn35": 1, "br15e-burne5": 1, "br1s3-burn3s": 1, "br1se-burnes": 1, branl3r: 1, branl3ur: 1, branler: 1, branleur: 1, branqu3: 1, branque: 1, "bri53-burn35": 1, "bri5e-burne5": 1, "bris3-burn3s": 1, "brise-burnes": 1, "c@553-b0nb0n": 1, "c@553-bonbon": 1, "c@553-c0u!ll3": 1, "c@553-c0u!ll35": 1, "c@553-c0u1ll3": 1, "c@553-c0u1ll35": 1, "c@553-c0uill3": 1, "c@553-c0uill35": 1, "c@553-cou!ll3": 1, "c@553-cou!ll35": 1, "c@553-cou1ll3": 1, "c@553-cou1ll35": 1, "c@553-couill3": 1, "c@553-couill35": 1, "c@55e-b0nb0n": 1, "c@55e-bonbon": 1, "c@55e-c0u!lle": 1, "c@55e-c0u!lle5": 1, "c@55e-c0u1lle": 1, "c@55e-c0u1lle5": 1, "c@55e-c0uille": 1, "c@55e-c0uille5": 1, "c@55e-cou!lle": 1, "c@55e-cou!lle5": 1, "c@55e-cou1lle": 1, "c@55e-cou1lle5": 1, "c@55e-couille": 1, "c@55e-couille5": 1, "c@c0u": 1, "c@cou": 1, "c@fr3": 1, "c@fre": 1, "c@ld0ch3": 1, "c@ld0che": 1, "c@ldoch3": 1, "c@ldoche": 1, "c@ss3-b0nb0n": 1, "c@ss3-bonbon": 1, "c@ss3-c0u!ll3": 1, "c@ss3-c0u!ll3s": 1, "c@ss3-c0u1ll3": 1, "c@ss3-c0u1ll3s": 1, "c@ss3-c0uill3": 1, "c@ss3-c0uill3s": 1, "c@ss3-cou!ll3": 1, "c@ss3-cou!ll3s": 1, "c@ss3-cou1ll3": 1, "c@ss3-cou1ll3s": 1, "c@ss3-couill3": 1, "c@ss3-couill3s": 1, "c@sse-b0nb0n": 1, "c@sse-bonbon": 1, "c@sse-c0u!lle": 1, "c@sse-c0u!lles": 1, "c@sse-c0u1lle": 1, "c@sse-c0u1lles": 1, "c@sse-c0uille": 1, "c@sse-c0uilles": 1, "c@sse-cou!lle": 1, "c@sse-cou!lles": 1, "c@sse-cou1lle": 1, "c@sse-cou1lles": 1, "c@sse-couille": 1, "c@sse-couilles": 1, c0ch3: 1, c0che: 1, c0n: 1, "c0n@553": 1, "c0n@55e": 1, "c0n@rd": 1, "c0n@ss3": 1, "c0n@sse": 1, c0n5: 1, c0na553: 1, c0na55e: 1, c0nard: 1, c0nass3: 1, c0nasse: 1, "c0nch!3r": 1, "c0nch!er": 1, c0nch13r: 1, c0nch1er: 1, c0nchi3r: 1, c0nchier: 1, "c0nn@553": 1, "c0nn@55e": 1, "c0nn@rd": 1, "c0nn@rd3": 1, "c0nn@rde": 1, "c0nn@ss3": 1, "c0nn@sse": 1, c0nn3: 1, c0nna553: 1, c0nna55e: 1, c0nnard: 1, c0nnard3: 1, c0nnarde: 1, c0nnass3: 1, c0nnasse: 1, c0nne: 1, c0ns: 1, c0u1ll0n: 1, c0u1ll0nn3r: 1, c0u1ll3: 1, c0u1ll3s: 1, c0uill0n: 1, c0uill0nn3r: 1, c0uill0nner: 1, c0uill3: 1, c0uill3s: 1, c0uille: 1, c0uilles: 1, "c0un!fl3": 1, "c0un!fle": 1, c0un1fl3: 1, c0un1fle: 1, c0unifl3: 1, c0unifle: 1, "c0urt@ud": 1, c0urtaud: 1, "ca553-b0nb0n": 1, "ca553-bonbon": 1, "ca553-c0u!ll3": 1, "ca553-c0u!ll35": 1, "ca553-c0u1ll3": 1, "ca553-c0u1ll35": 1, "ca553-c0uill3": 1, "ca553-c0uill35": 1, "ca553-cou!ll3": 1, "ca553-cou!ll35": 1, "ca553-cou1ll3": 1, "ca553-cou1ll35": 1, "ca553-couill3": 1, "ca553-couill35": 1, "ca55e-b0nb0n": 1, "ca55e-bonbon": 1, "ca55e-c0u!lle": 1, "ca55e-c0u!lle5": 1, "ca55e-c0u1lle": 1, "ca55e-c0u1lle5": 1, "ca55e-c0uille": 1, "ca55e-c0uille5": 1, "ca55e-cou!lle": 1, "ca55e-cou!lle5": 1, "ca55e-cou1lle": 1, "ca55e-cou1lle5": 1, "ca55e-couille": 1, "ca55e-couille5": 1, cac0u: 1, cacou: 1, cafr3: 1, cafre: 1, cald0ch3: 1, cald0che: 1, caldoch3: 1, caldoche: 1, "cass3-b0nb0n": 1, "cass3-bonbon": 1, "cass3-c0u!ll3": 1, "cass3-c0u!ll3s": 1, "cass3-c0u1ll3": 1, "cass3-c0u1ll3s": 1, "cass3-c0uill3": 1, "cass3-c0uill3s": 1, "cass3-cou!ll3": 1, "cass3-cou!ll3s": 1, "cass3-cou1ll3": 1, "cass3-cou1ll3s": 1, "cass3-couill3": 1, "cass3-couill3s": 1, "casse-b0nb0n": 1, "casse-bonbon": 1, "casse-c0u!lle": 1, "casse-c0u!lles": 1, "casse-c0u1lle": 1, "casse-c0u1lles": 1, "casse-c0uille": 1, "casse-c0uilles": 1, "casse-cou!lle": 1, "casse-cou!lles": 1, "casse-cou1lle": 1, "casse-cou1lles": 1, "casse-couille": 1, "casse-couilles": 1, "ch!3nn@553": 1, "ch!3nn@ss3": 1, "ch!3nna553": 1, "ch!3nnass3": 1, "ch!3r": 1, "ch!enn@55e": 1, "ch!enn@sse": 1, "ch!enna55e": 1, "ch!ennasse": 1, "ch!er": 1, "ch!n3t0c": 1, "ch!n3t0qu3": 1, "ch!n3toc": 1, "ch!n3toqu3": 1, "ch!net0c": 1, "ch!net0que": 1, "ch!netoc": 1, "ch!netoque": 1, "ch!nt0k": 1, "ch!ntok": 1, "ch@ch@r": 1, "ch@g@553": 1, "ch@g@55e": 1, "ch@g@ss3": 1, "ch@g@sse": 1, "ch@uff@rd": 1, "ch13nn@553": 1, "ch13nn@ss3": 1, ch13nna553: 1, ch13nnass3: 1, ch13r: 1, ch13ur: 1, ch13urs: 1, "ch1enn@55e": 1, "ch1enn@sse": 1, ch1enna55e: 1, ch1ennasse: 1, ch1er: 1, ch1eur: 1, ch1eurs: 1, ch1n3t0c: 1, ch1n3t0qu3: 1, ch1n3toc: 1, ch1n3toqu3: 1, ch1net0c: 1, ch1net0que: 1, ch1netoc: 1, ch1netoque: 1, ch1nt0k: 1, ch1ntok: 1, chachar: 1, chaga553: 1, chaga55e: 1, chagass3: 1, chagasse: 1, chauffard: 1, "chi3nn@553": 1, "chi3nn@ss3": 1, chi3nna553: 1, chi3nnass3: 1, chi3r: 1, chi3ur: 1, chi3urs: 1, "chienn@55e": 1, "chienn@sse": 1, chienna55e: 1, chiennasse: 1, chier: 1, chieur: 1, chieurs: 1, chin3t0c: 1, chin3t0qu3: 1, chin3toc: 1, chin3toqu3: 1, chinet0c: 1, chinet0que: 1, chinetoc: 1, chinetoque: 1, chint0k: 1, chintok: 1, chl3uh: 1, chleuh: 1, chn0qu3: 1, chn0que: 1, chnoqu3: 1, chnoque: 1, coch3: 1, coche: 1, con: 1, "con@553": 1, "con@55e": 1, "con@rd": 1, "con@ss3": 1, "con@sse": 1, con5: 1, cona553: 1, cona55e: 1, conard: 1, conass3: 1, conasse: 1, "conch!3r": 1, "conch!er": 1, conch13r: 1, conch1er: 1, conchi3r: 1, conchier: 1, "conn@553": 1, "conn@55e": 1, "conn@rd": 1, "conn@rd3": 1, "conn@rde": 1, "conn@ss3": 1, "conn@sse": 1, conn3: 1, conna553: 1, conna55e: 1, connard: 1, connard3: 1, connarde: 1, connass3: 1, connasse: 1, conne: 1, cons: 1, cou1lle: 1, cou1lles: 1, cou1llon: 1, cou1llonner: 1, couill3: 1, couill3s: 1, couille: 1, couilles: 1, couillon: 1, couillonn3r: 1, couillonner: 1, "coun!fl3": 1, "coun!fle": 1, coun1fl3: 1, coun1fle: 1, counifl3: 1, counifle: 1, "court@ud": 1, courtaud: 1, "cr!cr!": 1, cr0tt3: 1, cr0tte: 1, "cr0tt\xE9": 1, "cr0u!ll@t": 1, "cr0u!ll3": 1, "cr0u!llat": 1, "cr0u!lle": 1, "cr0u1ll@t": 1, cr0u1ll3: 1, cr0u1llat: 1, cr0u1lle: 1, "cr0uill@t": 1, cr0uill3: 1, cr0uillat: 1, cr0uille: 1, "cr0\xFBt0n": 1, cr1cr1: 1, "cr3t!n": 1, cr3t1n: 1, cr3tin: 1, "cr3v@rd": 1, cr3vard: 1, cr3vur3: 1, "cret!n": 1, "cr\xE9t!n": 1, cret1n: 1, "cr\xE9t1n": 1, cretin: 1, "cr\xE9tin": 1, "crev@rd": 1, crevard: 1, crevure: 1, cricri: 1, crott3: 1, crotte: 1, "crott\xE9": 1, "crou!ll@t": 1, "crou!ll3": 1, "crou!llat": 1, "crou!lle": 1, "crou1ll@t": 1, crou1ll3: 1, crou1llat: 1, crou1lle: 1, "crouill@t": 1, crouill3: 1, crouillat: 1, crouille: 1, "cro\xFBton": 1, cul: 1, "d3b!l3": 1, d3b1l3: 1, d3bil3: 1, "d3gu3l@ss3": 1, d3gu3lass3: 1, d3m3rd3r: 1, "deb!l3": 1, "d\xE9b!l3": 1, "deb!le": 1, "d\xE9b!le": 1, deb1l3: 1, "d\xE9b1l3": 1, deb1le: 1, "d\xE9b1le": 1, debil3: 1, "d\xE9bil3": 1, debile: 1, "d\xE9bile": 1, "d\xE9guel@sse": 1, deguelasse: 1, "d\xE9guelasse": 1, demerder: 1, "d\xE9merder": 1, "dr0u!ll3": 1, "dr0u!lle": 1, dr0u1ll3: 1, dr0u1lle: 1, dr0uill3: 1, dr0uille: 1, "drou!ll3": 1, "drou!lle": 1, drou1ll3: 1, drou1lle: 1, drouill3: 1, drouille: 1, "du schn0c": 1, "du schnoc": 1, du5chn0ck: 1, du5chnock: 1, duc0n: 1, duc0nn0t: 1, ducon: 1, duconnot: 1, dug3n0ux: 1, dug3noux: 1, dugen0ux: 1, dugenoux: 1, "dugl@nd": 1, dugland: 1, duschn0ck: 1, duschnock: 1, "e5p!ng0!n": 1, "e5p!ngo!n": 1, e5p1ng01n: 1, e5p1ngo1n: 1, e5ping0in: 1, e5pingoin: 1, "emm@nche": 1, "emm@nch\xE9": 1, emmanche: 1, "emmanch\xE9": 1, emmerder: 1, emmerdeu5e: 1, emmerdeur: 1, emmerdeuse: 1, "emp@fe": 1, "emp@f\xE9": 1, "emp@p@0ute": 1, "emp@p@0ut\xE9": 1, "emp@p@oute": 1, "emp@p@out\xE9": 1, empafe: 1, "empaf\xE9": 1, empapa0ute: 1, "empapa0ut\xE9": 1, empapaoute: 1, "empapaout\xE9": 1, encule: 1, "encul\xE9": 1, enculer: 1, enculeur: 1, "enf0!re": 1, "enf0!r\xE9": 1, enf01re: 1, "enf01r\xE9": 1, enf0ire: 1, "enf0ir\xE9": 1, enflure: 1, "enfo!re": 1, "enfo!r\xE9": 1, enfo1re: 1, "enfo1r\xE9": 1, enfoire: 1, "enfoir\xE9": 1, "env@5el!neur": 1, "env@5el1neur": 1, "env@5elineur": 1, "env@sel!neur": 1, "env@sel1neur": 1, "env@selineur": 1, "enva5el!neur": 1, enva5el1neur: 1, enva5elineur: 1, "envasel!neur": 1, envasel1neur: 1, envaselineur: 1, "ep@!5": 1, "\xE9p@!5": 1, "ep@!s": 1, "\xE9p@!s": 1, "ep@15": 1, "\xE9p@15": 1, "ep@1s": 1, "\xE9p@1s": 1, "ep@i5": 1, "\xE9p@i5": 1, "ep@is": 1, "\xE9p@is": 1, "epa!5": 1, "\xE9pa!5": 1, "epa!s": 1, "\xE9pa!s": 1, epa15: 1, "\xE9pa15": 1, epa1s: 1, "\xE9pa1s": 1, epai5: 1, "\xE9pai5": 1, epais: 1, "\xE9pais": 1, "esp!ng0!n": 1, "esp!ngo!n": 1, esp1ng01n: 1, esp1ngo1n: 1, esping0in: 1, espingoin: 1, etr0n: 1, "\xE9tr0n": 1, etron: 1, "\xE9tron": 1, "f!0tt3": 1, "f!0tte": 1, "f!ott3": 1, "f!otte": 1, f0ut3ur: 1, f0uteur: 1, f0utr3: 1, f0utre: 1, f10tt3: 1, f10tte: 1, f1ott3: 1, f1otte: 1, "f31gn@ss3": 1, "f3ign@ss3": 1, f3ignass3: 1, FDP: 1, fe1gnasse: 1, "feign@sse": 1, feignasse: 1, fi0tt3: 1, fi0tte: 1, fiott3: 1, fiotte: 1, fout3ur: 1, fouteur: 1, foutr3: 1, foutre: 1, "fr!tz": 1, fr1tz: 1, fritz: 1, "fum!3r": 1, "fum!er": 1, fum13r: 1, fum1er: 1, fumi3r: 1, fumier: 1, "g@rc3": 1, "g@rce": 1, "g@up3": 1, "g@upe": 1, G0d0n: 1, g0g0l: 1, "g0\xEF": 1, "g0u!ll@nd": 1, "g0u!lland": 1, "g0u!n3": 1, "g0u!ne": 1, "g0u1ll@nd": 1, g0u1lland: 1, g0u1n3: 1, g0u1ne: 1, "g0uill@nd": 1, g0uilland: 1, g0uin3: 1, g0uine: 1, g0urd3: 1, g0urde: 1, "g0urg@nd!n3": 1, "g0urg@nd!ne": 1, "g0urg@nd1n3": 1, "g0urg@nd1ne": 1, "g0urg@ndin3": 1, "g0urg@ndine": 1, "g0urgand!n3": 1, "g0urgand!ne": 1, g0urgand1n3: 1, g0urgand1ne: 1, g0urgandin3: 1, g0urgandine: 1, garc3: 1, garce: 1, gaup3: 1, gaupe: 1, GDM: 1, "gl@nd": 1, "gl@nd0u!ll0u": 1, "gl@nd0u1ll0u": 1, "gl@nd0uill0u": 1, "gl@nd3u53": 1, "gl@nd3ur": 1, "gl@nd3us3": 1, "gl@ndeu5e": 1, "gl@ndeur": 1, "gl@ndeuse": 1, "gl@ndou!llou": 1, "gl@ndou1llou": 1, "gl@ndouillou": 1, "gl@ndu": 1, gland: 1, "gland0u!ll0u": 1, gland0u1ll0u: 1, gland0uill0u: 1, gland3u53: 1, gland3ur: 1, gland3us3: 1, glandeu5e: 1, glandeur: 1, glandeuse: 1, "glandou!llou": 1, glandou1llou: 1, glandouillou: 1, glandu: 1, gn0ul: 1, gn0ul3: 1, gn0ule: 1, gnoul: 1, gnoul3: 1, gnoule: 1, Godon: 1, gogol: 1, "go\xEF": 1, "gou!ll@nd": 1, "gou!lland": 1, "gou!n3": 1, "gou!ne": 1, "gou1ll@nd": 1, gou1lland: 1, gou1n3: 1, gou1ne: 1, "gouill@nd": 1, gouilland: 1, gouin3: 1, gouine: 1, gourd3: 1, gourde: 1, "gourg@nd!n3": 1, "gourg@nd!ne": 1, "gourg@nd1n3": 1, "gourg@nd1ne": 1, "gourg@ndin3": 1, "gourg@ndine": 1, "gourgand!n3": 1, "gourgand!ne": 1, gourgand1n3: 1, gourgand1ne: 1, gourgandin3: 1, gourgandine: 1, "gr0gn@553": 1, "gr0gn@55e": 1, "gr0gn@ss3": 1, "gr0gn@sse": 1, gr0gna553: 1, gr0gna55e: 1, gr0gnass3: 1, gr0gnasse: 1, "grogn@553": 1, "grogn@55e": 1, "grogn@ss3": 1, "grogn@sse": 1, grogna553: 1, grogna55e: 1, grognass3: 1, grognasse: 1, "gu!nd0ul3": 1, "gu!nd0ule": 1, "gu!ndoul3": 1, "gu!ndoule": 1, gu1nd0ul3: 1, gu1nd0ule: 1, gu1ndoul3: 1, gu1ndoule: 1, "gu3n!ch3": 1, gu3n1ch3: 1, gu3nich3: 1, "guen!che": 1, guen1che: 1, gueniche: 1, guind0ul3: 1, guind0ule: 1, guindoul3: 1, guindoule: 1, imb3cil3: 1, imbecil3: 1, "imb\xE9cil3": 1, imbecile: 1, "imb\xE9cile": 1, "j3@n-f0utr3": 1, "j3@n-foutr3": 1, "j3an-f0utr3": 1, "j3an-foutr3": 1, "je@n-f0utre": 1, "je@n-foutre": 1, "jean-f0utre": 1, "jean-foutre": 1, "k!k00": 1, "k!k0u": 1, "k!koo": 1, "k!kou": 1, k1k00: 1, k1k0u: 1, k1koo: 1, k1kou: 1, kik00: 1, kik0u: 1, kikoo: 1, kikou: 1, "Kr@ut": 1, Kraut: 1, "l@ch3ux": 1, "l@cheux": 1, "l@v3tt3": 1, "l@vette": 1, l0p3tt3: 1, l0pette: 1, lach3ux: 1, "l\xE2ch3ux": 1, lacheux: 1, "l\xE2cheux": 1, lav3tt3: 1, lavette: 1, lop3tt3: 1, lopette: 1, "m!53r@bl3": 1, "m!53rabl3": 1, "m!5\xE9r@bl3": 1, "m!5er@ble": 1, "m!5\xE9r@ble": 1, "m!5erabl3": 1, "m!5\xE9rabl3": 1, "m!5erable": 1, "m!5\xE9rable": 1, "m!cht0": 1, "m!chto": 1, "m!n@bl3": 1, "m!n@ble": 1, "m!nabl3": 1, "m!nable": 1, "m!nu5": 1, "m!nus": 1, "m!s3r@bl3": 1, "m!s3rabl3": 1, "m!ser@bl3": 1, "m!s\xE9r@bl3": 1, "m!ser@ble": 1, "m!s\xE9r@ble": 1, "m!serabl3": 1, "m!s\xE9rabl3": 1, "m!serable": 1, "m!s\xE9rable": 1, "m@g0t": 1, "m@got": 1, "m@k0um3": 1, "m@k0ume": 1, "m@k0um\xE9": 1, "m@koum3": 1, "m@koume": 1, "m@koum\xE9": 1, "m@nch3": 1, "m@nche": 1, "m@ng3-m3rd3": 1, "m@nge-merde": 1, "m@rch@nd0t": 1, "m@rch@ndot": 1, "m@rg0u!ll!5t3": 1, "m@rg0u!ll!5te": 1, "m@rg0u!ll!st3": 1, "m@rg0u!ll!ste": 1, "m@rg0u1ll15t3": 1, "m@rg0u1ll15te": 1, "m@rg0u1ll1st3": 1, "m@rg0u1ll1ste": 1, "m@rg0uilli5t3": 1, "m@rg0uilli5te": 1, "m@rg0uillist3": 1, "m@rg0uilliste": 1, "m@rgou!ll!5t3": 1, "m@rgou!ll!5te": 1, "m@rgou!ll!st3": 1, "m@rgou!ll!ste": 1, "m@rgou1ll15t3": 1, "m@rgou1ll15te": 1, "m@rgou1ll1st3": 1, "m@rgou1ll1ste": 1, "m@rgouilli5t3": 1, "m@rgouilli5te": 1, "m@rgouillist3": 1, "m@rgouilliste": 1, "m@uv!3tt3": 1, "m@uv!ette": 1, "m@uv13tt3": 1, "m@uv1ette": 1, "m@uvi3tt3": 1, "m@uviette": 1, "m0!n@!ll3": 1, "m0!n@!lle": 1, "m0!n5-qu3-r!3n": 1, "m0!n5-que-r!en": 1, "m0!na!ll3": 1, "m0!na!lle": 1, "m0!ns-qu3-r!3n": 1, "m0!ns-que-r!en": 1, "m01n@1ll3": 1, "m01n@1lle": 1, "m01n5-qu3-r13n": 1, "m01n5-que-r1en": 1, m01na1ll3: 1, m01na1lle: 1, "m01ns-qu3-r13n": 1, "m01ns-que-r1en": 1, "m0in@ill3": 1, "m0in@ille": 1, "m0in5-qu3-ri3n": 1, "m0in5-que-rien": 1, m0inaill3: 1, m0inaille: 1, "m0ins-qu3-ri3n": 1, "m0ins-que-rien": 1, "m0n@c@!ll3": 1, "m0n@c@!lle": 1, "m0n@c@1ll3": 1, "m0n@c@1lle": 1, "m0n@c@ill3": 1, "m0n@c@ille": 1, "m0naca!ll3": 1, "m0naca!lle": 1, m0naca1ll3: 1, m0naca1lle: 1, m0nacaill3: 1, m0nacaille: 1, "m0r!c@ud": 1, "m0r!caud": 1, "m0r1c@ud": 1, m0r1caud: 1, "m0ric@ud": 1, m0ricaud: 1, "m153r@bl3": 1, m153rabl3: 1, "m15er@bl3": 1, "m15\xE9r@bl3": 1, "m15er@ble": 1, "m15\xE9r@ble": 1, m15erabl3: 1, "m15\xE9rabl3": 1, m15erable: 1, "m15\xE9rable": 1, m1cht0: 1, m1chto: 1, "m1n@bl3": 1, "m1n@ble": 1, m1nabl3: 1, m1nable: 1, m1nu5: 1, m1nus: 1, "m1s3r@bl3": 1, m1s3rabl3: 1, "m1ser@bl3": 1, "m1s\xE9r@bl3": 1, "m1ser@ble": 1, "m1s\xE9r@ble": 1, m1serabl3: 1, "m1s\xE9rabl3": 1, m1serable: 1, "m1s\xE9rable": 1, "m3rd@!ll0n": 1, "m3rd@!ll3": 1, "m3rd@!llon": 1, "m3rd@1ll0n": 1, "m3rd@1ll3": 1, "m3rd@1llon": 1, "m3rd@ill0n": 1, "m3rd@ill3": 1, "m3rd@illon": 1, "m3rd0u!ll@rd": 1, "m3rd0u!llard": 1, "m3rd0u1ll@rd": 1, m3rd0u1llard: 1, "m3rd0uill@rd": 1, m3rd0uillard: 1, m3rd3: 1, m3rd3ux: 1, "m3rda!ll0n": 1, "m3rda!ll3": 1, "m3rda!llon": 1, m3rda1ll0n: 1, m3rda1ll3: 1, m3rda1llon: 1, m3rdaill0n: 1, m3rdaill3: 1, m3rdaillon: 1, "m3rdou!ll@rd": 1, "m3rdou!llard": 1, "m3rdou1ll@rd": 1, m3rdou1llard: 1, "m3rdouill@rd": 1, m3rdouillard: 1, mag0t: 1, magot: 1, mak0um3: 1, mak0ume: 1, "mak0um\xE9": 1, makoum3: 1, makoume: 1, "makoum\xE9": 1, manch3: 1, manche: 1, "mang3-m3rd3": 1, "mange-merde": 1, marchand0t: 1, marchandot: 1, "marg0u!ll!5t3": 1, "marg0u!ll!5te": 1, "marg0u!ll!st3": 1, "marg0u!ll!ste": 1, marg0u1ll15t3: 1, marg0u1ll15te: 1, marg0u1ll1st3: 1, marg0u1ll1ste: 1, marg0uilli5t3: 1, marg0uilli5te: 1, marg0uillist3: 1, marg0uilliste: 1, "margou!ll!5t3": 1, "margou!ll!5te": 1, "margou!ll!st3": 1, "margou!ll!ste": 1, margou1ll15t3: 1, margou1ll15te: 1, margou1ll1st3: 1, margou1ll1ste: 1, margouilli5t3: 1, margouilli5te: 1, margouillist3: 1, margouilliste: 1, "mauv!3tt3": 1, "mauv!ette": 1, mauv13tt3: 1, mauv1ette: 1, mauvi3tt3: 1, mauviette: 1, "merd@!ll0n": 1, "merd@!lle": 1, "merd@!llon": 1, "merd@1ll0n": 1, "merd@1lle": 1, "merd@1llon": 1, "merd@ill0n": 1, "merd@ille": 1, "merd@illon": 1, "merd0u!ll@rd": 1, "merd0u!llard": 1, "merd0u1ll@rd": 1, merd0u1llard: 1, "merd0uill@rd": 1, merd0uillard: 1, "merda!ll0n": 1, "merda!lle": 1, "merda!llon": 1, merda1ll0n: 1, merda1lle: 1, merda1llon: 1, merdaill0n: 1, merdaille: 1, merdaillon: 1, merde: 1, merdeux: 1, "merdou!ll@rd": 1, "merdou!llard": 1, "merdou1ll@rd": 1, merdou1llard: 1, "merdouill@rd": 1, merdouillard: 1, "mi53r@bl3": 1, mi53rabl3: 1, "mi5er@bl3": 1, "mi5\xE9r@bl3": 1, "mi5er@ble": 1, "mi5\xE9r@ble": 1, mi5erabl3: 1, "mi5\xE9rabl3": 1, mi5erable: 1, "mi5\xE9rable": 1, micht0: 1, michto: 1, "min@bl3": 1, "min@ble": 1, minabl3: 1, minable: 1, minu5: 1, minus: 1, "mis3r@bl3": 1, mis3rabl3: 1, "miser@bl3": 1, "mis\xE9r@bl3": 1, "miser@ble": 1, "mis\xE9r@ble": 1, miserabl3: 1, "mis\xE9rabl3": 1, miserable: 1, "mis\xE9rable": 1, "mo!n@!ll3": 1, "mo!n@!lle": 1, "mo!n5-qu3-r!3n": 1, "mo!n5-que-r!en": 1, "mo!na!ll3": 1, "mo!na!lle": 1, "mo!ns-qu3-r!3n": 1, "mo!ns-que-r!en": 1, "mo1n@1ll3": 1, "mo1n@1lle": 1, "mo1n5-qu3-r13n": 1, "mo1n5-que-r1en": 1, mo1na1ll3: 1, mo1na1lle: 1, "mo1ns-qu3-r13n": 1, "mo1ns-que-r1en": 1, "moin@ill3": 1, "moin@ille": 1, "moin5-qu3-ri3n": 1, "moin5-que-rien": 1, moinaill3: 1, moinaille: 1, "moins-qu3-ri3n": 1, "moins-que-rien": 1, "mon@c@!ll3": 1, "mon@c@!lle": 1, "mon@c@1ll3": 1, "mon@c@1lle": 1, "mon@c@ill3": 1, "mon@c@ille": 1, "monaca!ll3": 1, "monaca!lle": 1, monaca1ll3: 1, monaca1lle: 1, monacaill3: 1, monacaille: 1, "mor!c@ud": 1, "mor!caud": 1, "mor1c@ud": 1, mor1caud: 1, "moric@ud": 1, moricaud: 1, "n!@!53ux": 1, "n!@!5eux": 1, "n!@!s3ux": 1, "n!@!seux": 1, "n!@c": 1, "n!@k0u3": 1, "n!@k0ue": 1, "n!@k0u\xE9": 1, "n!@kou3": 1, "n!@koue": 1, "n!@kou\xE9": 1, "n!a!53ux": 1, "n!a!5eux": 1, "n!a!s3ux": 1, "n!a!seux": 1, "n!ac": 1, "n!ak0u3": 1, "n!ak0ue": 1, "n!ak0u\xE9": 1, "n!akou3": 1, "n!akoue": 1, "n!akou\xE9": 1, "n!qu3": 1, "n!qu3r": 1, "n!que": 1, "n!quer": 1, "n@s3": 1, "n@se": 1, "n@z3": 1, "n@ze": 1, "n1@153ux": 1, "n1@15eux": 1, "n1@1s3ux": 1, "n1@1seux": 1, "n1@c": 1, "n1@k0u3": 1, "n1@k0ue": 1, "n1@k0u\xE9": 1, "n1@kou3": 1, "n1@koue": 1, "n1@kou\xE9": 1, n1a153ux: 1, n1a15eux: 1, n1a1s3ux: 1, n1a1seux: 1, n1ac: 1, n1ak0u3: 1, n1ak0ue: 1, "n1ak0u\xE9": 1, n1akou3: 1, n1akoue: 1, "n1akou\xE9": 1, n1qu3: 1, n1qu3r: 1, n1que: 1, n1quer: 1, n3gr0: 1, n3gro: 1, nas3: 1, nase: 1, naz3: 1, naze: 1, negr0: 1, "n\xE9gr0": 1, negro: 1, "n\xE9gro": 1, "ni@c": 1, "ni@i53ux": 1, "ni@i5eux": 1, "ni@is3ux": 1, "ni@iseux": 1, "ni@k0u3": 1, "ni@k0ue": 1, "ni@k0u\xE9": 1, "ni@kou3": 1, "ni@koue": 1, "ni@kou\xE9": 1, niac: 1, niai53ux: 1, niai5eux: 1, niais3ux: 1, niaiseux: 1, niak0u3: 1, niak0ue: 1, "niak0u\xE9": 1, niakou3: 1, niakoue: 1, "niakou\xE9": 1, niqu3: 1, niqu3r: 1, nique: 1, niquer: 1, NTM: 1, "p!550u": 1, "p!55ou": 1, "p!gn0uf": 1, "p!gnouf": 1, "p!ss0u": 1, "p!ssou": 1, "p@k05": 1, "p@k0s": 1, "p@ko5": 1, "p@kos": 1, "p@n0ufl3": 1, "p@n0ufle": 1, "p@noufl3": 1, "p@noufle": 1, "p@t@r!n": 1, "p@t@r1n": 1, "p@t@rin": 1, "p0rc@5": 1, "p0rc@553": 1, "p0rc@55e": 1, "p0rc@s": 1, "p0rc@ss3": 1, "p0rc@sse": 1, p0rca5: 1, p0rca553: 1, p0rca55e: 1, p0rcas: 1, p0rcass3: 1, p0rcasse: 1, "p0uc@v": 1, p0ucav: 1, p0uf: 1, "p0uf!@553": 1, "p0uf!@55e": 1, "p0uf!@ss3": 1, "p0uf!@sse": 1, "p0uf!a553": 1, "p0uf!a55e": 1, "p0uf!ass3": 1, "p0uf!asse": 1, "p0uf1@553": 1, "p0uf1@55e": 1, "p0uf1@ss3": 1, "p0uf1@sse": 1, p0uf1a553: 1, p0uf1a55e: 1, p0uf1ass3: 1, p0uf1asse: 1, "p0uff!@553": 1, "p0uff!@55e": 1, "p0uff!@ss3": 1, "p0uff!@sse": 1, "p0uff!a553": 1, "p0uff!a55e": 1, "p0uff!ass3": 1, "p0uff!asse": 1, "p0uff1@553": 1, "p0uff1@55e": 1, "p0uff1@ss3": 1, "p0uff1@sse": 1, p0uff1a553: 1, p0uff1a55e: 1, p0uff1ass3: 1, p0uff1asse: 1, "p0uffi@553": 1, "p0uffi@55e": 1, "p0uffi@ss3": 1, "p0uffi@sse": 1, p0uffia553: 1, p0uffia55e: 1, p0uffiass3: 1, p0uffiasse: 1, "p0ufi@553": 1, "p0ufi@55e": 1, "p0ufi@ss3": 1, "p0ufi@sse": 1, p0ufia553: 1, p0ufia55e: 1, p0ufiass3: 1, p0ufiasse: 1, p0und3: 1, p0unde: 1, "p0und\xE9": 1, "p0urr!tur3": 1, "p0urr!ture": 1, p0urr1tur3: 1, p0urr1ture: 1, p0urritur3: 1, p0urriture: 1, p1550u: 1, p155ou: 1, p1gn0uf: 1, p1gnouf: 1, "p1mb\xEAch3": 1, "p1mb\xEAche": 1, p1ss0u: 1, p1ss3ux: 1, p1sseux: 1, p1ssou: 1, p3cqu3: 1, "p3d@l3": 1, p3d0qu3: 1, p3d3: 1, p3dal3: 1, p3doqu3: 1, "p3qu3n@ud": 1, p3qu3naud: 1, p3t: 1, "p3t@553": 1, "p3t@ss3": 1, p3t3ux: 1, p3ta553: 1, p3tass3: 1, pak05: 1, pak0s: 1, pako5: 1, pakos: 1, pan0ufl3: 1, pan0ufle: 1, panoufl3: 1, panoufle: 1, "patar!n": 1, patar1n: 1, patarin: 1, PD: 1, pecque: 1, "ped@l3": 1, "p\xE9d@l3": 1, "ped@le": 1, "p\xE9d@le": 1, ped0qu3: 1, "p\xE9d0qu3": 1, ped0que: 1, "p\xE9d0que": 1, pedal3: 1, "p\xE9dal3": 1, pedale: 1, "p\xE9dale": 1, pede: 1, "p\xE9d\xE9": 1, pedoqu3: 1, "p\xE9doqu3": 1, pedoque: 1, "p\xE9doque": 1, "pequ3n@ud": 1, "p\xE9qu3n@ud": 1, pequ3naud: 1, "p\xE9qu3naud": 1, "pequen@ud": 1, "p\xE9quen@ud": 1, pequenaud: 1, "p\xE9quenaud": 1, pet: 1, "p\xE9t@553": 1, "pet@55e": 1, "p\xE9t@55e": 1, "pet@ss3": 1, "p\xE9t@ss3": 1, "pet@sse": 1, "p\xE9t@sse": 1, peta553: 1, "p\xE9ta553": 1, peta55e: 1, "p\xE9ta55e": 1, petass3: 1, "p\xE9tass3": 1, petasse: 1, "p\xE9tasse": 1, peteux: 1, "p\xE9teux": 1, pi550u: 1, pi55ou: 1, pign0uf: 1, pignouf: 1, "pimb\xEAch3": 1, "pimb\xEAche": 1, piss0u: 1, piss3ux: 1, pisseux: 1, pissou: 1, pl0uc: 1, pl3utr3: 1, pleutre: 1, plouc: 1, "porc@5": 1, "porc@553": 1, "porc@55e": 1, "porc@s": 1, "porc@ss3": 1, "porc@sse": 1, porca5: 1, porca553: 1, porca55e: 1, porcas: 1, porcass3: 1, porcasse: 1, "pouc@v": 1, poucav: 1, pouf: 1, "pouf!@553": 1, "pouf!@55e": 1, "pouf!@ss3": 1, "pouf!@sse": 1, "pouf!a553": 1, "pouf!a55e": 1, "pouf!ass3": 1, "pouf!asse": 1, "pouf1@553": 1, "pouf1@55e": 1, "pouf1@ss3": 1, "pouf1@sse": 1, pouf1a553: 1, pouf1a55e: 1, pouf1ass3: 1, pouf1asse: 1, "pouff!@553": 1, "pouff!@55e": 1, "pouff!@ss3": 1, "pouff!@sse": 1, "pouff!a553": 1, "pouff!a55e": 1, "pouff!ass3": 1, "pouff!asse": 1, "pouff1@553": 1, "pouff1@55e": 1, "pouff1@ss3": 1, "pouff1@sse": 1, pouff1a553: 1, pouff1a55e: 1, pouff1ass3: 1, pouff1asse: 1, "pouffi@553": 1, "pouffi@55e": 1, "pouffi@ss3": 1, "pouffi@sse": 1, pouffia553: 1, pouffia55e: 1, pouffiass3: 1, pouffiasse: 1, "poufi@553": 1, "poufi@55e": 1, "poufi@ss3": 1, "poufi@sse": 1, poufia553: 1, poufia55e: 1, poufiass3: 1, poufiasse: 1, pound3: 1, pounde: 1, "pound\xE9": 1, "pourr!tur3": 1, "pourr!ture": 1, pourr1tur3: 1, pourr1ture: 1, pourritur3: 1, pourriture: 1, "pun@!53": 1, "pun@!5e": 1, "pun@!s3": 1, "pun@!se": 1, "pun@153": 1, "pun@15e": 1, "pun@1s3": 1, "pun@1se": 1, "pun@i53": 1, "pun@i5e": 1, "pun@is3": 1, "pun@ise": 1, "puna!53": 1, "puna!5e": 1, "puna!s3": 1, "puna!se": 1, puna153: 1, puna15e: 1, puna1s3: 1, puna1se: 1, punai53: 1, punai5e: 1, punais3: 1, punaise: 1, "put!n": 1, "put@!n": 1, "put@1n": 1, "put@in": 1, put1n: 1, put3: 1, "puta!n": 1, puta1n: 1, putain: 1, pute: 1, putin: 1, "qu3ut@rd": 1, qu3utard: 1, "queut@rd": 1, queutard: 1, "r!p0p33": 1, "r!p0pe3": 1, "r!p0p\xE93": 1, "r!p0pee": 1, "r!p0p\xE9e": 1, "r!pop33": 1, "r!pope3": 1, "r!pop\xE93": 1, "r!popee": 1, "r!pop\xE9e": 1, "r@clur3": 1, "r@clure": 1, "r@t0n": 1, "r@ton": 1, "r05b!f": 1, r05b1f: 1, r05bif: 1, "r0b35p!3rr0t": 1, r0b35p13rr0t: 1, r0b35pi3rr0t: 1, "r0b3sp!3rr0t": 1, r0b3sp13rr0t: 1, r0b3spi3rr0t: 1, "r0be5p!err0t": 1, r0be5p1err0t: 1, r0be5pierr0t: 1, "r0besp!err0t": 1, r0besp1err0t: 1, r0bespierr0t: 1, "r0sb!f": 1, r0sb1f: 1, r0sbif: 1, r0ulur3: 1, r0ulure: 1, r1p0p33: 1, r1p0pe3: 1, "r1p0p\xE93": 1, r1p0pee: 1, "r1p0p\xE9e": 1, r1pop33: 1, r1pope3: 1, "r1pop\xE93": 1, r1popee: 1, "r1pop\xE9e": 1, raclur3: 1, raclure: 1, rat0n: 1, raton: 1, rip0p33: 1, rip0pe3: 1, "rip0p\xE93": 1, rip0pee: 1, "rip0p\xE9e": 1, ripop33: 1, ripope3: 1, "ripop\xE93": 1, ripopee: 1, "ripop\xE9e": 1, "ro5b!f": 1, ro5b1f: 1, ro5bif: 1, "rob35p!3rrot": 1, rob35p13rrot: 1, rob35pi3rrot: 1, "rob3sp!3rrot": 1, rob3sp13rrot: 1, rob3spi3rrot: 1, "robe5p!errot": 1, robe5p1errot: 1, robe5pierrot: 1, "robesp!errot": 1, robesp1errot: 1, robespierrot: 1, "rosb!f": 1, rosb1f: 1, rosbif: 1, roulur3: 1, roulure: 1, "s@g0u!n": 1, "s@g0u1n": 1, "s@g0uin": 1, "s@gou!n": 1, "s@gou1n": 1, "s@gouin": 1, "s@l@ud": 1, "s@l0p": 1, "s@l0p@rd": 1, "s@l0p3": 1, "s@l0p3r13": 1, "s@l0p3ri3": 1, "s@l0pe": 1, "s@l3": 1, "s@le": 1, "s@lop": 1, "s@lop@rd": 1, "s@lop3": 1, "s@lop3ri3": 1, "s@lope": 1, "s@loperie": 1, "s@tr0u!ll3": 1, "s@tr0u!lle": 1, "s@tr0u1ll3": 1, "s@tr0u1lle": 1, "s@tr0uill3": 1, "s@tr0uille": 1, "s@trou!ll3": 1, "s@trou!lle": 1, "s@trou1ll3": 1, "s@trou1lle": 1, "s@trouill3": 1, "s@trouille": 1, "s0tt!s3ux": 1, "s0tt!seux": 1, s0tt1s3ux: 1, s0tt1seux: 1, s0ttis3ux: 1, s0ttiseux: 1, "s0us-m3rd3": 1, "s0us-merde": 1, "s3nt-l@-p!ss3": 1, "s3nt-l@-p1ss3": 1, "s3nt-l@-piss3": 1, "s3nt-la-p!ss3": 1, "s3nt-la-p1ss3": 1, "s3nt-la-piss3": 1, "sag0u!n": 1, sag0u1n: 1, sag0uin: 1, "sagou!n": 1, sagou1n: 1, sagouin: 1, sal0p: 1, sal0p3: 1, sal0pard: 1, sal0pe: 1, sal0perie: 1, sal3: 1, salaud: 1, sale: 1, salop: 1, salop3: 1, salop3ri3: 1, salopard: 1, salope: 1, saloper1e: 1, saloperie: 1, "satr0u!ll3": 1, "satr0u!lle": 1, satr0u1ll3: 1, satr0u1lle: 1, satr0uill3: 1, satr0uille: 1, "satrou!ll3": 1, "satrou!lle": 1, satrou1ll3: 1, satrou1lle: 1, satrouill3: 1, satrouille: 1, schb3b: 1, schbeb: 1, schl3u: 1, schleu: 1, schn0c: 1, schn0ck: 1, schn0qu3: 1, schn0que: 1, schnoc: 1, schnock: 1, schnoqu3: 1, schnoque: 1, "sent-l@-p!sse": 1, "sent-l@-p1sse": 1, "sent-l@-pisse": 1, "sent-la-p!sse": 1, "sent-la-p1sse": 1, "sent-la-pisse": 1, "sott!s3ux": 1, "sott!seux": 1, sott1s3ux: 1, sott1seux: 1, sottis3ux: 1, sottiseux: 1, "sous-m3rd3": 1, "sous-merde": 1, "st3@r!qu3": 1, "st3@r1qu3": 1, "st3@riqu3": 1, "st3ar!qu3": 1, st3ar1qu3: 1, st3ariqu3: 1, "ste@r!qu3": 1, "st\xE9@r!qu3": 1, "ste@r!que": 1, "st\xE9@r!que": 1, "ste@r1qu3": 1, "st\xE9@r1qu3": 1, "ste@r1que": 1, "st\xE9@r1que": 1, "ste@riqu3": 1, "st\xE9@riqu3": 1, "ste@rique": 1, "st\xE9@rique": 1, "stear!qu3": 1, "st\xE9ar!qu3": 1, "stear!que": 1, "st\xE9ar!que": 1, stear1qu3: 1, "st\xE9ar1qu3": 1, stear1que: 1, "st\xE9ar1que": 1, steariqu3: 1, "st\xE9ariqu3": 1, stearique: 1, "st\xE9arique": 1, "t@f!0l3": 1, "t@f!0le": 1, "t@f!ol3": 1, "t@f!ole": 1, "t@f10l3": 1, "t@f10le": 1, "t@f1ol3": 1, "t@f1ole": 1, "t@fi0l3": 1, "t@fi0le": 1, "t@fiol3": 1, "t@fiole": 1, "t@nt0u53r!3": 1, "t@nt0u53r13": 1, "t@nt0u53ri3": 1, "t@nt0u5er!e": 1, "t@nt0u5er1e": 1, "t@nt0u5erie": 1, "t@nt0us3r!3": 1, "t@nt0us3r13": 1, "t@nt0us3ri3": 1, "t@nt0user!e": 1, "t@nt0user1e": 1, "t@nt0userie": 1, "t@nt0uz3": 1, "t@nt0uze": 1, "t@ntou53r!3": 1, "t@ntou53r13": 1, "t@ntou53ri3": 1, "t@ntou5er!e": 1, "t@ntou5er1e": 1, "t@ntou5erie": 1, "t@ntous3r!3": 1, "t@ntous3r13": 1, "t@ntous3ri3": 1, "t@ntouser!e": 1, "t@ntouser1e": 1, "t@ntouserie": 1, "t@ntouz3": 1, "t@ntouze": 1, "t@p3tt3": 1, "t@pette": 1, "t@rl0uz3": 1, "t@rl0uze": 1, "t@rlouz3": 1, "t@rlouze": 1, "t0c@rd": 1, t0card: 1, t3b3: 1, t3be: 1, "t3b\xE9": 1, t3t3ux: 1, t3ub3: 1, t3ube: 1, "t3ub\xE9": 1, "taf!0l3": 1, "taf!0le": 1, "taf!ol3": 1, "taf!ole": 1, taf10l3: 1, taf10le: 1, taf1ol3: 1, taf1ole: 1, tafi0l3: 1, tafi0le: 1, tafiol3: 1, tafiole: 1, "tant0u53r!3": 1, tant0u53r13: 1, tant0u53ri3: 1, "tant0u5er!e": 1, tant0u5er1e: 1, tant0u5erie: 1, "tant0us3r!3": 1, tant0us3r13: 1, tant0us3ri3: 1, "tant0user!e": 1, tant0user1e: 1, tant0userie: 1, tant0uz3: 1, tant0uze: 1, "tantou53r!3": 1, tantou53r13: 1, tantou53ri3: 1, "tantou5er!e": 1, tantou5er1e: 1, tantou5erie: 1, "tantous3r!3": 1, tantous3r13: 1, tantous3ri3: 1, "tantouser!e": 1, tantouser1e: 1, tantouserie: 1, tantouz3: 1, tantouze: 1, tap3tt3: 1, tapette: 1, tarl0uz3: 1, tarl0uze: 1, tarlouz3: 1, tarlouze: 1, tebe: 1, "teb\xE9": 1, tet3ux: 1, "t\xE9t3ux": 1, teteux: 1, "t\xE9teux": 1, teube: 1, "teub\xE9": 1, "toc@rd": 1, tocard: 1, "tr@!n33": 1, "tr@!nee": 1, "tr@1n33": 1, "tr@1nee": 1, "tr@in33": 1, "tr@\xEEn33": 1, "tr@\xEEne3": 1, "tr@\xEEn\xE93": 1, "tr@inee": 1, "tr@\xEEnee": 1, "tr@\xEEn\xE9e": 1, tr0uduc: 1, "tra!n33": 1, "tra!nee": 1, tra1n33: 1, tra1nee: 1, train33: 1, "tra\xEEn33": 1, "tra\xEEne3": 1, "tra\xEEn\xE93": 1, trainee: 1, "tra\xEEnee": 1, "tra\xEEn\xE9e": 1, trouduc: 1, "tru!@553": 1, "tru!@55e": 1, "tru!@ss3": 1, "tru!@sse": 1, "tru!a553": 1, "tru!a55e": 1, "tru!ass3": 1, "tru!asse": 1, "tru1@553": 1, "tru1@55e": 1, "tru1@ss3": 1, "tru1@sse": 1, tru1a553: 1, tru1a55e: 1, tru1ass3: 1, tru1asse: 1, "trui@553": 1, "trui@55e": 1, "trui@ss3": 1, "trui@sse": 1, truia553: 1, truia55e: 1, truiass3: 1, truiasse: 1, "v!3d@53": 1, "v!3d@s3": 1, "v!3da53": 1, "v!3das3": 1, "v!3r": 1, "v!d3-c0u!ll35": 1, "v!d3-c0u!ll3s": 1, "v!d3-cou!ll35": 1, "v!d3-cou!ll3s": 1, "v!de-c0u!lle5": 1, "v!de-c0u!lles": 1, "v!de-cou!lle5": 1, "v!de-cou!lles": 1, "v!\xE9d@53": 1, "v!ed@5e": 1, "v!\xE9d@5e": 1, "v!ed@s3": 1, "v!\xE9d@s3": 1, "v!ed@se": 1, "v!\xE9d@se": 1, "v!eda53": 1, "v!\xE9da53": 1, "v!eda5e": 1, "v!\xE9da5e": 1, "v!edas3": 1, "v!\xE9das3": 1, "v!edase": 1, "v!\xE9dase": 1, "v!er": 1, "v@ur!3n": 1, "v@ur!en": 1, "v@ur13n": 1, "v@ur1en": 1, "v@uri3n": 1, "v@urien": 1, "v13d@53": 1, "v13d@s3": 1, v13da53: 1, v13das3: 1, v13r: 1, "v1d3-c0u1ll35": 1, "v1d3-c0u1ll3s": 1, "v1d3-cou1ll35": 1, "v1d3-cou1ll3s": 1, "v1de-c0u1lle5": 1, "v1de-c0u1lles": 1, "v1de-cou1lle5": 1, "v1de-cou1lles": 1, "v1ed@53": 1, "v1\xE9d@53": 1, "v1ed@5e": 1, "v1\xE9d@5e": 1, "v1ed@s3": 1, "v1\xE9d@s3": 1, "v1ed@se": 1, "v1\xE9d@se": 1, v1eda53: 1, "v1\xE9da53": 1, v1eda5e: 1, "v1\xE9da5e": 1, v1edas3: 1, "v1\xE9das3": 1, v1edase: 1, "v1\xE9dase": 1, v1er: 1, "vaur!3n": 1, "vaur!en": 1, vaur13n: 1, vaur1en: 1, vauri3n: 1, vaurien: 1, "vi3d@53": 1, "vi3d@s3": 1, vi3da53: 1, vi3das3: 1, vi3r: 1, "vid3-c0uill35": 1, "vid3-c0uill3s": 1, "vid3-couill35": 1, "vid3-couill3s": 1, "vide-c0uille5": 1, "vide-c0uilles": 1, "vide-couille5": 1, "vide-couilles": 1, "vied@53": 1, "vi\xE9d@53": 1, "vied@5e": 1, "vi\xE9d@5e": 1, "vied@s3": 1, "vi\xE9d@s3": 1, "vied@se": 1, "vi\xE9d@se": 1, vieda53: 1, "vi\xE9da53": 1, vieda5e: 1, "vi\xE9da5e": 1, viedas3: 1, "vi\xE9das3": 1, viedase: 1, "vi\xE9dase": 1, vier: 1, "x3r0p!n3ur": 1, x3r0p1n3ur: 1, x3r0pin3ur: 1, "x3rop!n3ur": 1, x3rop1n3ur: 1, x3ropin3ur: 1, "xer0p!n3ur": 1, "x\xE9r0p!n3ur": 1, "xer0p!neur": 1, "x\xE9r0p!neur": 1, xer0p1n3ur: 1, "x\xE9r0p1n3ur": 1, xer0p1neur: 1, "x\xE9r0p1neur": 1, xer0pin3ur: 1, "x\xE9r0pin3ur": 1, xer0pineur: 1, "x\xE9r0pineur": 1, "xerop!n3ur": 1, "x\xE9rop!n3ur": 1, "xerop!neur": 1, "x\xE9rop!neur": 1, xerop1n3ur: 1, "x\xE9rop1n3ur": 1, xerop1neur: 1, "x\xE9rop1neur": 1, xeropin3ur: 1, "x\xE9ropin3ur": 1, xeropineur: 1, "x\xE9ropineur": 1, y0ud: 1, "y0up!n": 1, "y0up!n!5@t!0n": 1, "y0up!n!5at!0n": 1, "y0up!n!s@t!0n": 1, "y0up!n!sat!0n": 1, "y0up!n3": 1, "y0up!ne": 1, y0up1n: 1, "y0up1n15@t10n": 1, y0up1n15at10n: 1, "y0up1n1s@t10n": 1, y0up1n1sat10n: 1, y0up1n3: 1, y0up1ne: 1, y0upin: 1, y0upin3: 1, y0upine: 1, "y0upini5@ti0n": 1, y0upini5ati0n: 1, "y0upinis@ti0n": 1, y0upinisati0n: 1, y0utr3: 1, y0utre: 1, y3ul3: 1, yeule: 1, youd: 1, "youp!n": 1, "youp!n!5@t!on": 1, "youp!n!5at!on": 1, "youp!n!s@t!on": 1, "youp!n!sat!on": 1, "youp!n3": 1, "youp!ne": 1, youp1n: 1, "youp1n15@t1on": 1, youp1n15at1on: 1, "youp1n1s@t1on": 1, youp1n1sat1on: 1, youp1n3: 1, youp1ne: 1, youpin: 1, youpin3: 1, youpine: 1, "youpini5@tion": 1, youpini5ation: 1, "youpinis@tion": 1, youpinisation: 1, youtr3: 1, youtre: 1, zgu3gu3: 1, zguegu3: 1, "zgu\xE8gu3": 1, zguegue: 1, "zgu\xE8gue": 1 };
+// core/rule-trust.ts
+import { createHash } from "crypto";
+import * as path from "path";
+var STORAGE_KEY = "aiEngineerCoach.ruleTrust.v1";
+function hashContent(content) {
+  return createHash("sha256").update(content, "utf8").digest("hex");
+}
+function canonicalApprovalKey(filePath) {
+  const resolved = path.resolve(filePath);
+  return process.platform === "win32" ? resolved.toLowerCase() : resolved;
+}
+function listApproved(store2) {
+  return { ...store2.get(STORAGE_KEY, {}) };
+}
+function isApproved(store2, filePath, content) {
+  const approvals = store2.get(STORAGE_KEY, {});
+  const entry = approvals[canonicalApprovalKey(filePath)] ?? approvals[filePath];
+  if (!entry) return false;
+  return entry.hash === hashContent(content);
+}
+async function approve(store2, filePath, content) {
+  const approvals = { ...store2.get(STORAGE_KEY, {}) };
+  approvals[canonicalApprovalKey(filePath)] = { hash: hashContent(content), approvedAt: Date.now() };
+  await store2.update(STORAGE_KEY, approvals);
+}
+async function revoke(store2, filePath) {
+  const approvals = { ...store2.get(STORAGE_KEY, {}) };
+  const keys = [canonicalApprovalKey(filePath), filePath].filter((k) => k in approvals);
+  if (keys.length > 0) {
+    for (const k of keys) delete approvals[k];
+    await store2.update(STORAGE_KEY, approvals);
   }
-});
+}
+var pendingByPath = /* @__PURE__ */ new Map();
+function addPending(entry) {
+  pendingByPath.set(entry.filePath, entry);
+}
+function getPending() {
+  return Array.from(pendingByPath.values());
+}
+function clearPending() {
+  pendingByPath.clear();
+}
+function createTrustGate(store2) {
+  return {
+    isAllowed(filePath, content) {
+      return isApproved(store2, filePath, content);
+    },
+    onBlocked(entry) {
+      addPending(entry);
+    }
+  };
+}
 
-// node_modules/french-badwords-list/dist/array.js
-var require_array = __commonJS({
-  "node_modules/french-badwords-list/dist/array.js"(exports, module) {
-    module.exports = ["!mb3c!l3", "!mbec!l3", "!mb\xE9c!l3", "!mbec!le", "!mb\xE9c!le", "@brut!", "@brut1", "@bruti", "@nd0u!ll3", "@nd0u!lle", "@nd0u1ll3", "@nd0u1lle", "@nd0uill3", "@nd0uille", "@ndou!ll3", "@ndou!lle", "@ndou1ll3", "@ndou1lle", "@ndouill3", "@ndouille", "@v0rt0n", "@vorton", "1mb3c1l3", "1mbec1l3", "1mb\xE9c1l3", "1mbec1le", "1mb\xE9c1le", "35p!ng0!n", "35p!ngo!n", "35p1ng01n", "35p1ngo1n", "35ping0in", "35pingoin", "3mm@nch3", "3mm@nche", "3mm@nch\xE9", "3mm3rd3r", "3mm3rd3u53", "3mm3rd3ur", "3mm3rd3us3", "3mmanch3", "3mmanche", "3mmanch\xE9", "3mp@f3", "3mp@fe", "3mp@f\xE9", "3mp@p@0ut3", "3mp@p@0ute", "3mp@p@0ut\xE9", "3mp@p@out3", "3mp@p@oute", "3mp@p@out\xE9", "3mpaf3", "3mpafe", "3mpaf\xE9", "3mpapa0ut3", "3mpapa0ute", "3mpapa0ut\xE9", "3mpapaout3", "3mpapaoute", "3mpapaout\xE9", "3ncul3", "3ncul3r", "3ncul3ur", "3ncule", "3ncul\xE9", "3nf0!r3", "3nf0!re", "3nf0!r\xE9", "3nf01r3", "3nf01re", "3nf01r\xE9", "3nf0ir3", "3nf0ire", "3nf0ir\xE9", "3nflur3", "3nfo!r3", "3nfo!re", "3nfo!r\xE9", "3nfo1r3", "3nfo1re", "3nfo1r\xE9", "3nfoir3", "3nfoire", "3nfoir\xE9", "3nv@53l!n3ur", "3nv@53l1n3ur", "3nv@53lin3ur", "3nv@s3l!n3ur", "3nv@s3l1n3ur", "3nv@s3lin3ur", "3nva53l!n3ur", "3nva53l1n3ur", "3nva53lin3ur", "3nvas3l!n3ur", "3nvas3l1n3ur", "3nvas3lin3ur", "3p@!5", "3p@!s", "3p@15", "3p@1s", "3p@i5", "3p@is", "3pa!5", "3pa!s", "3pa15", "3pa1s", "3pai5", "3pais", "3sp!ng0!n", "3sp!ngo!n", "3sp1ng01n", "3sp1ngo1n", "3sping0in", "3spingoin", "3tr0n", "3tron", "5@g0u!n", "5@g0u1n", "5@g0uin", "5@gou!n", "5@gou1n", "5@gouin", "5@l@ud", "5@l0p", "5@l0p@rd", "5@l0p3", "5@l0pe", "5@l3", "5@le", "5@lop", "5@lop@rd", "5@lop3", "5@lope", "5@tr0u!ll3", "5@tr0u!lle", "5@tr0u1ll3", "5@tr0u1lle", "5@tr0uill3", "5@tr0uille", "5@trou!ll3", "5@trou!lle", "5@trou1ll3", "5@trou1lle", "5@trouill3", "5@trouille", "50tt!53ux", "50tt!5eux", "50tt153ux", "50tt15eux", "50tti53ux", "50tti5eux", "50u5-m3rd3", "50u5-merde", "53nt-l@-p!553", "53nt-l@-p1553", "53nt-l@-pi553", "53nt-la-p!553", "53nt-la-p1553", "53nt-la-pi553", "5ag0u!n", "5ag0u1n", "5ag0uin", "5agou!n", "5agou1n", "5agouin", "5al0p", "5al0p3", "5al0pard", "5al0pe", "5al3", "5alaud", "5ale", "5alop", "5alop3", "5alopard", "5alope", "5atr0u!ll3", "5atr0u!lle", "5atr0u1ll3", "5atr0u1lle", "5atr0uill3", "5atr0uille", "5atrou!ll3", "5atrou!lle", "5atrou1ll3", "5atrou1lle", "5atrouill3", "5atrouille", "5chb3b", "5chbeb", "5chl3u", "5chleu", "5chn0c", "5chn0ck", "5chn0qu3", "5chn0que", "5chnoc", "5chnock", "5chnoqu3", "5chnoque", "5ent-l@-p!55e", "5ent-l@-p155e", "5ent-l@-pi55e", "5ent-la-p!55e", "5ent-la-p155e", "5ent-la-pi55e", "5ott!53ux", "5ott!5eux", "5ott153ux", "5ott15eux", "5otti53ux", "5otti5eux", "5ou5-m3rd3", "5ou5-merde", "5t3@r!qu3", "5t3@r1qu3", "5t3@riqu3", "5t3ar!qu3", "5t3ar1qu3", "5t3ariqu3", "5t\xE9@r!qu3", "5te@r!que", "5t\xE9@r!que", "5te@r1qu3", "5t\xE9@r1qu3", "5te@r1que", "5t\xE9@r1que", "5te@riqu3", "5t\xE9@riqu3", "5te@rique", "5t\xE9@rique", "5tear!qu3", "5t\xE9ar!qu3", "5tear!que", "5t\xE9ar!que", "5tear1qu3", "5t\xE9ar1qu3", "5tear1que", "5t\xE9ar1que", "5teariqu3", "5t\xE9ariqu3", "5tearique", "5t\xE9arique", "abrut!", "abrut1", "abruti", "and0u!ll3", "and0u!lle", "and0u1ll3", "and0u1lle", "and0uill3", "and0uille", "andou!ll3", "andou!lle", "andou1ll3", "andou1lle", "andouill3", "andouille", "av0rt0n", "avorton", "b!@tch", "b!atch", "b!c0t", "b!cot", "b!t3", "b!t3mb0!5", "b!t3mb0!s", "b!t3mbo!5", "b!t3mbo!s", "b!te", "b!temb0!5", "b!temb0!s", "b!tembo!5", "b!tembo!s", "b@t@rd", "b0rd3l", "b0rdel", "b0uff0n", "b0ugn0ul", "B0ugn0ul!3", "b0ugn0ul!5@t!0n", "b0ugn0ul!53r", "b0ugn0ul!5at!0n", "b0ugn0ul!5er", "B0ugn0ul!e", "b0ugn0ul!s@t!0n", "b0ugn0ul!s3r", "b0ugn0ul!sat!0n", "b0ugn0ul!ser", "B0ugn0ul13", "b0ugn0ul15@t10n", "b0ugn0ul153r", "b0ugn0ul15at10n", "b0ugn0ul15er", "B0ugn0ul1e", "b0ugn0ul1s@t10n", "b0ugn0ul1s3r", "b0ugn0ul1sat10n", "b0ugn0ul1ser", "b0ugn0ul3", "b0ugn0ule", "B0ugn0uli3", "b0ugn0uli5@ti0n", "b0ugn0uli53r", "b0ugn0uli5ati0n", "b0ugn0uli5er", "B0ugn0ulie", "b0ugn0ulis@ti0n", "b0ugn0ulis3r", "b0ugn0ulisati0n", "b0ugn0uliser", "b0ugr3", "b0ugre", "b0uk@k", "b0ukak", "b0un!0ul", "b0un10ul", "b0uni0ul", "b0urd!ll3", "b0urd!lle", "b0urd1ll3", "b0urd1lle", "b0urdill3", "b0urdille", "b0us3ux", "b0useux", "b1@tch", "b1atch", "b1c0t", "b1cot", "b1t3", "b1t3mb015", "b1t3mb01s", "b1t3mbo15", "b1t3mbo1s", "b1te", "b1temb015", "b1temb01s", "b1tembo15", "b1tembo1s", "b3@uf", "b3auf", "b\xE2t@rd", "batard", "b\xE2tard", "be@uf", "beauf", "bi@tch", "biatch", "bic0t", "bicot", "bit3", "bit3mb0i5", "bit3mb0is", "bit3mboi5", "bit3mbois", "bite", "bitemb0i5", "bitemb0is", "bitemboi5", "bitembois", "bord3l", "bordel", "bouffon", "bougnoul", "Bougnoul!3", "bougnoul!5@t!on", "bougnoul!53r", "bougnoul!5at!on", "bougnoul!5er", "Bougnoul!e", "bougnoul!s@t!on", "bougnoul!s3r", "bougnoul!sat!on", "bougnoul!ser", "Bougnoul13", "bougnoul15@t1on", "bougnoul153r", "bougnoul15at1on", "bougnoul15er", "Bougnoul1e", "bougnoul1s@t1on", "bougnoul1s3r", "bougnoul1sat1on", "bougnoul1ser", "bougnoul3", "bougnoule", "Bougnouli3", "bougnouli5@tion", "bougnouli53r", "bougnouli5ation", "bougnouli5er", "Bougnoulie", "bougnoulis@tion", "bougnoulis3r", "bougnoulisation", "bougnouliser", "bougr3", "bougre", "bouk@k", "boukak", "boun!oul", "boun1oul", "bounioul", "bourd!ll3", "bourd!lle", "bourd1ll3", "bourd1lle", "bourdill3", "bourdille", "bous3ux", "bouseux", "br!53-burn35", "br!5e-burne5", "br!s3-burn3s", "br!se-burnes", "br@nl3r", "br@nl3ur", "br@nler", "br@nleur", "br@nqu3", "br@nque", "br153-burn35", "br15e-burne5", "br1s3-burn3s", "br1se-burnes", "branl3r", "branl3ur", "branler", "branleur", "branqu3", "branque", "bri53-burn35", "bri5e-burne5", "bris3-burn3s", "brise-burnes", "c@553-b0nb0n", "c@553-bonbon", "c@553-c0u!ll3", "c@553-c0u!ll35", "c@553-c0u1ll3", "c@553-c0u1ll35", "c@553-c0uill3", "c@553-c0uill35", "c@553-cou!ll3", "c@553-cou!ll35", "c@553-cou1ll3", "c@553-cou1ll35", "c@553-couill3", "c@553-couill35", "c@55e-b0nb0n", "c@55e-bonbon", "c@55e-c0u!lle", "c@55e-c0u!lle5", "c@55e-c0u1lle", "c@55e-c0u1lle5", "c@55e-c0uille", "c@55e-c0uille5", "c@55e-cou!lle", "c@55e-cou!lle5", "c@55e-cou1lle", "c@55e-cou1lle5", "c@55e-couille", "c@55e-couille5", "c@c0u", "c@cou", "c@fr3", "c@fre", "c@ld0ch3", "c@ld0che", "c@ldoch3", "c@ldoche", "c@ss3-b0nb0n", "c@ss3-bonbon", "c@ss3-c0u!ll3", "c@ss3-c0u!ll3s", "c@ss3-c0u1ll3", "c@ss3-c0u1ll3s", "c@ss3-c0uill3", "c@ss3-c0uill3s", "c@ss3-cou!ll3", "c@ss3-cou!ll3s", "c@ss3-cou1ll3", "c@ss3-cou1ll3s", "c@ss3-couill3", "c@ss3-couill3s", "c@sse-b0nb0n", "c@sse-bonbon", "c@sse-c0u!lle", "c@sse-c0u!lles", "c@sse-c0u1lle", "c@sse-c0u1lles", "c@sse-c0uille", "c@sse-c0uilles", "c@sse-cou!lle", "c@sse-cou!lles", "c@sse-cou1lle", "c@sse-cou1lles", "c@sse-couille", "c@sse-couilles", "c0ch3", "c0che", "c0n", "c0n@553", "c0n@55e", "c0n@rd", "c0n@ss3", "c0n@sse", "c0n5", "c0na553", "c0na55e", "c0nard", "c0nass3", "c0nasse", "c0nch!3r", "c0nch!er", "c0nch13r", "c0nch1er", "c0nchi3r", "c0nchier", "c0nn@553", "c0nn@55e", "c0nn@rd", "c0nn@rd3", "c0nn@rde", "c0nn@ss3", "c0nn@sse", "c0nn3", "c0nna553", "c0nna55e", "c0nnard", "c0nnard3", "c0nnarde", "c0nnass3", "c0nnasse", "c0nne", "c0ns", "c0u1ll0n", "c0u1ll0nn3r", "c0u1ll3", "c0u1ll3s", "c0uill0n", "c0uill0nn3r", "c0uill0nner", "c0uill3", "c0uill3s", "c0uille", "c0uilles", "c0un!fl3", "c0un!fle", "c0un1fl3", "c0un1fle", "c0unifl3", "c0unifle", "c0urt@ud", "c0urtaud", "ca553-b0nb0n", "ca553-bonbon", "ca553-c0u!ll3", "ca553-c0u!ll35", "ca553-c0u1ll3", "ca553-c0u1ll35", "ca553-c0uill3", "ca553-c0uill35", "ca553-cou!ll3", "ca553-cou!ll35", "ca553-cou1ll3", "ca553-cou1ll35", "ca553-couill3", "ca553-couill35", "ca55e-b0nb0n", "ca55e-bonbon", "ca55e-c0u!lle", "ca55e-c0u!lle5", "ca55e-c0u1lle", "ca55e-c0u1lle5", "ca55e-c0uille", "ca55e-c0uille5", "ca55e-cou!lle", "ca55e-cou!lle5", "ca55e-cou1lle", "ca55e-cou1lle5", "ca55e-couille", "ca55e-couille5", "cac0u", "cacou", "cafr3", "cafre", "cald0ch3", "cald0che", "caldoch3", "caldoche", "cass3-b0nb0n", "cass3-bonbon", "cass3-c0u!ll3", "cass3-c0u!ll3s", "cass3-c0u1ll3", "cass3-c0u1ll3s", "cass3-c0uill3", "cass3-c0uill3s", "cass3-cou!ll3", "cass3-cou!ll3s", "cass3-cou1ll3", "cass3-cou1ll3s", "cass3-couill3", "cass3-couill3s", "casse-b0nb0n", "casse-bonbon", "casse-c0u!lle", "casse-c0u!lles", "casse-c0u1lle", "casse-c0u1lles", "casse-c0uille", "casse-c0uilles", "casse-cou!lle", "casse-cou!lles", "casse-cou1lle", "casse-cou1lles", "casse-couille", "casse-couilles", "ch!3nn@553", "ch!3nn@ss3", "ch!3nna553", "ch!3nnass3", "ch!3r", "ch!enn@55e", "ch!enn@sse", "ch!enna55e", "ch!ennasse", "ch!er", "ch!n3t0c", "ch!n3t0qu3", "ch!n3toc", "ch!n3toqu3", "ch!net0c", "ch!net0que", "ch!netoc", "ch!netoque", "ch!nt0k", "ch!ntok", "ch@ch@r", "ch@g@553", "ch@g@55e", "ch@g@ss3", "ch@g@sse", "ch@uff@rd", "ch13nn@553", "ch13nn@ss3", "ch13nna553", "ch13nnass3", "ch13r", "ch13ur", "ch13urs", "ch1enn@55e", "ch1enn@sse", "ch1enna55e", "ch1ennasse", "ch1er", "ch1eur", "ch1eurs", "ch1n3t0c", "ch1n3t0qu3", "ch1n3toc", "ch1n3toqu3", "ch1net0c", "ch1net0que", "ch1netoc", "ch1netoque", "ch1nt0k", "ch1ntok", "chachar", "chaga553", "chaga55e", "chagass3", "chagasse", "chauffard", "chi3nn@553", "chi3nn@ss3", "chi3nna553", "chi3nnass3", "chi3r", "chi3ur", "chi3urs", "chienn@55e", "chienn@sse", "chienna55e", "chiennasse", "chier", "chieur", "chieurs", "chin3t0c", "chin3t0qu3", "chin3toc", "chin3toqu3", "chinet0c", "chinet0que", "chinetoc", "chinetoque", "chint0k", "chintok", "chl3uh", "chleuh", "chn0qu3", "chn0que", "chnoqu3", "chnoque", "coch3", "coche", "con", "con@553", "con@55e", "con@rd", "con@ss3", "con@sse", "con5", "cona553", "cona55e", "conard", "conass3", "conasse", "conch!3r", "conch!er", "conch13r", "conch1er", "conchi3r", "conchier", "conn@553", "conn@55e", "conn@rd", "conn@rd3", "conn@rde", "conn@ss3", "conn@sse", "conn3", "conna553", "conna55e", "connard", "connard3", "connarde", "connass3", "connasse", "conne", "cons", "cou1lle", "cou1lles", "cou1llon", "cou1llonner", "couill3", "couill3s", "couille", "couilles", "couillon", "couillonn3r", "couillonner", "coun!fl3", "coun!fle", "coun1fl3", "coun1fle", "counifl3", "counifle", "court@ud", "courtaud", "cr!cr!", "cr0tt3", "cr0tte", "cr0tt\xE9", "cr0u!ll@t", "cr0u!ll3", "cr0u!llat", "cr0u!lle", "cr0u1ll@t", "cr0u1ll3", "cr0u1llat", "cr0u1lle", "cr0uill@t", "cr0uill3", "cr0uillat", "cr0uille", "cr0\xFBt0n", "cr1cr1", "cr3t!n", "cr3t1n", "cr3tin", "cr3v@rd", "cr3vard", "cr3vur3", "cret!n", "cr\xE9t!n", "cret1n", "cr\xE9t1n", "cretin", "cr\xE9tin", "crev@rd", "crevard", "crevure", "cricri", "crott3", "crotte", "crott\xE9", "crou!ll@t", "crou!ll3", "crou!llat", "crou!lle", "crou1ll@t", "crou1ll3", "crou1llat", "crou1lle", "crouill@t", "crouill3", "crouillat", "crouille", "cro\xFBton", "cul", "d3b!l3", "d3b1l3", "d3bil3", "d3gu3l@ss3", "d3gu3lass3", "d3m3rd3r", "deb!l3", "d\xE9b!l3", "deb!le", "d\xE9b!le", "deb1l3", "d\xE9b1l3", "deb1le", "d\xE9b1le", "debil3", "d\xE9bil3", "debile", "d\xE9bile", "d\xE9guel@sse", "deguelasse", "d\xE9guelasse", "demerder", "d\xE9merder", "dr0u!ll3", "dr0u!lle", "dr0u1ll3", "dr0u1lle", "dr0uill3", "dr0uille", "drou!ll3", "drou!lle", "drou1ll3", "drou1lle", "drouill3", "drouille", "du schn0c", "du schnoc", "du5chn0ck", "du5chnock", "duc0n", "duc0nn0t", "ducon", "duconnot", "dug3n0ux", "dug3noux", "dugen0ux", "dugenoux", "dugl@nd", "dugland", "duschn0ck", "duschnock", "e5p!ng0!n", "e5p!ngo!n", "e5p1ng01n", "e5p1ngo1n", "e5ping0in", "e5pingoin", "emm@nche", "emm@nch\xE9", "emmanche", "emmanch\xE9", "emmerder", "emmerdeu5e", "emmerdeur", "emmerdeuse", "emp@fe", "emp@f\xE9", "emp@p@0ute", "emp@p@0ut\xE9", "emp@p@oute", "emp@p@out\xE9", "empafe", "empaf\xE9", "empapa0ute", "empapa0ut\xE9", "empapaoute", "empapaout\xE9", "encule", "encul\xE9", "enculer", "enculeur", "enf0!re", "enf0!r\xE9", "enf01re", "enf01r\xE9", "enf0ire", "enf0ir\xE9", "enflure", "enfo!re", "enfo!r\xE9", "enfo1re", "enfo1r\xE9", "enfoire", "enfoir\xE9", "env@5el!neur", "env@5el1neur", "env@5elineur", "env@sel!neur", "env@sel1neur", "env@selineur", "enva5el!neur", "enva5el1neur", "enva5elineur", "envasel!neur", "envasel1neur", "envaselineur", "ep@!5", "\xE9p@!5", "ep@!s", "\xE9p@!s", "ep@15", "\xE9p@15", "ep@1s", "\xE9p@1s", "ep@i5", "\xE9p@i5", "ep@is", "\xE9p@is", "epa!5", "\xE9pa!5", "epa!s", "\xE9pa!s", "epa15", "\xE9pa15", "epa1s", "\xE9pa1s", "epai5", "\xE9pai5", "epais", "\xE9pais", "esp!ng0!n", "esp!ngo!n", "esp1ng01n", "esp1ngo1n", "esping0in", "espingoin", "etr0n", "\xE9tr0n", "etron", "\xE9tron", "f!0tt3", "f!0tte", "f!ott3", "f!otte", "f0ut3ur", "f0uteur", "f0utr3", "f0utre", "f10tt3", "f10tte", "f1ott3", "f1otte", "f31gn@ss3", "f3ign@ss3", "f3ignass3", "FDP", "fe1gnasse", "feign@sse", "feignasse", "fi0tt3", "fi0tte", "fiott3", "fiotte", "fout3ur", "fouteur", "foutr3", "foutre", "fr!tz", "fr1tz", "fritz", "fum!3r", "fum!er", "fum13r", "fum1er", "fumi3r", "fumier", "g@rc3", "g@rce", "g@up3", "g@upe", "G0d0n", "g0g0l", "g0\xEF", "g0u!ll@nd", "g0u!lland", "g0u!n3", "g0u!ne", "g0u1ll@nd", "g0u1lland", "g0u1n3", "g0u1ne", "g0uill@nd", "g0uilland", "g0uin3", "g0uine", "g0urd3", "g0urde", "g0urg@nd!n3", "g0urg@nd!ne", "g0urg@nd1n3", "g0urg@nd1ne", "g0urg@ndin3", "g0urg@ndine", "g0urgand!n3", "g0urgand!ne", "g0urgand1n3", "g0urgand1ne", "g0urgandin3", "g0urgandine", "garc3", "garce", "gaup3", "gaupe", "GDM", "gl@nd", "gl@nd0u!ll0u", "gl@nd0u1ll0u", "gl@nd0uill0u", "gl@nd3u53", "gl@nd3ur", "gl@nd3us3", "gl@ndeu5e", "gl@ndeur", "gl@ndeuse", "gl@ndou!llou", "gl@ndou1llou", "gl@ndouillou", "gl@ndu", "gland", "gland0u!ll0u", "gland0u1ll0u", "gland0uill0u", "gland3u53", "gland3ur", "gland3us3", "glandeu5e", "glandeur", "glandeuse", "glandou!llou", "glandou1llou", "glandouillou", "glandu", "gn0ul", "gn0ul3", "gn0ule", "gnoul", "gnoul3", "gnoule", "Godon", "gogol", "go\xEF", "gou!ll@nd", "gou!lland", "gou!n3", "gou!ne", "gou1ll@nd", "gou1lland", "gou1n3", "gou1ne", "gouill@nd", "gouilland", "gouin3", "gouine", "gourd3", "gourde", "gourg@nd!n3", "gourg@nd!ne", "gourg@nd1n3", "gourg@nd1ne", "gourg@ndin3", "gourg@ndine", "gourgand!n3", "gourgand!ne", "gourgand1n3", "gourgand1ne", "gourgandin3", "gourgandine", "gr0gn@553", "gr0gn@55e", "gr0gn@ss3", "gr0gn@sse", "gr0gna553", "gr0gna55e", "gr0gnass3", "gr0gnasse", "grogn@553", "grogn@55e", "grogn@ss3", "grogn@sse", "grogna553", "grogna55e", "grognass3", "grognasse", "gu!nd0ul3", "gu!nd0ule", "gu!ndoul3", "gu!ndoule", "gu1nd0ul3", "gu1nd0ule", "gu1ndoul3", "gu1ndoule", "gu3n!ch3", "gu3n1ch3", "gu3nich3", "guen!che", "guen1che", "gueniche", "guind0ul3", "guind0ule", "guindoul3", "guindoule", "imb3cil3", "imbecil3", "imb\xE9cil3", "imbecile", "imb\xE9cile", "j3@n-f0utr3", "j3@n-foutr3", "j3an-f0utr3", "j3an-foutr3", "je@n-f0utre", "je@n-foutre", "jean-f0utre", "jean-foutre", "k!k00", "k!k0u", "k!koo", "k!kou", "k1k00", "k1k0u", "k1koo", "k1kou", "kik00", "kik0u", "kikoo", "kikou", "Kr@ut", "Kraut", "l@ch3ux", "l@cheux", "l@v3tt3", "l@vette", "l0p3tt3", "l0pette", "lach3ux", "l\xE2ch3ux", "lacheux", "l\xE2cheux", "lav3tt3", "lavette", "lop3tt3", "lopette", "m!53r@bl3", "m!53rabl3", "m!5\xE9r@bl3", "m!5er@ble", "m!5\xE9r@ble", "m!5erabl3", "m!5\xE9rabl3", "m!5erable", "m!5\xE9rable", "m!cht0", "m!chto", "m!n@bl3", "m!n@ble", "m!nabl3", "m!nable", "m!nu5", "m!nus", "m!s3r@bl3", "m!s3rabl3", "m!ser@bl3", "m!s\xE9r@bl3", "m!ser@ble", "m!s\xE9r@ble", "m!serabl3", "m!s\xE9rabl3", "m!serable", "m!s\xE9rable", "m@g0t", "m@got", "m@k0um3", "m@k0ume", "m@k0um\xE9", "m@koum3", "m@koume", "m@koum\xE9", "m@nch3", "m@nche", "m@ng3-m3rd3", "m@nge-merde", "m@rch@nd0t", "m@rch@ndot", "m@rg0u!ll!5t3", "m@rg0u!ll!5te", "m@rg0u!ll!st3", "m@rg0u!ll!ste", "m@rg0u1ll15t3", "m@rg0u1ll15te", "m@rg0u1ll1st3", "m@rg0u1ll1ste", "m@rg0uilli5t3", "m@rg0uilli5te", "m@rg0uillist3", "m@rg0uilliste", "m@rgou!ll!5t3", "m@rgou!ll!5te", "m@rgou!ll!st3", "m@rgou!ll!ste", "m@rgou1ll15t3", "m@rgou1ll15te", "m@rgou1ll1st3", "m@rgou1ll1ste", "m@rgouilli5t3", "m@rgouilli5te", "m@rgouillist3", "m@rgouilliste", "m@uv!3tt3", "m@uv!ette", "m@uv13tt3", "m@uv1ette", "m@uvi3tt3", "m@uviette", "m0!n@!ll3", "m0!n@!lle", "m0!n5-qu3-r!3n", "m0!n5-que-r!en", "m0!na!ll3", "m0!na!lle", "m0!ns-qu3-r!3n", "m0!ns-que-r!en", "m01n@1ll3", "m01n@1lle", "m01n5-qu3-r13n", "m01n5-que-r1en", "m01na1ll3", "m01na1lle", "m01ns-qu3-r13n", "m01ns-que-r1en", "m0in@ill3", "m0in@ille", "m0in5-qu3-ri3n", "m0in5-que-rien", "m0inaill3", "m0inaille", "m0ins-qu3-ri3n", "m0ins-que-rien", "m0n@c@!ll3", "m0n@c@!lle", "m0n@c@1ll3", "m0n@c@1lle", "m0n@c@ill3", "m0n@c@ille", "m0naca!ll3", "m0naca!lle", "m0naca1ll3", "m0naca1lle", "m0nacaill3", "m0nacaille", "m0r!c@ud", "m0r!caud", "m0r1c@ud", "m0r1caud", "m0ric@ud", "m0ricaud", "m153r@bl3", "m153rabl3", "m15er@bl3", "m15\xE9r@bl3", "m15er@ble", "m15\xE9r@ble", "m15erabl3", "m15\xE9rabl3", "m15erable", "m15\xE9rable", "m1cht0", "m1chto", "m1n@bl3", "m1n@ble", "m1nabl3", "m1nable", "m1nu5", "m1nus", "m1s3r@bl3", "m1s3rabl3", "m1ser@bl3", "m1s\xE9r@bl3", "m1ser@ble", "m1s\xE9r@ble", "m1serabl3", "m1s\xE9rabl3", "m1serable", "m1s\xE9rable", "m3rd@!ll0n", "m3rd@!ll3", "m3rd@!llon", "m3rd@1ll0n", "m3rd@1ll3", "m3rd@1llon", "m3rd@ill0n", "m3rd@ill3", "m3rd@illon", "m3rd0u!ll@rd", "m3rd0u!llard", "m3rd0u1ll@rd", "m3rd0u1llard", "m3rd0uill@rd", "m3rd0uillard", "m3rd3", "m3rd3ux", "m3rda!ll0n", "m3rda!ll3", "m3rda!llon", "m3rda1ll0n", "m3rda1ll3", "m3rda1llon", "m3rdaill0n", "m3rdaill3", "m3rdaillon", "m3rdou!ll@rd", "m3rdou!llard", "m3rdou1ll@rd", "m3rdou1llard", "m3rdouill@rd", "m3rdouillard", "mag0t", "magot", "mak0um3", "mak0ume", "mak0um\xE9", "makoum3", "makoume", "makoum\xE9", "manch3", "manche", "mang3-m3rd3", "mange-merde", "marchand0t", "marchandot", "marg0u!ll!5t3", "marg0u!ll!5te", "marg0u!ll!st3", "marg0u!ll!ste", "marg0u1ll15t3", "marg0u1ll15te", "marg0u1ll1st3", "marg0u1ll1ste", "marg0uilli5t3", "marg0uilli5te", "marg0uillist3", "marg0uilliste", "margou!ll!5t3", "margou!ll!5te", "margou!ll!st3", "margou!ll!ste", "margou1ll15t3", "margou1ll15te", "margou1ll1st3", "margou1ll1ste", "margouilli5t3", "margouilli5te", "margouillist3", "margouilliste", "mauv!3tt3", "mauv!ette", "mauv13tt3", "mauv1ette", "mauvi3tt3", "mauviette", "merd@!ll0n", "merd@!lle", "merd@!llon", "merd@1ll0n", "merd@1lle", "merd@1llon", "merd@ill0n", "merd@ille", "merd@illon", "merd0u!ll@rd", "merd0u!llard", "merd0u1ll@rd", "merd0u1llard", "merd0uill@rd", "merd0uillard", "merda!ll0n", "merda!lle", "merda!llon", "merda1ll0n", "merda1lle", "merda1llon", "merdaill0n", "merdaille", "merdaillon", "merde", "merdeux", "merdou!ll@rd", "merdou!llard", "merdou1ll@rd", "merdou1llard", "merdouill@rd", "merdouillard", "mi53r@bl3", "mi53rabl3", "mi5er@bl3", "mi5\xE9r@bl3", "mi5er@ble", "mi5\xE9r@ble", "mi5erabl3", "mi5\xE9rabl3", "mi5erable", "mi5\xE9rable", "micht0", "michto", "min@bl3", "min@ble", "minabl3", "minable", "minu5", "minus", "mis3r@bl3", "mis3rabl3", "miser@bl3", "mis\xE9r@bl3", "miser@ble", "mis\xE9r@ble", "miserabl3", "mis\xE9rabl3", "miserable", "mis\xE9rable", "mo!n@!ll3", "mo!n@!lle", "mo!n5-qu3-r!3n", "mo!n5-que-r!en", "mo!na!ll3", "mo!na!lle", "mo!ns-qu3-r!3n", "mo!ns-que-r!en", "mo1n@1ll3", "mo1n@1lle", "mo1n5-qu3-r13n", "mo1n5-que-r1en", "mo1na1ll3", "mo1na1lle", "mo1ns-qu3-r13n", "mo1ns-que-r1en", "moin@ill3", "moin@ille", "moin5-qu3-ri3n", "moin5-que-rien", "moinaill3", "moinaille", "moins-qu3-ri3n", "moins-que-rien", "mon@c@!ll3", "mon@c@!lle", "mon@c@1ll3", "mon@c@1lle", "mon@c@ill3", "mon@c@ille", "monaca!ll3", "monaca!lle", "monaca1ll3", "monaca1lle", "monacaill3", "monacaille", "mor!c@ud", "mor!caud", "mor1c@ud", "mor1caud", "moric@ud", "moricaud", "n!@!53ux", "n!@!5eux", "n!@!s3ux", "n!@!seux", "n!@c", "n!@k0u3", "n!@k0ue", "n!@k0u\xE9", "n!@kou3", "n!@koue", "n!@kou\xE9", "n!a!53ux", "n!a!5eux", "n!a!s3ux", "n!a!seux", "n!ac", "n!ak0u3", "n!ak0ue", "n!ak0u\xE9", "n!akou3", "n!akoue", "n!akou\xE9", "n!qu3", "n!qu3r", "n!que", "n!quer", "n@s3", "n@se", "n@z3", "n@ze", "n1@153ux", "n1@15eux", "n1@1s3ux", "n1@1seux", "n1@c", "n1@k0u3", "n1@k0ue", "n1@k0u\xE9", "n1@kou3", "n1@koue", "n1@kou\xE9", "n1a153ux", "n1a15eux", "n1a1s3ux", "n1a1seux", "n1ac", "n1ak0u3", "n1ak0ue", "n1ak0u\xE9", "n1akou3", "n1akoue", "n1akou\xE9", "n1qu3", "n1qu3r", "n1que", "n1quer", "n3gr0", "n3gro", "nas3", "nase", "naz3", "naze", "negr0", "n\xE9gr0", "negro", "n\xE9gro", "ni@c", "ni@i53ux", "ni@i5eux", "ni@is3ux", "ni@iseux", "ni@k0u3", "ni@k0ue", "ni@k0u\xE9", "ni@kou3", "ni@koue", "ni@kou\xE9", "niac", "niai53ux", "niai5eux", "niais3ux", "niaiseux", "niak0u3", "niak0ue", "niak0u\xE9", "niakou3", "niakoue", "niakou\xE9", "niqu3", "niqu3r", "nique", "niquer", "NTM", "p!550u", "p!55ou", "p!gn0uf", "p!gnouf", "p!ss0u", "p!ssou", "p@k05", "p@k0s", "p@ko5", "p@kos", "p@n0ufl3", "p@n0ufle", "p@noufl3", "p@noufle", "p@t@r!n", "p@t@r1n", "p@t@rin", "p0rc@5", "p0rc@553", "p0rc@55e", "p0rc@s", "p0rc@ss3", "p0rc@sse", "p0rca5", "p0rca553", "p0rca55e", "p0rcas", "p0rcass3", "p0rcasse", "p0uc@v", "p0ucav", "p0uf", "p0uf!@553", "p0uf!@55e", "p0uf!@ss3", "p0uf!@sse", "p0uf!a553", "p0uf!a55e", "p0uf!ass3", "p0uf!asse", "p0uf1@553", "p0uf1@55e", "p0uf1@ss3", "p0uf1@sse", "p0uf1a553", "p0uf1a55e", "p0uf1ass3", "p0uf1asse", "p0uff!@553", "p0uff!@55e", "p0uff!@ss3", "p0uff!@sse", "p0uff!a553", "p0uff!a55e", "p0uff!ass3", "p0uff!asse", "p0uff1@553", "p0uff1@55e", "p0uff1@ss3", "p0uff1@sse", "p0uff1a553", "p0uff1a55e", "p0uff1ass3", "p0uff1asse", "p0uffi@553", "p0uffi@55e", "p0uffi@ss3", "p0uffi@sse", "p0uffia553", "p0uffia55e", "p0uffiass3", "p0uffiasse", "p0ufi@553", "p0ufi@55e", "p0ufi@ss3", "p0ufi@sse", "p0ufia553", "p0ufia55e", "p0ufiass3", "p0ufiasse", "p0und3", "p0unde", "p0und\xE9", "p0urr!tur3", "p0urr!ture", "p0urr1tur3", "p0urr1ture", "p0urritur3", "p0urriture", "p1550u", "p155ou", "p1gn0uf", "p1gnouf", "p1mb\xEAch3", "p1mb\xEAche", "p1ss0u", "p1ss3ux", "p1sseux", "p1ssou", "p3cqu3", "p3d@l3", "p3d0qu3", "p3d3", "p3dal3", "p3doqu3", "p3qu3n@ud", "p3qu3naud", "p3t", "p3t@553", "p3t@ss3", "p3t3ux", "p3ta553", "p3tass3", "pak05", "pak0s", "pako5", "pakos", "pan0ufl3", "pan0ufle", "panoufl3", "panoufle", "patar!n", "patar1n", "patarin", "PD", "pecque", "ped@l3", "p\xE9d@l3", "ped@le", "p\xE9d@le", "ped0qu3", "p\xE9d0qu3", "ped0que", "p\xE9d0que", "pedal3", "p\xE9dal3", "pedale", "p\xE9dale", "pede", "p\xE9d\xE9", "pedoqu3", "p\xE9doqu3", "pedoque", "p\xE9doque", "pequ3n@ud", "p\xE9qu3n@ud", "pequ3naud", "p\xE9qu3naud", "pequen@ud", "p\xE9quen@ud", "pequenaud", "p\xE9quenaud", "pet", "p\xE9t@553", "pet@55e", "p\xE9t@55e", "pet@ss3", "p\xE9t@ss3", "pet@sse", "p\xE9t@sse", "peta553", "p\xE9ta553", "peta55e", "p\xE9ta55e", "petass3", "p\xE9tass3", "petasse", "p\xE9tasse", "peteux", "p\xE9teux", "pi550u", "pi55ou", "pign0uf", "pignouf", "pimb\xEAch3", "pimb\xEAche", "piss0u", "piss3ux", "pisseux", "pissou", "pl0uc", "pl3utr3", "pleutre", "plouc", "porc@5", "porc@553", "porc@55e", "porc@s", "porc@ss3", "porc@sse", "porca5", "porca553", "porca55e", "porcas", "porcass3", "porcasse", "pouc@v", "poucav", "pouf", "pouf!@553", "pouf!@55e", "pouf!@ss3", "pouf!@sse", "pouf!a553", "pouf!a55e", "pouf!ass3", "pouf!asse", "pouf1@553", "pouf1@55e", "pouf1@ss3", "pouf1@sse", "pouf1a553", "pouf1a55e", "pouf1ass3", "pouf1asse", "pouff!@553", "pouff!@55e", "pouff!@ss3", "pouff!@sse", "pouff!a553", "pouff!a55e", "pouff!ass3", "pouff!asse", "pouff1@553", "pouff1@55e", "pouff1@ss3", "pouff1@sse", "pouff1a553", "pouff1a55e", "pouff1ass3", "pouff1asse", "pouffi@553", "pouffi@55e", "pouffi@ss3", "pouffi@sse", "pouffia553", "pouffia55e", "pouffiass3", "pouffiasse", "poufi@553", "poufi@55e", "poufi@ss3", "poufi@sse", "poufia553", "poufia55e", "poufiass3", "poufiasse", "pound3", "pounde", "pound\xE9", "pourr!tur3", "pourr!ture", "pourr1tur3", "pourr1ture", "pourritur3", "pourriture", "pun@!53", "pun@!5e", "pun@!s3", "pun@!se", "pun@153", "pun@15e", "pun@1s3", "pun@1se", "pun@i53", "pun@i5e", "pun@is3", "pun@ise", "puna!53", "puna!5e", "puna!s3", "puna!se", "puna153", "puna15e", "puna1s3", "puna1se", "punai53", "punai5e", "punais3", "punaise", "put!n", "put@!n", "put@1n", "put@in", "put1n", "put3", "puta!n", "puta1n", "putain", "pute", "putin", "qu3ut@rd", "qu3utard", "queut@rd", "queutard", "r!p0p33", "r!p0pe3", "r!p0p\xE93", "r!p0pee", "r!p0p\xE9e", "r!pop33", "r!pope3", "r!pop\xE93", "r!popee", "r!pop\xE9e", "r@clur3", "r@clure", "r@t0n", "r@ton", "r05b!f", "r05b1f", "r05bif", "r0b35p!3rr0t", "r0b35p13rr0t", "r0b35pi3rr0t", "r0b3sp!3rr0t", "r0b3sp13rr0t", "r0b3spi3rr0t", "r0be5p!err0t", "r0be5p1err0t", "r0be5pierr0t", "r0besp!err0t", "r0besp1err0t", "r0bespierr0t", "r0sb!f", "r0sb1f", "r0sbif", "r0ulur3", "r0ulure", "r1p0p33", "r1p0pe3", "r1p0p\xE93", "r1p0pee", "r1p0p\xE9e", "r1pop33", "r1pope3", "r1pop\xE93", "r1popee", "r1pop\xE9e", "raclur3", "raclure", "rat0n", "raton", "rip0p33", "rip0pe3", "rip0p\xE93", "rip0pee", "rip0p\xE9e", "ripop33", "ripope3", "ripop\xE93", "ripopee", "ripop\xE9e", "ro5b!f", "ro5b1f", "ro5bif", "rob35p!3rrot", "rob35p13rrot", "rob35pi3rrot", "rob3sp!3rrot", "rob3sp13rrot", "rob3spi3rrot", "robe5p!errot", "robe5p1errot", "robe5pierrot", "robesp!errot", "robesp1errot", "robespierrot", "rosb!f", "rosb1f", "rosbif", "roulur3", "roulure", "s@g0u!n", "s@g0u1n", "s@g0uin", "s@gou!n", "s@gou1n", "s@gouin", "s@l@ud", "s@l0p", "s@l0p@rd", "s@l0p3", "s@l0p3r13", "s@l0p3ri3", "s@l0pe", "s@l3", "s@le", "s@lop", "s@lop@rd", "s@lop3", "s@lop3ri3", "s@lope", "s@loperie", "s@tr0u!ll3", "s@tr0u!lle", "s@tr0u1ll3", "s@tr0u1lle", "s@tr0uill3", "s@tr0uille", "s@trou!ll3", "s@trou!lle", "s@trou1ll3", "s@trou1lle", "s@trouill3", "s@trouille", "s0tt!s3ux", "s0tt!seux", "s0tt1s3ux", "s0tt1seux", "s0ttis3ux", "s0ttiseux", "s0us-m3rd3", "s0us-merde", "s3nt-l@-p!ss3", "s3nt-l@-p1ss3", "s3nt-l@-piss3", "s3nt-la-p!ss3", "s3nt-la-p1ss3", "s3nt-la-piss3", "sag0u!n", "sag0u1n", "sag0uin", "sagou!n", "sagou1n", "sagouin", "sal0p", "sal0p3", "sal0pard", "sal0pe", "sal0perie", "sal3", "salaud", "sale", "salop", "salop3", "salop3ri3", "salopard", "salope", "saloper1e", "saloperie", "satr0u!ll3", "satr0u!lle", "satr0u1ll3", "satr0u1lle", "satr0uill3", "satr0uille", "satrou!ll3", "satrou!lle", "satrou1ll3", "satrou1lle", "satrouill3", "satrouille", "schb3b", "schbeb", "schl3u", "schleu", "schn0c", "schn0ck", "schn0qu3", "schn0que", "schnoc", "schnock", "schnoqu3", "schnoque", "sent-l@-p!sse", "sent-l@-p1sse", "sent-l@-pisse", "sent-la-p!sse", "sent-la-p1sse", "sent-la-pisse", "sott!s3ux", "sott!seux", "sott1s3ux", "sott1seux", "sottis3ux", "sottiseux", "sous-m3rd3", "sous-merde", "st3@r!qu3", "st3@r1qu3", "st3@riqu3", "st3ar!qu3", "st3ar1qu3", "st3ariqu3", "ste@r!qu3", "st\xE9@r!qu3", "ste@r!que", "st\xE9@r!que", "ste@r1qu3", "st\xE9@r1qu3", "ste@r1que", "st\xE9@r1que", "ste@riqu3", "st\xE9@riqu3", "ste@rique", "st\xE9@rique", "stear!qu3", "st\xE9ar!qu3", "stear!que", "st\xE9ar!que", "stear1qu3", "st\xE9ar1qu3", "stear1que", "st\xE9ar1que", "steariqu3", "st\xE9ariqu3", "stearique", "st\xE9arique", "t@f!0l3", "t@f!0le", "t@f!ol3", "t@f!ole", "t@f10l3", "t@f10le", "t@f1ol3", "t@f1ole", "t@fi0l3", "t@fi0le", "t@fiol3", "t@fiole", "t@nt0u53r!3", "t@nt0u53r13", "t@nt0u53ri3", "t@nt0u5er!e", "t@nt0u5er1e", "t@nt0u5erie", "t@nt0us3r!3", "t@nt0us3r13", "t@nt0us3ri3", "t@nt0user!e", "t@nt0user1e", "t@nt0userie", "t@nt0uz3", "t@nt0uze", "t@ntou53r!3", "t@ntou53r13", "t@ntou53ri3", "t@ntou5er!e", "t@ntou5er1e", "t@ntou5erie", "t@ntous3r!3", "t@ntous3r13", "t@ntous3ri3", "t@ntouser!e", "t@ntouser1e", "t@ntouserie", "t@ntouz3", "t@ntouze", "t@p3tt3", "t@pette", "t@rl0uz3", "t@rl0uze", "t@rlouz3", "t@rlouze", "t0c@rd", "t0card", "t3b3", "t3be", "t3b\xE9", "t3t3ux", "t3ub3", "t3ube", "t3ub\xE9", "taf!0l3", "taf!0le", "taf!ol3", "taf!ole", "taf10l3", "taf10le", "taf1ol3", "taf1ole", "tafi0l3", "tafi0le", "tafiol3", "tafiole", "tant0u53r!3", "tant0u53r13", "tant0u53ri3", "tant0u5er!e", "tant0u5er1e", "tant0u5erie", "tant0us3r!3", "tant0us3r13", "tant0us3ri3", "tant0user!e", "tant0user1e", "tant0userie", "tant0uz3", "tant0uze", "tantou53r!3", "tantou53r13", "tantou53ri3", "tantou5er!e", "tantou5er1e", "tantou5erie", "tantous3r!3", "tantous3r13", "tantous3ri3", "tantouser!e", "tantouser1e", "tantouserie", "tantouz3", "tantouze", "tap3tt3", "tapette", "tarl0uz3", "tarl0uze", "tarlouz3", "tarlouze", "tebe", "teb\xE9", "tet3ux", "t\xE9t3ux", "teteux", "t\xE9teux", "teube", "teub\xE9", "toc@rd", "tocard", "tr@!n33", "tr@!nee", "tr@1n33", "tr@1nee", "tr@in33", "tr@\xEEn33", "tr@\xEEne3", "tr@\xEEn\xE93", "tr@inee", "tr@\xEEnee", "tr@\xEEn\xE9e", "tr0uduc", "tra!n33", "tra!nee", "tra1n33", "tra1nee", "train33", "tra\xEEn33", "tra\xEEne3", "tra\xEEn\xE93", "trainee", "tra\xEEnee", "tra\xEEn\xE9e", "trouduc", "tru!@553", "tru!@55e", "tru!@ss3", "tru!@sse", "tru!a553", "tru!a55e", "tru!ass3", "tru!asse", "tru1@553", "tru1@55e", "tru1@ss3", "tru1@sse", "tru1a553", "tru1a55e", "tru1ass3", "tru1asse", "trui@553", "trui@55e", "trui@ss3", "trui@sse", "truia553", "truia55e", "truiass3", "truiasse", "v!3d@53", "v!3d@s3", "v!3da53", "v!3das3", "v!3r", "v!d3-c0u!ll35", "v!d3-c0u!ll3s", "v!d3-cou!ll35", "v!d3-cou!ll3s", "v!de-c0u!lle5", "v!de-c0u!lles", "v!de-cou!lle5", "v!de-cou!lles", "v!\xE9d@53", "v!ed@5e", "v!\xE9d@5e", "v!ed@s3", "v!\xE9d@s3", "v!ed@se", "v!\xE9d@se", "v!eda53", "v!\xE9da53", "v!eda5e", "v!\xE9da5e", "v!edas3", "v!\xE9das3", "v!edase", "v!\xE9dase", "v!er", "v@ur!3n", "v@ur!en", "v@ur13n", "v@ur1en", "v@uri3n", "v@urien", "v13d@53", "v13d@s3", "v13da53", "v13das3", "v13r", "v1d3-c0u1ll35", "v1d3-c0u1ll3s", "v1d3-cou1ll35", "v1d3-cou1ll3s", "v1de-c0u1lle5", "v1de-c0u1lles", "v1de-cou1lle5", "v1de-cou1lles", "v1ed@53", "v1\xE9d@53", "v1ed@5e", "v1\xE9d@5e", "v1ed@s3", "v1\xE9d@s3", "v1ed@se", "v1\xE9d@se", "v1eda53", "v1\xE9da53", "v1eda5e", "v1\xE9da5e", "v1edas3", "v1\xE9das3", "v1edase", "v1\xE9dase", "v1er", "vaur!3n", "vaur!en", "vaur13n", "vaur1en", "vauri3n", "vaurien", "vi3d@53", "vi3d@s3", "vi3da53", "vi3das3", "vi3r", "vid3-c0uill35", "vid3-c0uill3s", "vid3-couill35", "vid3-couill3s", "vide-c0uille5", "vide-c0uilles", "vide-couille5", "vide-couilles", "vied@53", "vi\xE9d@53", "vied@5e", "vi\xE9d@5e", "vied@s3", "vi\xE9d@s3", "vied@se", "vi\xE9d@se", "vieda53", "vi\xE9da53", "vieda5e", "vi\xE9da5e", "viedas3", "vi\xE9das3", "viedase", "vi\xE9dase", "vier", "x3r0p!n3ur", "x3r0p1n3ur", "x3r0pin3ur", "x3rop!n3ur", "x3rop1n3ur", "x3ropin3ur", "xer0p!n3ur", "x\xE9r0p!n3ur", "xer0p!neur", "x\xE9r0p!neur", "xer0p1n3ur", "x\xE9r0p1n3ur", "xer0p1neur", "x\xE9r0p1neur", "xer0pin3ur", "x\xE9r0pin3ur", "xer0pineur", "x\xE9r0pineur", "xerop!n3ur", "x\xE9rop!n3ur", "xerop!neur", "x\xE9rop!neur", "xerop1n3ur", "x\xE9rop1n3ur", "xerop1neur", "x\xE9rop1neur", "xeropin3ur", "x\xE9ropin3ur", "xeropineur", "x\xE9ropineur", "y0ud", "y0up!n", "y0up!n!5@t!0n", "y0up!n!5at!0n", "y0up!n!s@t!0n", "y0up!n!sat!0n", "y0up!n3", "y0up!ne", "y0up1n", "y0up1n15@t10n", "y0up1n15at10n", "y0up1n1s@t10n", "y0up1n1sat10n", "y0up1n3", "y0up1ne", "y0upin", "y0upin3", "y0upine", "y0upini5@ti0n", "y0upini5ati0n", "y0upinis@ti0n", "y0upinisati0n", "y0utr3", "y0utre", "y3ul3", "yeule", "youd", "youp!n", "youp!n!5@t!on", "youp!n!5at!on", "youp!n!s@t!on", "youp!n!sat!on", "youp!n3", "youp!ne", "youp1n", "youp1n15@t1on", "youp1n15at1on", "youp1n1s@t1on", "youp1n1sat1on", "youp1n3", "youp1ne", "youpin", "youpin3", "youpine", "youpini5@tion", "youpini5ation", "youpinis@tion", "youpinisation", "youtr3", "youtre", "zgu3gu3", "zguegu3", "zgu\xE8gu3", "zguegue", "zgu\xE8gue"];
+// core/rule-loader.ts
+import * as fs from "fs";
+import * as path2 from "path";
+import * as os from "os";
+
+// core/types/analytics-types.ts
+var WORK_TYPES = ["feature", "bug fix", "refactor", "code review", "docs", "test", "style", "config", "other"];
+var SKU_BUDGETS = {
+  "pro": 300,
+  "pro-plus": 1500,
+  "business": 300,
+  "enterprise": 1e3
+};
+var PRACTICE_GROUPS = {
+  "prompt-quality": "Prompt Quality",
+  "session-hygiene": "Session Hygiene",
+  "code-review": "Code Review",
+  "tool-mastery": "Tool Mastery",
+  "context-management": "Context Management"
+};
+
+// core/types/insights-types.ts
+var SESSION_INTENTS = ["Planning", "Implementation", "Debugging", "Review", "Exploration"];
+
+// core/rule-parser.ts
+function parseNestedValue(line, nestedObj) {
+  const colonIdx = line.indexOf(":");
+  const k = line.substring(0, colonIdx).trim();
+  const v = line.substring(colonIdx + 1).trim();
+  if (v.startsWith("[") && v.endsWith("]")) {
+    nestedObj[k] = v.slice(1, -1).split(",").map((s) => s.trim().replaceAll(/^['"]|['"]$/g, ""));
+    return;
   }
-});
-
-// node_modules/french-badwords-list/dist/regexp.js
-var require_regexp = __commonJS({
-  "node_modules/french-badwords-list/dist/regexp.js"(exports, module) {
-    module.exports = /\b(!mb3c!l3|!mbec!l3|!mbéc!l3|!mbec!le|!mbéc!le|@brut!|@brut1|@bruti|@nd0u!ll3|@nd0u!lle|@nd0u1ll3|@nd0u1lle|@nd0uill3|@nd0uille|@ndou!ll3|@ndou!lle|@ndou1ll3|@ndou1lle|@ndouill3|@ndouille|@v0rt0n|@vorton|1mb3c1l3|1mbec1l3|1mbéc1l3|1mbec1le|1mbéc1le|35p!ng0!n|35p!ngo!n|35p1ng01n|35p1ngo1n|35ping0in|35pingoin|3mm@nch3|3mm@nche|3mm@nché|3mm3rd3r|3mm3rd3u53|3mm3rd3ur|3mm3rd3us3|3mmanch3|3mmanche|3mmanché|3mp@f3|3mp@fe|3mp@fé|3mp@p@0ut3|3mp@p@0ute|3mp@p@0uté|3mp@p@out3|3mp@p@oute|3mp@p@outé|3mpaf3|3mpafe|3mpafé|3mpapa0ut3|3mpapa0ute|3mpapa0uté|3mpapaout3|3mpapaoute|3mpapaouté|3ncul3|3ncul3r|3ncul3ur|3ncule|3nculé|3nf0!r3|3nf0!re|3nf0!ré|3nf01r3|3nf01re|3nf01ré|3nf0ir3|3nf0ire|3nf0iré|3nflur3|3nfo!r3|3nfo!re|3nfo!ré|3nfo1r3|3nfo1re|3nfo1ré|3nfoir3|3nfoire|3nfoiré|3nv@53l!n3ur|3nv@53l1n3ur|3nv@53lin3ur|3nv@s3l!n3ur|3nv@s3l1n3ur|3nv@s3lin3ur|3nva53l!n3ur|3nva53l1n3ur|3nva53lin3ur|3nvas3l!n3ur|3nvas3l1n3ur|3nvas3lin3ur|3p@!5|3p@!s|3p@15|3p@1s|3p@i5|3p@is|3pa!5|3pa!s|3pa15|3pa1s|3pai5|3pais|3sp!ng0!n|3sp!ngo!n|3sp1ng01n|3sp1ngo1n|3sping0in|3spingoin|3tr0n|3tron|5@g0u!n|5@g0u1n|5@g0uin|5@gou!n|5@gou1n|5@gouin|5@l@ud|5@l0p|5@l0p@rd|5@l0p3|5@l0pe|5@l3|5@le|5@lop|5@lop@rd|5@lop3|5@lope|5@tr0u!ll3|5@tr0u!lle|5@tr0u1ll3|5@tr0u1lle|5@tr0uill3|5@tr0uille|5@trou!ll3|5@trou!lle|5@trou1ll3|5@trou1lle|5@trouill3|5@trouille|50tt!53ux|50tt!5eux|50tt153ux|50tt15eux|50tti53ux|50tti5eux|50u5-m3rd3|50u5-merde|53nt-l@-p!553|53nt-l@-p1553|53nt-l@-pi553|53nt-la-p!553|53nt-la-p1553|53nt-la-pi553|5ag0u!n|5ag0u1n|5ag0uin|5agou!n|5agou1n|5agouin|5al0p|5al0p3|5al0pard|5al0pe|5al3|5alaud|5ale|5alop|5alop3|5alopard|5alope|5atr0u!ll3|5atr0u!lle|5atr0u1ll3|5atr0u1lle|5atr0uill3|5atr0uille|5atrou!ll3|5atrou!lle|5atrou1ll3|5atrou1lle|5atrouill3|5atrouille|5chb3b|5chbeb|5chl3u|5chleu|5chn0c|5chn0ck|5chn0qu3|5chn0que|5chnoc|5chnock|5chnoqu3|5chnoque|5ent-l@-p!55e|5ent-l@-p155e|5ent-l@-pi55e|5ent-la-p!55e|5ent-la-p155e|5ent-la-pi55e|5ott!53ux|5ott!5eux|5ott153ux|5ott15eux|5otti53ux|5otti5eux|5ou5-m3rd3|5ou5-merde|5t3@r!qu3|5t3@r1qu3|5t3@riqu3|5t3ar!qu3|5t3ar1qu3|5t3ariqu3|5té@r!qu3|5te@r!que|5té@r!que|5te@r1qu3|5té@r1qu3|5te@r1que|5té@r1que|5te@riqu3|5té@riqu3|5te@rique|5té@rique|5tear!qu3|5téar!qu3|5tear!que|5téar!que|5tear1qu3|5téar1qu3|5tear1que|5téar1que|5teariqu3|5téariqu3|5tearique|5téarique|abrut!|abrut1|abruti|and0u!ll3|and0u!lle|and0u1ll3|and0u1lle|and0uill3|and0uille|andou!ll3|andou!lle|andou1ll3|andou1lle|andouill3|andouille|av0rt0n|avorton|b!@tch|b!atch|b!c0t|b!cot|b!t3|b!t3mb0!5|b!t3mb0!s|b!t3mbo!5|b!t3mbo!s|b!te|b!temb0!5|b!temb0!s|b!tembo!5|b!tembo!s|b@t@rd|b0rd3l|b0rdel|b0uff0n|b0ugn0ul|B0ugn0ul!3|b0ugn0ul!5@t!0n|b0ugn0ul!53r|b0ugn0ul!5at!0n|b0ugn0ul!5er|B0ugn0ul!e|b0ugn0ul!s@t!0n|b0ugn0ul!s3r|b0ugn0ul!sat!0n|b0ugn0ul!ser|B0ugn0ul13|b0ugn0ul15@t10n|b0ugn0ul153r|b0ugn0ul15at10n|b0ugn0ul15er|B0ugn0ul1e|b0ugn0ul1s@t10n|b0ugn0ul1s3r|b0ugn0ul1sat10n|b0ugn0ul1ser|b0ugn0ul3|b0ugn0ule|B0ugn0uli3|b0ugn0uli5@ti0n|b0ugn0uli53r|b0ugn0uli5ati0n|b0ugn0uli5er|B0ugn0ulie|b0ugn0ulis@ti0n|b0ugn0ulis3r|b0ugn0ulisati0n|b0ugn0uliser|b0ugr3|b0ugre|b0uk@k|b0ukak|b0un!0ul|b0un10ul|b0uni0ul|b0urd!ll3|b0urd!lle|b0urd1ll3|b0urd1lle|b0urdill3|b0urdille|b0us3ux|b0useux|b1@tch|b1atch|b1c0t|b1cot|b1t3|b1t3mb015|b1t3mb01s|b1t3mbo15|b1t3mbo1s|b1te|b1temb015|b1temb01s|b1tembo15|b1tembo1s|b3@uf|b3auf|bât@rd|batard|bâtard|be@uf|beauf|bi@tch|biatch|bic0t|bicot|bit3|bit3mb0i5|bit3mb0is|bit3mboi5|bit3mbois|bite|bitemb0i5|bitemb0is|bitemboi5|bitembois|bord3l|bordel|bouffon|bougnoul|Bougnoul!3|bougnoul!5@t!on|bougnoul!53r|bougnoul!5at!on|bougnoul!5er|Bougnoul!e|bougnoul!s@t!on|bougnoul!s3r|bougnoul!sat!on|bougnoul!ser|Bougnoul13|bougnoul15@t1on|bougnoul153r|bougnoul15at1on|bougnoul15er|Bougnoul1e|bougnoul1s@t1on|bougnoul1s3r|bougnoul1sat1on|bougnoul1ser|bougnoul3|bougnoule|Bougnouli3|bougnouli5@tion|bougnouli53r|bougnouli5ation|bougnouli5er|Bougnoulie|bougnoulis@tion|bougnoulis3r|bougnoulisation|bougnouliser|bougr3|bougre|bouk@k|boukak|boun!oul|boun1oul|bounioul|bourd!ll3|bourd!lle|bourd1ll3|bourd1lle|bourdill3|bourdille|bous3ux|bouseux|br!53-burn35|br!5e-burne5|br!s3-burn3s|br!se-burnes|br@nl3r|br@nl3ur|br@nler|br@nleur|br@nqu3|br@nque|br153-burn35|br15e-burne5|br1s3-burn3s|br1se-burnes|branl3r|branl3ur|branler|branleur|branqu3|branque|bri53-burn35|bri5e-burne5|bris3-burn3s|brise-burnes|c@553-b0nb0n|c@553-bonbon|c@553-c0u!ll3|c@553-c0u!ll35|c@553-c0u1ll3|c@553-c0u1ll35|c@553-c0uill3|c@553-c0uill35|c@553-cou!ll3|c@553-cou!ll35|c@553-cou1ll3|c@553-cou1ll35|c@553-couill3|c@553-couill35|c@55e-b0nb0n|c@55e-bonbon|c@55e-c0u!lle|c@55e-c0u!lle5|c@55e-c0u1lle|c@55e-c0u1lle5|c@55e-c0uille|c@55e-c0uille5|c@55e-cou!lle|c@55e-cou!lle5|c@55e-cou1lle|c@55e-cou1lle5|c@55e-couille|c@55e-couille5|c@c0u|c@cou|c@fr3|c@fre|c@ld0ch3|c@ld0che|c@ldoch3|c@ldoche|c@ss3-b0nb0n|c@ss3-bonbon|c@ss3-c0u!ll3|c@ss3-c0u!ll3s|c@ss3-c0u1ll3|c@ss3-c0u1ll3s|c@ss3-c0uill3|c@ss3-c0uill3s|c@ss3-cou!ll3|c@ss3-cou!ll3s|c@ss3-cou1ll3|c@ss3-cou1ll3s|c@ss3-couill3|c@ss3-couill3s|c@sse-b0nb0n|c@sse-bonbon|c@sse-c0u!lle|c@sse-c0u!lles|c@sse-c0u1lle|c@sse-c0u1lles|c@sse-c0uille|c@sse-c0uilles|c@sse-cou!lle|c@sse-cou!lles|c@sse-cou1lle|c@sse-cou1lles|c@sse-couille|c@sse-couilles|c0ch3|c0che|c0n|c0n@553|c0n@55e|c0n@rd|c0n@ss3|c0n@sse|c0n5|c0na553|c0na55e|c0nard|c0nass3|c0nasse|c0nch!3r|c0nch!er|c0nch13r|c0nch1er|c0nchi3r|c0nchier|c0nn@553|c0nn@55e|c0nn@rd|c0nn@rd3|c0nn@rde|c0nn@ss3|c0nn@sse|c0nn3|c0nna553|c0nna55e|c0nnard|c0nnard3|c0nnarde|c0nnass3|c0nnasse|c0nne|c0ns|c0u1ll0n|c0u1ll0nn3r|c0u1ll3|c0u1ll3s|c0uill0n|c0uill0nn3r|c0uill0nner|c0uill3|c0uill3s|c0uille|c0uilles|c0un!fl3|c0un!fle|c0un1fl3|c0un1fle|c0unifl3|c0unifle|c0urt@ud|c0urtaud|ca553-b0nb0n|ca553-bonbon|ca553-c0u!ll3|ca553-c0u!ll35|ca553-c0u1ll3|ca553-c0u1ll35|ca553-c0uill3|ca553-c0uill35|ca553-cou!ll3|ca553-cou!ll35|ca553-cou1ll3|ca553-cou1ll35|ca553-couill3|ca553-couill35|ca55e-b0nb0n|ca55e-bonbon|ca55e-c0u!lle|ca55e-c0u!lle5|ca55e-c0u1lle|ca55e-c0u1lle5|ca55e-c0uille|ca55e-c0uille5|ca55e-cou!lle|ca55e-cou!lle5|ca55e-cou1lle|ca55e-cou1lle5|ca55e-couille|ca55e-couille5|cac0u|cacou|cafr3|cafre|cald0ch3|cald0che|caldoch3|caldoche|cass3-b0nb0n|cass3-bonbon|cass3-c0u!ll3|cass3-c0u!ll3s|cass3-c0u1ll3|cass3-c0u1ll3s|cass3-c0uill3|cass3-c0uill3s|cass3-cou!ll3|cass3-cou!ll3s|cass3-cou1ll3|cass3-cou1ll3s|cass3-couill3|cass3-couill3s|casse-b0nb0n|casse-bonbon|casse-c0u!lle|casse-c0u!lles|casse-c0u1lle|casse-c0u1lles|casse-c0uille|casse-c0uilles|casse-cou!lle|casse-cou!lles|casse-cou1lle|casse-cou1lles|casse-couille|casse-couilles|ch!3nn@553|ch!3nn@ss3|ch!3nna553|ch!3nnass3|ch!3r|ch!enn@55e|ch!enn@sse|ch!enna55e|ch!ennasse|ch!er|ch!n3t0c|ch!n3t0qu3|ch!n3toc|ch!n3toqu3|ch!net0c|ch!net0que|ch!netoc|ch!netoque|ch!nt0k|ch!ntok|ch@ch@r|ch@g@553|ch@g@55e|ch@g@ss3|ch@g@sse|ch@uff@rd|ch13nn@553|ch13nn@ss3|ch13nna553|ch13nnass3|ch13r|ch13ur|ch13urs|ch1enn@55e|ch1enn@sse|ch1enna55e|ch1ennasse|ch1er|ch1eur|ch1eurs|ch1n3t0c|ch1n3t0qu3|ch1n3toc|ch1n3toqu3|ch1net0c|ch1net0que|ch1netoc|ch1netoque|ch1nt0k|ch1ntok|chachar|chaga553|chaga55e|chagass3|chagasse|chauffard|chi3nn@553|chi3nn@ss3|chi3nna553|chi3nnass3|chi3r|chi3ur|chi3urs|chienn@55e|chienn@sse|chienna55e|chiennasse|chier|chieur|chieurs|chin3t0c|chin3t0qu3|chin3toc|chin3toqu3|chinet0c|chinet0que|chinetoc|chinetoque|chint0k|chintok|chl3uh|chleuh|chn0qu3|chn0que|chnoqu3|chnoque|coch3|coche|con|con@553|con@55e|con@rd|con@ss3|con@sse|con5|cona553|cona55e|conard|conass3|conasse|conch!3r|conch!er|conch13r|conch1er|conchi3r|conchier|conn@553|conn@55e|conn@rd|conn@rd3|conn@rde|conn@ss3|conn@sse|conn3|conna553|conna55e|connard|connard3|connarde|connass3|connasse|conne|cons|cou1lle|cou1lles|cou1llon|cou1llonner|couill3|couill3s|couille|couilles|couillon|couillonn3r|couillonner|coun!fl3|coun!fle|coun1fl3|coun1fle|counifl3|counifle|court@ud|courtaud|cr!cr!|cr0tt3|cr0tte|cr0tté|cr0u!ll@t|cr0u!ll3|cr0u!llat|cr0u!lle|cr0u1ll@t|cr0u1ll3|cr0u1llat|cr0u1lle|cr0uill@t|cr0uill3|cr0uillat|cr0uille|cr0ût0n|cr1cr1|cr3t!n|cr3t1n|cr3tin|cr3v@rd|cr3vard|cr3vur3|cret!n|crét!n|cret1n|crét1n|cretin|crétin|crev@rd|crevard|crevure|cricri|crott3|crotte|crotté|crou!ll@t|crou!ll3|crou!llat|crou!lle|crou1ll@t|crou1ll3|crou1llat|crou1lle|crouill@t|crouill3|crouillat|crouille|croûton|cul|d3b!l3|d3b1l3|d3bil3|d3gu3l@ss3|d3gu3lass3|d3m3rd3r|deb!l3|déb!l3|deb!le|déb!le|deb1l3|déb1l3|deb1le|déb1le|debil3|débil3|debile|débile|déguel@sse|deguelasse|déguelasse|demerder|démerder|dr0u!ll3|dr0u!lle|dr0u1ll3|dr0u1lle|dr0uill3|dr0uille|drou!ll3|drou!lle|drou1ll3|drou1lle|drouill3|drouille|du schn0c|du schnoc|du5chn0ck|du5chnock|duc0n|duc0nn0t|ducon|duconnot|dug3n0ux|dug3noux|dugen0ux|dugenoux|dugl@nd|dugland|duschn0ck|duschnock|e5p!ng0!n|e5p!ngo!n|e5p1ng01n|e5p1ngo1n|e5ping0in|e5pingoin|emm@nche|emm@nché|emmanche|emmanché|emmerder|emmerdeu5e|emmerdeur|emmerdeuse|emp@fe|emp@fé|emp@p@0ute|emp@p@0uté|emp@p@oute|emp@p@outé|empafe|empafé|empapa0ute|empapa0uté|empapaoute|empapaouté|encule|enculé|enculer|enculeur|enf0!re|enf0!ré|enf01re|enf01ré|enf0ire|enf0iré|enflure|enfo!re|enfo!ré|enfo1re|enfo1ré|enfoire|enfoiré|env@5el!neur|env@5el1neur|env@5elineur|env@sel!neur|env@sel1neur|env@selineur|enva5el!neur|enva5el1neur|enva5elineur|envasel!neur|envasel1neur|envaselineur|ep@!5|ép@!5|ep@!s|ép@!s|ep@15|ép@15|ep@1s|ép@1s|ep@i5|ép@i5|ep@is|ép@is|epa!5|épa!5|epa!s|épa!s|epa15|épa15|epa1s|épa1s|epai5|épai5|epais|épais|esp!ng0!n|esp!ngo!n|esp1ng01n|esp1ngo1n|esping0in|espingoin|etr0n|étr0n|etron|étron|f!0tt3|f!0tte|f!ott3|f!otte|f0ut3ur|f0uteur|f0utr3|f0utre|f10tt3|f10tte|f1ott3|f1otte|f31gn@ss3|f3ign@ss3|f3ignass3|FDP|fe1gnasse|feign@sse|feignasse|fi0tt3|fi0tte|fiott3|fiotte|fout3ur|fouteur|foutr3|foutre|fr!tz|fr1tz|fritz|fum!3r|fum!er|fum13r|fum1er|fumi3r|fumier|g@rc3|g@rce|g@up3|g@upe|G0d0n|g0g0l|g0ï|g0u!ll@nd|g0u!lland|g0u!n3|g0u!ne|g0u1ll@nd|g0u1lland|g0u1n3|g0u1ne|g0uill@nd|g0uilland|g0uin3|g0uine|g0urd3|g0urde|g0urg@nd!n3|g0urg@nd!ne|g0urg@nd1n3|g0urg@nd1ne|g0urg@ndin3|g0urg@ndine|g0urgand!n3|g0urgand!ne|g0urgand1n3|g0urgand1ne|g0urgandin3|g0urgandine|garc3|garce|gaup3|gaupe|GDM|gl@nd|gl@nd0u!ll0u|gl@nd0u1ll0u|gl@nd0uill0u|gl@nd3u53|gl@nd3ur|gl@nd3us3|gl@ndeu5e|gl@ndeur|gl@ndeuse|gl@ndou!llou|gl@ndou1llou|gl@ndouillou|gl@ndu|gland|gland0u!ll0u|gland0u1ll0u|gland0uill0u|gland3u53|gland3ur|gland3us3|glandeu5e|glandeur|glandeuse|glandou!llou|glandou1llou|glandouillou|glandu|gn0ul|gn0ul3|gn0ule|gnoul|gnoul3|gnoule|Godon|gogol|goï|gou!ll@nd|gou!lland|gou!n3|gou!ne|gou1ll@nd|gou1lland|gou1n3|gou1ne|gouill@nd|gouilland|gouin3|gouine|gourd3|gourde|gourg@nd!n3|gourg@nd!ne|gourg@nd1n3|gourg@nd1ne|gourg@ndin3|gourg@ndine|gourgand!n3|gourgand!ne|gourgand1n3|gourgand1ne|gourgandin3|gourgandine|gr0gn@553|gr0gn@55e|gr0gn@ss3|gr0gn@sse|gr0gna553|gr0gna55e|gr0gnass3|gr0gnasse|grogn@553|grogn@55e|grogn@ss3|grogn@sse|grogna553|grogna55e|grognass3|grognasse|gu!nd0ul3|gu!nd0ule|gu!ndoul3|gu!ndoule|gu1nd0ul3|gu1nd0ule|gu1ndoul3|gu1ndoule|gu3n!ch3|gu3n1ch3|gu3nich3|guen!che|guen1che|gueniche|guind0ul3|guind0ule|guindoul3|guindoule|imb3cil3|imbecil3|imbécil3|imbecile|imbécile|j3@n-f0utr3|j3@n-foutr3|j3an-f0utr3|j3an-foutr3|je@n-f0utre|je@n-foutre|jean-f0utre|jean-foutre|k!k00|k!k0u|k!koo|k!kou|k1k00|k1k0u|k1koo|k1kou|kik00|kik0u|kikoo|kikou|Kr@ut|Kraut|l@ch3ux|l@cheux|l@v3tt3|l@vette|l0p3tt3|l0pette|lach3ux|lâch3ux|lacheux|lâcheux|lav3tt3|lavette|lop3tt3|lopette|m!53r@bl3|m!53rabl3|m!5ér@bl3|m!5er@ble|m!5ér@ble|m!5erabl3|m!5érabl3|m!5erable|m!5érable|m!cht0|m!chto|m!n@bl3|m!n@ble|m!nabl3|m!nable|m!nu5|m!nus|m!s3r@bl3|m!s3rabl3|m!ser@bl3|m!sér@bl3|m!ser@ble|m!sér@ble|m!serabl3|m!sérabl3|m!serable|m!sérable|m@g0t|m@got|m@k0um3|m@k0ume|m@k0umé|m@koum3|m@koume|m@koumé|m@nch3|m@nche|m@ng3-m3rd3|m@nge-merde|m@rch@nd0t|m@rch@ndot|m@rg0u!ll!5t3|m@rg0u!ll!5te|m@rg0u!ll!st3|m@rg0u!ll!ste|m@rg0u1ll15t3|m@rg0u1ll15te|m@rg0u1ll1st3|m@rg0u1ll1ste|m@rg0uilli5t3|m@rg0uilli5te|m@rg0uillist3|m@rg0uilliste|m@rgou!ll!5t3|m@rgou!ll!5te|m@rgou!ll!st3|m@rgou!ll!ste|m@rgou1ll15t3|m@rgou1ll15te|m@rgou1ll1st3|m@rgou1ll1ste|m@rgouilli5t3|m@rgouilli5te|m@rgouillist3|m@rgouilliste|m@uv!3tt3|m@uv!ette|m@uv13tt3|m@uv1ette|m@uvi3tt3|m@uviette|m0!n@!ll3|m0!n@!lle|m0!n5-qu3-r!3n|m0!n5-que-r!en|m0!na!ll3|m0!na!lle|m0!ns-qu3-r!3n|m0!ns-que-r!en|m01n@1ll3|m01n@1lle|m01n5-qu3-r13n|m01n5-que-r1en|m01na1ll3|m01na1lle|m01ns-qu3-r13n|m01ns-que-r1en|m0in@ill3|m0in@ille|m0in5-qu3-ri3n|m0in5-que-rien|m0inaill3|m0inaille|m0ins-qu3-ri3n|m0ins-que-rien|m0n@c@!ll3|m0n@c@!lle|m0n@c@1ll3|m0n@c@1lle|m0n@c@ill3|m0n@c@ille|m0naca!ll3|m0naca!lle|m0naca1ll3|m0naca1lle|m0nacaill3|m0nacaille|m0r!c@ud|m0r!caud|m0r1c@ud|m0r1caud|m0ric@ud|m0ricaud|m153r@bl3|m153rabl3|m15er@bl3|m15ér@bl3|m15er@ble|m15ér@ble|m15erabl3|m15érabl3|m15erable|m15érable|m1cht0|m1chto|m1n@bl3|m1n@ble|m1nabl3|m1nable|m1nu5|m1nus|m1s3r@bl3|m1s3rabl3|m1ser@bl3|m1sér@bl3|m1ser@ble|m1sér@ble|m1serabl3|m1sérabl3|m1serable|m1sérable|m3rd@!ll0n|m3rd@!ll3|m3rd@!llon|m3rd@1ll0n|m3rd@1ll3|m3rd@1llon|m3rd@ill0n|m3rd@ill3|m3rd@illon|m3rd0u!ll@rd|m3rd0u!llard|m3rd0u1ll@rd|m3rd0u1llard|m3rd0uill@rd|m3rd0uillard|m3rd3|m3rd3ux|m3rda!ll0n|m3rda!ll3|m3rda!llon|m3rda1ll0n|m3rda1ll3|m3rda1llon|m3rdaill0n|m3rdaill3|m3rdaillon|m3rdou!ll@rd|m3rdou!llard|m3rdou1ll@rd|m3rdou1llard|m3rdouill@rd|m3rdouillard|mag0t|magot|mak0um3|mak0ume|mak0umé|makoum3|makoume|makoumé|manch3|manche|mang3-m3rd3|mange-merde|marchand0t|marchandot|marg0u!ll!5t3|marg0u!ll!5te|marg0u!ll!st3|marg0u!ll!ste|marg0u1ll15t3|marg0u1ll15te|marg0u1ll1st3|marg0u1ll1ste|marg0uilli5t3|marg0uilli5te|marg0uillist3|marg0uilliste|margou!ll!5t3|margou!ll!5te|margou!ll!st3|margou!ll!ste|margou1ll15t3|margou1ll15te|margou1ll1st3|margou1ll1ste|margouilli5t3|margouilli5te|margouillist3|margouilliste|mauv!3tt3|mauv!ette|mauv13tt3|mauv1ette|mauvi3tt3|mauviette|merd@!ll0n|merd@!lle|merd@!llon|merd@1ll0n|merd@1lle|merd@1llon|merd@ill0n|merd@ille|merd@illon|merd0u!ll@rd|merd0u!llard|merd0u1ll@rd|merd0u1llard|merd0uill@rd|merd0uillard|merda!ll0n|merda!lle|merda!llon|merda1ll0n|merda1lle|merda1llon|merdaill0n|merdaille|merdaillon|merde|merdeux|merdou!ll@rd|merdou!llard|merdou1ll@rd|merdou1llard|merdouill@rd|merdouillard|mi53r@bl3|mi53rabl3|mi5er@bl3|mi5ér@bl3|mi5er@ble|mi5ér@ble|mi5erabl3|mi5érabl3|mi5erable|mi5érable|micht0|michto|min@bl3|min@ble|minabl3|minable|minu5|minus|mis3r@bl3|mis3rabl3|miser@bl3|misér@bl3|miser@ble|misér@ble|miserabl3|misérabl3|miserable|misérable|mo!n@!ll3|mo!n@!lle|mo!n5-qu3-r!3n|mo!n5-que-r!en|mo!na!ll3|mo!na!lle|mo!ns-qu3-r!3n|mo!ns-que-r!en|mo1n@1ll3|mo1n@1lle|mo1n5-qu3-r13n|mo1n5-que-r1en|mo1na1ll3|mo1na1lle|mo1ns-qu3-r13n|mo1ns-que-r1en|moin@ill3|moin@ille|moin5-qu3-ri3n|moin5-que-rien|moinaill3|moinaille|moins-qu3-ri3n|moins-que-rien|mon@c@!ll3|mon@c@!lle|mon@c@1ll3|mon@c@1lle|mon@c@ill3|mon@c@ille|monaca!ll3|monaca!lle|monaca1ll3|monaca1lle|monacaill3|monacaille|mor!c@ud|mor!caud|mor1c@ud|mor1caud|moric@ud|moricaud|n!@!53ux|n!@!5eux|n!@!s3ux|n!@!seux|n!@c|n!@k0u3|n!@k0ue|n!@k0ué|n!@kou3|n!@koue|n!@koué|n!a!53ux|n!a!5eux|n!a!s3ux|n!a!seux|n!ac|n!ak0u3|n!ak0ue|n!ak0ué|n!akou3|n!akoue|n!akoué|n!qu3|n!qu3r|n!que|n!quer|n@s3|n@se|n@z3|n@ze|n1@153ux|n1@15eux|n1@1s3ux|n1@1seux|n1@c|n1@k0u3|n1@k0ue|n1@k0ué|n1@kou3|n1@koue|n1@koué|n1a153ux|n1a15eux|n1a1s3ux|n1a1seux|n1ac|n1ak0u3|n1ak0ue|n1ak0ué|n1akou3|n1akoue|n1akoué|n1qu3|n1qu3r|n1que|n1quer|n3gr0|n3gro|nas3|nase|naz3|naze|negr0|négr0|negro|négro|ni@c|ni@i53ux|ni@i5eux|ni@is3ux|ni@iseux|ni@k0u3|ni@k0ue|ni@k0ué|ni@kou3|ni@koue|ni@koué|niac|niai53ux|niai5eux|niais3ux|niaiseux|niak0u3|niak0ue|niak0ué|niakou3|niakoue|niakoué|niqu3|niqu3r|nique|niquer|NTM|p!550u|p!55ou|p!gn0uf|p!gnouf|p!ss0u|p!ssou|p@k05|p@k0s|p@ko5|p@kos|p@n0ufl3|p@n0ufle|p@noufl3|p@noufle|p@t@r!n|p@t@r1n|p@t@rin|p0rc@5|p0rc@553|p0rc@55e|p0rc@s|p0rc@ss3|p0rc@sse|p0rca5|p0rca553|p0rca55e|p0rcas|p0rcass3|p0rcasse|p0uc@v|p0ucav|p0uf|p0uf!@553|p0uf!@55e|p0uf!@ss3|p0uf!@sse|p0uf!a553|p0uf!a55e|p0uf!ass3|p0uf!asse|p0uf1@553|p0uf1@55e|p0uf1@ss3|p0uf1@sse|p0uf1a553|p0uf1a55e|p0uf1ass3|p0uf1asse|p0uff!@553|p0uff!@55e|p0uff!@ss3|p0uff!@sse|p0uff!a553|p0uff!a55e|p0uff!ass3|p0uff!asse|p0uff1@553|p0uff1@55e|p0uff1@ss3|p0uff1@sse|p0uff1a553|p0uff1a55e|p0uff1ass3|p0uff1asse|p0uffi@553|p0uffi@55e|p0uffi@ss3|p0uffi@sse|p0uffia553|p0uffia55e|p0uffiass3|p0uffiasse|p0ufi@553|p0ufi@55e|p0ufi@ss3|p0ufi@sse|p0ufia553|p0ufia55e|p0ufiass3|p0ufiasse|p0und3|p0unde|p0undé|p0urr!tur3|p0urr!ture|p0urr1tur3|p0urr1ture|p0urritur3|p0urriture|p1550u|p155ou|p1gn0uf|p1gnouf|p1mbêch3|p1mbêche|p1ss0u|p1ss3ux|p1sseux|p1ssou|p3cqu3|p3d@l3|p3d0qu3|p3d3|p3dal3|p3doqu3|p3qu3n@ud|p3qu3naud|p3t|p3t@553|p3t@ss3|p3t3ux|p3ta553|p3tass3|pak05|pak0s|pako5|pakos|pan0ufl3|pan0ufle|panoufl3|panoufle|patar!n|patar1n|patarin|PD|pecque|ped@l3|péd@l3|ped@le|péd@le|ped0qu3|péd0qu3|ped0que|péd0que|pedal3|pédal3|pedale|pédale|pede|pédé|pedoqu3|pédoqu3|pedoque|pédoque|pequ3n@ud|péqu3n@ud|pequ3naud|péqu3naud|pequen@ud|péquen@ud|pequenaud|péquenaud|pet|pét@553|pet@55e|pét@55e|pet@ss3|pét@ss3|pet@sse|pét@sse|peta553|péta553|peta55e|péta55e|petass3|pétass3|petasse|pétasse|peteux|péteux|pi550u|pi55ou|pign0uf|pignouf|pimbêch3|pimbêche|piss0u|piss3ux|pisseux|pissou|pl0uc|pl3utr3|pleutre|plouc|porc@5|porc@553|porc@55e|porc@s|porc@ss3|porc@sse|porca5|porca553|porca55e|porcas|porcass3|porcasse|pouc@v|poucav|pouf|pouf!@553|pouf!@55e|pouf!@ss3|pouf!@sse|pouf!a553|pouf!a55e|pouf!ass3|pouf!asse|pouf1@553|pouf1@55e|pouf1@ss3|pouf1@sse|pouf1a553|pouf1a55e|pouf1ass3|pouf1asse|pouff!@553|pouff!@55e|pouff!@ss3|pouff!@sse|pouff!a553|pouff!a55e|pouff!ass3|pouff!asse|pouff1@553|pouff1@55e|pouff1@ss3|pouff1@sse|pouff1a553|pouff1a55e|pouff1ass3|pouff1asse|pouffi@553|pouffi@55e|pouffi@ss3|pouffi@sse|pouffia553|pouffia55e|pouffiass3|pouffiasse|poufi@553|poufi@55e|poufi@ss3|poufi@sse|poufia553|poufia55e|poufiass3|poufiasse|pound3|pounde|poundé|pourr!tur3|pourr!ture|pourr1tur3|pourr1ture|pourritur3|pourriture|pun@!53|pun@!5e|pun@!s3|pun@!se|pun@153|pun@15e|pun@1s3|pun@1se|pun@i53|pun@i5e|pun@is3|pun@ise|puna!53|puna!5e|puna!s3|puna!se|puna153|puna15e|puna1s3|puna1se|punai53|punai5e|punais3|punaise|put!n|put@!n|put@1n|put@in|put1n|put3|puta!n|puta1n|putain|pute|putin|qu3ut@rd|qu3utard|queut@rd|queutard|r!p0p33|r!p0pe3|r!p0pé3|r!p0pee|r!p0pée|r!pop33|r!pope3|r!popé3|r!popee|r!popée|r@clur3|r@clure|r@t0n|r@ton|r05b!f|r05b1f|r05bif|r0b35p!3rr0t|r0b35p13rr0t|r0b35pi3rr0t|r0b3sp!3rr0t|r0b3sp13rr0t|r0b3spi3rr0t|r0be5p!err0t|r0be5p1err0t|r0be5pierr0t|r0besp!err0t|r0besp1err0t|r0bespierr0t|r0sb!f|r0sb1f|r0sbif|r0ulur3|r0ulure|r1p0p33|r1p0pe3|r1p0pé3|r1p0pee|r1p0pée|r1pop33|r1pope3|r1popé3|r1popee|r1popée|raclur3|raclure|rat0n|raton|rip0p33|rip0pe3|rip0pé3|rip0pee|rip0pée|ripop33|ripope3|ripopé3|ripopee|ripopée|ro5b!f|ro5b1f|ro5bif|rob35p!3rrot|rob35p13rrot|rob35pi3rrot|rob3sp!3rrot|rob3sp13rrot|rob3spi3rrot|robe5p!errot|robe5p1errot|robe5pierrot|robesp!errot|robesp1errot|robespierrot|rosb!f|rosb1f|rosbif|roulur3|roulure|s@g0u!n|s@g0u1n|s@g0uin|s@gou!n|s@gou1n|s@gouin|s@l@ud|s@l0p|s@l0p@rd|s@l0p3|s@l0p3r13|s@l0p3ri3|s@l0pe|s@l3|s@le|s@lop|s@lop@rd|s@lop3|s@lop3ri3|s@lope|s@loperie|s@tr0u!ll3|s@tr0u!lle|s@tr0u1ll3|s@tr0u1lle|s@tr0uill3|s@tr0uille|s@trou!ll3|s@trou!lle|s@trou1ll3|s@trou1lle|s@trouill3|s@trouille|s0tt!s3ux|s0tt!seux|s0tt1s3ux|s0tt1seux|s0ttis3ux|s0ttiseux|s0us-m3rd3|s0us-merde|s3nt-l@-p!ss3|s3nt-l@-p1ss3|s3nt-l@-piss3|s3nt-la-p!ss3|s3nt-la-p1ss3|s3nt-la-piss3|sag0u!n|sag0u1n|sag0uin|sagou!n|sagou1n|sagouin|sal0p|sal0p3|sal0pard|sal0pe|sal0perie|sal3|salaud|sale|salop|salop3|salop3ri3|salopard|salope|saloper1e|saloperie|satr0u!ll3|satr0u!lle|satr0u1ll3|satr0u1lle|satr0uill3|satr0uille|satrou!ll3|satrou!lle|satrou1ll3|satrou1lle|satrouill3|satrouille|schb3b|schbeb|schl3u|schleu|schn0c|schn0ck|schn0qu3|schn0que|schnoc|schnock|schnoqu3|schnoque|sent-l@-p!sse|sent-l@-p1sse|sent-l@-pisse|sent-la-p!sse|sent-la-p1sse|sent-la-pisse|sott!s3ux|sott!seux|sott1s3ux|sott1seux|sottis3ux|sottiseux|sous-m3rd3|sous-merde|st3@r!qu3|st3@r1qu3|st3@riqu3|st3ar!qu3|st3ar1qu3|st3ariqu3|ste@r!qu3|sté@r!qu3|ste@r!que|sté@r!que|ste@r1qu3|sté@r1qu3|ste@r1que|sté@r1que|ste@riqu3|sté@riqu3|ste@rique|sté@rique|stear!qu3|stéar!qu3|stear!que|stéar!que|stear1qu3|stéar1qu3|stear1que|stéar1que|steariqu3|stéariqu3|stearique|stéarique|t@f!0l3|t@f!0le|t@f!ol3|t@f!ole|t@f10l3|t@f10le|t@f1ol3|t@f1ole|t@fi0l3|t@fi0le|t@fiol3|t@fiole|t@nt0u53r!3|t@nt0u53r13|t@nt0u53ri3|t@nt0u5er!e|t@nt0u5er1e|t@nt0u5erie|t@nt0us3r!3|t@nt0us3r13|t@nt0us3ri3|t@nt0user!e|t@nt0user1e|t@nt0userie|t@nt0uz3|t@nt0uze|t@ntou53r!3|t@ntou53r13|t@ntou53ri3|t@ntou5er!e|t@ntou5er1e|t@ntou5erie|t@ntous3r!3|t@ntous3r13|t@ntous3ri3|t@ntouser!e|t@ntouser1e|t@ntouserie|t@ntouz3|t@ntouze|t@p3tt3|t@pette|t@rl0uz3|t@rl0uze|t@rlouz3|t@rlouze|t0c@rd|t0card|t3b3|t3be|t3bé|t3t3ux|t3ub3|t3ube|t3ubé|taf!0l3|taf!0le|taf!ol3|taf!ole|taf10l3|taf10le|taf1ol3|taf1ole|tafi0l3|tafi0le|tafiol3|tafiole|tant0u53r!3|tant0u53r13|tant0u53ri3|tant0u5er!e|tant0u5er1e|tant0u5erie|tant0us3r!3|tant0us3r13|tant0us3ri3|tant0user!e|tant0user1e|tant0userie|tant0uz3|tant0uze|tantou53r!3|tantou53r13|tantou53ri3|tantou5er!e|tantou5er1e|tantou5erie|tantous3r!3|tantous3r13|tantous3ri3|tantouser!e|tantouser1e|tantouserie|tantouz3|tantouze|tap3tt3|tapette|tarl0uz3|tarl0uze|tarlouz3|tarlouze|tebe|tebé|tet3ux|tét3ux|teteux|téteux|teube|teubé|toc@rd|tocard|tr@!n33|tr@!nee|tr@1n33|tr@1nee|tr@in33|tr@în33|tr@îne3|tr@îné3|tr@inee|tr@înee|tr@înée|tr0uduc|tra!n33|tra!nee|tra1n33|tra1nee|train33|traîn33|traîne3|traîné3|trainee|traînee|traînée|trouduc|tru!@553|tru!@55e|tru!@ss3|tru!@sse|tru!a553|tru!a55e|tru!ass3|tru!asse|tru1@553|tru1@55e|tru1@ss3|tru1@sse|tru1a553|tru1a55e|tru1ass3|tru1asse|trui@553|trui@55e|trui@ss3|trui@sse|truia553|truia55e|truiass3|truiasse|v!3d@53|v!3d@s3|v!3da53|v!3das3|v!3r|v!d3-c0u!ll35|v!d3-c0u!ll3s|v!d3-cou!ll35|v!d3-cou!ll3s|v!de-c0u!lle5|v!de-c0u!lles|v!de-cou!lle5|v!de-cou!lles|v!éd@53|v!ed@5e|v!éd@5e|v!ed@s3|v!éd@s3|v!ed@se|v!éd@se|v!eda53|v!éda53|v!eda5e|v!éda5e|v!edas3|v!édas3|v!edase|v!édase|v!er|v@ur!3n|v@ur!en|v@ur13n|v@ur1en|v@uri3n|v@urien|v13d@53|v13d@s3|v13da53|v13das3|v13r|v1d3-c0u1ll35|v1d3-c0u1ll3s|v1d3-cou1ll35|v1d3-cou1ll3s|v1de-c0u1lle5|v1de-c0u1lles|v1de-cou1lle5|v1de-cou1lles|v1ed@53|v1éd@53|v1ed@5e|v1éd@5e|v1ed@s3|v1éd@s3|v1ed@se|v1éd@se|v1eda53|v1éda53|v1eda5e|v1éda5e|v1edas3|v1édas3|v1edase|v1édase|v1er|vaur!3n|vaur!en|vaur13n|vaur1en|vauri3n|vaurien|vi3d@53|vi3d@s3|vi3da53|vi3das3|vi3r|vid3-c0uill35|vid3-c0uill3s|vid3-couill35|vid3-couill3s|vide-c0uille5|vide-c0uilles|vide-couille5|vide-couilles|vied@53|viéd@53|vied@5e|viéd@5e|vied@s3|viéd@s3|vied@se|viéd@se|vieda53|viéda53|vieda5e|viéda5e|viedas3|viédas3|viedase|viédase|vier|x3r0p!n3ur|x3r0p1n3ur|x3r0pin3ur|x3rop!n3ur|x3rop1n3ur|x3ropin3ur|xer0p!n3ur|xér0p!n3ur|xer0p!neur|xér0p!neur|xer0p1n3ur|xér0p1n3ur|xer0p1neur|xér0p1neur|xer0pin3ur|xér0pin3ur|xer0pineur|xér0pineur|xerop!n3ur|xérop!n3ur|xerop!neur|xérop!neur|xerop1n3ur|xérop1n3ur|xerop1neur|xérop1neur|xeropin3ur|xéropin3ur|xeropineur|xéropineur|y0ud|y0up!n|y0up!n!5@t!0n|y0up!n!5at!0n|y0up!n!s@t!0n|y0up!n!sat!0n|y0up!n3|y0up!ne|y0up1n|y0up1n15@t10n|y0up1n15at10n|y0up1n1s@t10n|y0up1n1sat10n|y0up1n3|y0up1ne|y0upin|y0upin3|y0upine|y0upini5@ti0n|y0upini5ati0n|y0upinis@ti0n|y0upinisati0n|y0utr3|y0utre|y3ul3|yeule|youd|youp!n|youp!n!5@t!on|youp!n!5at!on|youp!n!s@t!on|youp!n!sat!on|youp!n3|youp!ne|youp1n|youp1n15@t1on|youp1n15at1on|youp1n1s@t1on|youp1n1sat1on|youp1n3|youp1ne|youpin|youpin3|youpine|youpini5@tion|youpini5ation|youpinis@tion|youpinisation|youtr3|youtre|zgu3gu3|zguegu3|zguègu3|zguegue|zguègue)\b/gi;
+  const num = Number.parseFloat(v);
+  if (!Number.isNaN(num) && String(num) === v) {
+    nestedObj[k] = num;
+    return;
   }
-});
-
-// node_modules/french-badwords-list/dist/index.js
-var require_dist2 = __commonJS({
-  "node_modules/french-badwords-list/dist/index.js"(exports, module) {
-    module.exports = { object: require_object(), array: require_array(), regex: require_regexp() };
+  nestedObj[k] = v.replaceAll(/^['"]|['"]$/g, "");
+}
+function parseTopLevelValue(value) {
+  if (value.startsWith("[") && value.endsWith("]")) {
+    return value.slice(1, -1).split(",").map((s) => s.trim().replaceAll(/^['"]|['"]$/g, ""));
   }
-});
-
-// node_modules/russian-bad-words/dist/russian-bad-words.cjs.production.min.js
-var require_russian_bad_words_cjs_production_min = __commonJS({
-  "node_modules/russian-bad-words/dist/russian-bad-words.cjs.production.min.js"(exports) {
-    "use strict";
-    Object.defineProperty(exports, "__esModule", { value: true });
-    var i = [].concat([{ type: "non qualifying adverb", adverb: "\u0437\u0430\u0435\u0431\u0438\u0441\u044C" }, { type: "non qualifying adverb", adverb: "\u043D\u0430\u0445" }, { type: "non qualifying adverb", adverb: "\u043D\u0430\u0445\u0443\u0439" }, { type: "qualifying adverb", adverb: "\u043E\u0445\u0443\u0435\u043D\u043D\u043E", comparative: "\u043E\u0445\u0443\u0435\u043D\u043D\u0435\u0435", superlative: "\u043E\u0445\u0443\u0435\u043D\u043D\u0435\u0439" }, { type: "qualifying adverb", adverb: "\u0445\u0443\u0451\u0432\u043E", comparative: "\u0445\u0443\u0451\u0432\u0435\u0435", superlative: "\u0445\u0443\u0451\u0432\u0435\u0439\u0448\u0435" }], [{ type: "interjection", interjection: "\u0431\u043B\u044F" }, { type: "interjection", interjection: "\u0431\u043B\u044F\u0442\u044C" }, { type: "interjection", interjection: "\u0451\u0431\u0430" }, { type: "interjection", interjection: "\u0451\u043F\u0442" }], [{ type: "noun", nominativeSingular: "\u0431\u043B\u044F\u0434\u044C", genitiveSingular: "\u0431\u043B\u044F\u0434\u0438", dativeSingular: "\u0431\u043B\u044F\u0434\u0438", accusativeSingular: "\u0431\u043B\u044F\u0434\u044C", instrumentalSingular: "\u0431\u043B\u044F\u0434\u044C\u044E", prepositionalSingular: "\u0431\u043B\u044F\u0434\u0438", nominativePlural: "\u0431\u043B\u044F\u0434\u0438", genitivePlural: "\u0431\u043B\u044F\u0434\u0435\u0439", dativePlural: "\u0431\u043B\u044F\u0434\u044F\u043C", accusativePlural: "\u0431\u043B\u044F\u0434\u0435\u0439", instrumentalPlural: "\u0431\u043B\u044F\u0434\u044F\u043C\u0438", prepositionalPlural: "\u0431\u043B\u044F\u0434\u044F\u0445" }, { type: "noun", nominativeSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431", genitiveSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0430", dativeSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0443", accusativeSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0430", instrumentalSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u043E\u043C", prepositionalSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0435", nominativePlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u044B", genitivePlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u043E\u0432", dativePlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0430\u043C", accusativePlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u043E\u0432", instrumentalPlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0430\u043C\u0438", prepositionalPlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0430\u0445" }, { type: "singular noun", nominativeSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u0430", genitiveSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u044B", dativeSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u0435", accusativeSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u0443", instrumentalSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u043E\u0439", prepositionalSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u0435" }, { type: "singular noun", nominativeSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u043E", genitiveSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u0430", dativeSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u0443", accusativeSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u043E", instrumentalSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u043E\u043C", prepositionalSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u0435" }, { type: "noun", nominativeSingular: "\u043F\u0438\u0437\u0434\u0430", genitiveSingular: "\u043F\u0438\u0437\u0434\u044B", dativeSingular: "\u043F\u0438\u0437\u0434\u0435", accusativeSingular: "\u043F\u0438\u0437\u0434\u0443", instrumentalSingular: "\u043F\u0438\u0437\u0434\u043E\u0439", prepositionalSingular: "\u043F\u0438\u0437\u0434\u0435", nominativePlural: "\u043F\u0438\u0437\u0434\u044B", genitivePlural: "\u043F\u0438\u0437\u0434", dativePlural: "\u043F\u0438\u0437\u0434\u0430\u043C", accusativePlural: "\u043F\u0438\u0437\u0434\u044B", instrumentalPlural: "\u043F\u0438\u0437\u0434\u0430\u043C\u0438", prepositionalPlural: "\u043F\u0438\u0437\u0434\u0430\u0445" }, { type: "noun", nominativeSingular: "\u043F\u0438\u0437\u0434\u0435\u0446", genitiveSingular: "\u043F\u0438\u0437\u0434\u0435\u0446\u0430", dativeSingular: "\u043F\u0438\u0437\u0434\u0435\u0446\u0443", accusativeSingular: "\u043F\u0438\u0437\u0434\u0435\u0446", instrumentalSingular: "\u043F\u0438\u0437\u0434\u0435\u0446\u043E\u043C", prepositionalSingular: "\u043F\u0438\u0437\u0434\u0435\u0446\u0435", nominativePlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u044B", genitivePlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u043E\u0432", dativePlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u0430\u043C", accusativePlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u044B", instrumentalPlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u0430\u043C\u0438", prepositionalPlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u0430\u0445" }, { type: "noun", nominativeSingular: "\u0441\u0443\u043A\u0430", genitiveSingular: "\u0441\u0443\u043A\u0438", dativeSingular: "\u0441\u0443\u043A\u0435", accusativeSingular: "\u0441\u0443\u043A\u0443", instrumentalSingular: "\u0441\u0443\u043A\u043E\u0439", prepositionalSingular: "\u0441\u0443\u043A\u0435", nominativePlural: "\u0441\u0443\u043A\u0438", genitivePlural: "\u0441\u0443\u043A", dativePlural: "\u0441\u0443\u043A\u0430\u043C", accusativePlural: "\u0441\u0443\u043A", instrumentalPlural: "\u0441\u0443\u043A\u0430\u043C\u0438", prepositionalPlural: "\u0441\u0443\u043A\u0430\u0445" }, { type: "noun", nominativeSingular: "\u0445\u0443\u0435\u0442\u0430", genitiveSingular: "\u0445\u0443\u0435\u0442\u044B", dativeSingular: "\u0445\u0443\u0435\u0442\u0435", accusativeSingular: "\u0445\u0443\u0435\u0442\u0443", instrumentalSingular: "\u0445\u0443\u0435\u0442\u043E\u0439", prepositionalSingular: "\u0445\u0443\u0435\u0442\u0435", nominativePlural: "\u0445\u0443\u0435\u0442\u044B", genitivePlural: "\u0445\u0443\u0435\u0442", dativePlural: "\u0445\u0443\u0435\u0442\u0430\u043C", accusativePlural: "\u0445\u0443\u0435\u0442\u044B", instrumentalPlural: "\u0445\u0443\u0435\u0442\u0430\u043C\u0438", prepositionalPlural: "\u0445\u0443\u0435\u0442\u0430\u0445" }, { type: "noun", nominativeSingular: "\u0445\u0443\u0439", genitiveSingular: "\u0445\u0443\u044F", dativeSingular: "\u0445\u0443\u044E", accusativeSingular: "\u0445\u0443\u0439", instrumentalSingular: "\u0445\u0443\u0451\u043C", prepositionalSingular: "\u0445\u0443\u0435", nominativePlural: "\u0445\u0443\u0438", genitivePlural: "\u0445\u0443\u0451\u0432", dativePlural: "\u0445\u0443\u044F\u043C", accusativePlural: "\u0445\u0443\u0438", instrumentalPlural: "\u0445\u0443\u044F\u043C\u0438", prepositionalPlural: "\u0445\u0443\u044F\u0445" }, { type: "singular noun", nominativeSingular: "\u0445\u0443\u0439\u043D\u044F", genitiveSingular: "\u0445\u0443\u0439\u043D\u0438", dativeSingular: "\u0445\u0443\u0439\u043D\u0435", accusativeSingular: "\u0445\u0443\u0439\u043D\u044E", instrumentalSingular: "\u0445\u0443\u0439\u043D\u0451\u0439", prepositionalSingular: "\u0445\u0443\u0439\u043D\u0435" }], [{ type: "imperfective verb", infinitive: "\u0435\u0431\u0430\u0442\u044C", indicativePastSingularMasculine: "\u0435\u0431\u0430\u043B", indicativePastSingularFeminine: "\u0435\u0431\u0430\u043B\u0430", indicativePastSingularNeuter: "\u0435\u0431\u0430\u043B\u043E", indicativePastPlural: "\u0435\u0431\u0430\u043B\u0438", indicativePresentSingularFirstPerson: "\u0435\u0431\u0443", indicativePresentSingularSecondPerson: "\u0435\u0431\u0451\u0448\u044C", indicativePresentSingularThirdPerson: "\u0435\u0431\u0451\u0442", indicativePresentPluralFirstPerson: "\u0435\u0431\u0451\u043C", indicativePresentPluralSecondPerson: "\u0435\u0431\u0451\u0442\u0435", indicativePresentPluralThirdPerson: "\u0435\u0431\u0443\u0442", imperativeSingularSecondPerson: "\u0435\u0431\u0438", imperativePluralSecondPerson: "\u0435\u0431\u0438\u0442\u0435" }, { type: "imperfective verb", infinitive: "\u0435\u0431\u0430\u0442\u044C\u0441\u044F", indicativePastSingularMasculine: "\u0435\u0431\u0430\u043B\u0441\u044F", indicativePastSingularFeminine: "\u0435\u0431\u0430\u043B\u0430\u0441\u044C", indicativePastSingularNeuter: "\u0435\u0431\u0430\u043B\u043E\u0441\u044C", indicativePastPlural: "\u0435\u0431\u0430\u043B\u0438\u0441\u044C", indicativePresentSingularFirstPerson: "\u0435\u0431\u0443\u0441\u044C", indicativePresentSingularSecondPerson: "\u0435\u0431\u0451\u0448\u044C\u0441\u044F", indicativePresentSingularThirdPerson: "\u0435\u0431\u0451\u0442\u0441\u044F", indicativePresentPluralFirstPerson: "\u0435\u0431\u0451\u043C\u0441\u044F", indicativePresentPluralSecondPerson: "\u0435\u0431\u0451\u0442\u0435\u0441\u044C", indicativePresentPluralThirdPerson: "\u0435\u0431\u0443\u0442\u0441\u044F", imperativeSingularSecondPerson: "\u0435\u0431\u0438\u0441\u044C", imperativePluralSecondPerson: "\u0435\u0431\u0438\u0442\u0435\u0441\u044C" }, { type: "imperfective verb", infinitive: "\u0435\u0431\u0430\u0448\u0438\u0442\u044C", imperativePluralSecondPerson: "\u0435\u0431\u0430\u0448\u044C\u0442\u0435", imperativeSingularSecondPerson: "\u0435\u0431\u0430\u0448\u044C", indicativePastPlural: "\u0435\u0431\u0430\u0448\u0438\u043B\u0438", indicativePastSingularFeminine: "\u0435\u0431\u0430\u0448\u0438\u043B\u0430", indicativePastSingularMasculine: "\u0435\u0431\u0430\u0448\u0438\u043B", indicativePastSingularNeuter: "\u0435\u0431\u0430\u0448\u0438\u043B\u043E", indicativePresentPluralFirstPerson: "\u0435\u0431\u0430\u0448\u0438\u043C", indicativePresentPluralSecondPerson: "\u0435\u0431\u0430\u0448\u0438\u0442\u0435", indicativePresentPluralThirdPerson: "\u0435\u0431\u0430\u0448\u0430\u0442", indicativePresentSingularFirstPerson: "\u0435\u0431\u0430\u0448\u0443", indicativePresentSingularSecondPerson: "\u0435\u0431\u0430\u0448\u0438\u0448\u044C", indicativePresentSingularThirdPerson: "\u0435\u0431\u0430\u0448\u0438\u0442" }, { type: "perfective verb", infinitive: "\u0451\u0431\u043D\u0443\u0442\u044C", imperativePluralSecondPerson: "\u0451\u0431\u043D\u0438\u0442\u0435", imperativeSingularSecondPerson: "\u0451\u0431\u043D\u0438", indicativeFuturePluralFirstPerson: "\u0451\u0431\u043D\u0435\u043C", indicativeFuturePluralSecondPerson: "\u0451\u0431\u043D\u0435\u0442\u0435", indicativeFuturePluralThirdPerson: "\u0451\u0431\u043D\u0443\u0442", indicativeFutureSingularFirstPerson: "\u0451\u0431\u043D\u0443", indicativeFutureSingularSecondPerson: "\u0451\u0431\u043D\u0435\u0448\u044C", indicativeFutureSingularThirdPerson: "\u0451\u0431\u043D\u0435\u0442", indicativePastPlural: "\u0451\u0431\u043D\u0443\u043B\u0438", indicativePastSingularFeminine: "\u0451\u0431\u043D\u0443\u043B\u0430", indicativePastSingularMasculine: "\u0451\u0431\u043D\u0443\u043B", indicativePastSingularNeuter: "\u0451\u0431\u043D\u0443\u043B\u043E" }, { type: "perfective verb", infinitive: "\u0437\u0430\u0435\u0431\u0430\u0442\u044C", imperativePluralSecondPerson: "\u0437\u0430\u0435\u0431\u0438\u0442\u0435", imperativeSingularSecondPerson: "\u0437\u0430\u0435\u0431\u0438", indicativeFuturePluralFirstPerson: "\u0437\u0430\u0435\u0431\u0451\u043C", indicativeFuturePluralSecondPerson: "\u0437\u0430\u0435\u0431\u0451\u0442\u0435", indicativeFuturePluralThirdPerson: "\u0437\u0430\u0435\u0431\u0443\u0442", indicativeFutureSingularFirstPerson: "\u0437\u0430\u0435\u0431\u0443", indicativeFutureSingularSecondPerson: "\u0437\u0430\u0435\u0431\u0451\u0448\u044C", indicativeFutureSingularThirdPerson: "\u0437\u0430\u0435\u0431\u0451\u0442", indicativePastPlural: "\u0437\u0430\u0435\u0431\u0430\u043B\u0438", indicativePastSingularFeminine: "\u0437\u0430\u0435\u0431\u0430\u043B\u0430", indicativePastSingularMasculine: "\u0437\u0430\u0435\u0431\u0430\u043B", indicativePastSingularNeuter: "\u0437\u0430\u0435\u0431\u0430\u043B\u043E" }, { type: "imperfective verb", infinitive: "\u043F\u0438\u0437\u0434\u0435\u0442\u044C", imperativePluralSecondPerson: "\u043F\u0438\u0437\u0434\u0438\u0442\u0435", imperativeSingularSecondPerson: "\u043F\u0438\u0437\u0434\u0438", indicativePastPlural: "\u043F\u0438\u0437\u0434\u0435\u043B\u0438", indicativePastSingularFeminine: "\u043F\u0438\u0437\u0434\u0435\u043B\u0430", indicativePastSingularMasculine: "\u043F\u0438\u0437\u0434\u0435\u043B", indicativePastSingularNeuter: "\u043F\u0438\u0437\u0434\u0435\u043B\u043E", indicativePresentPluralFirstPerson: "\u043F\u0438\u0437\u0434\u0438\u043C", indicativePresentPluralSecondPerson: "\u043F\u0438\u0437\u0434\u0438\u0442\u0435", indicativePresentPluralThirdPerson: "\u043F\u0438\u0437\u0434\u044F\u0442", indicativePresentSingularFirstPerson: "\u043F\u0438\u0437\u0436\u0443", indicativePresentSingularSecondPerson: "\u043F\u0438\u0437\u0434\u0438\u0448\u044C", indicativePresentSingularThirdPerson: "\u043F\u0438\u0437\u0434\u0438\u0442" }, { type: "perfective verb", infinitive: "\u043F\u0440\u043E\u0435\u0431\u0430\u0442\u044C", imperativePluralSecondPerson: "\u043F\u0440\u043E\u0435\u0431\u0438\u0442\u0435", imperativeSingularSecondPerson: "\u043F\u0440\u043E\u0435\u0431\u0438", indicativeFuturePluralFirstPerson: "\u043F\u0440\u043E\u0435\u0431\u0451\u043C", indicativeFuturePluralSecondPerson: "\u043F\u0440\u043E\u0435\u0431\u0451\u0442\u0435", indicativeFuturePluralThirdPerson: "\u043F\u0440\u043E\u0435\u0431\u0443\u0442", indicativeFutureSingularFirstPerson: "\u043F\u0440\u043E\u0435\u0431\u0443", indicativeFutureSingularSecondPerson: "\u043F\u0440\u043E\u0435\u0431\u0451\u0448\u044C", indicativeFutureSingularThirdPerson: "\u043F\u0440\u043E\u0435\u0431\u0451\u0442", indicativePastPlural: "\u043F\u0440\u043E\u0435\u0431\u0430\u043B\u0438", indicativePastSingularFeminine: "\u043F\u0440\u043E\u0435\u0431\u0430\u043B\u0430", indicativePastSingularMasculine: "\u043F\u0440\u043E\u0435\u0431\u0430\u043B", indicativePastSingularNeuter: "\u043F\u0440\u043E\u0435\u0431\u0430\u043B\u043E" }, { type: "perfective verb", infinitive: "\u0441\u043F\u0438\u0437\u0434\u0438\u0442\u044C", imperativePluralSecondPerson: "\u0441\u043F\u0438\u0437\u0434\u0438\u0442\u0435", imperativeSingularSecondPerson: "\u0441\u043F\u0438\u0437\u0434\u0438", indicativeFuturePluralFirstPerson: "\u0441\u043F\u0438\u0437\u0434\u0438\u043C", indicativeFuturePluralSecondPerson: "\u0441\u043F\u0438\u0437\u0434\u0438\u0442\u0435", indicativeFuturePluralThirdPerson: "\u0441\u043F\u0438\u0437\u0434\u044F\u0442", indicativeFutureSingularFirstPerson: "\u0441\u043F\u0438\u0437\u0436\u0443", indicativeFutureSingularSecondPerson: "\u0441\u043F\u0438\u0437\u0434\u0438\u0448\u044C", indicativeFutureSingularThirdPerson: "\u0441\u043F\u0438\u0437\u0434\u0438\u0442", indicativePastPlural: "\u0441\u043F\u0438\u0437\u0434\u0438\u043B\u0438", indicativePastSingularFeminine: "\u0441\u043F\u0438\u0437\u0434\u0438\u043B\u0430", indicativePastSingularMasculine: "\u0441\u043F\u0438\u0437\u0434\u0438\u043B", indicativePastSingularNeuter: "\u0441\u043F\u0438\u0437\u0434\u0438\u043B\u043E" }], [{ type: "predicative", predicative: "\u043F\u043E\u0445\u0443\u0439" }]);
-    exports.flatWords = (function(i2) {
-      return i2.reduce((function(i3, e) {
-        return Object.values(e).forEach((function(e2) {
-          return i3.push(e2);
-        })), i3;
-      }), []);
-    })(i), exports.words = i;
+  if (value === "true") return true;
+  if (value === "false") return false;
+  const num = Number.parseFloat(value);
+  if (!Number.isNaN(num) && String(num) === value) return num;
+  return value.replaceAll(/^['"]|['"]$/g, "");
+}
+function parseFrontmatter(raw) {
+  const match = raw.match(/^---\s*\n([\s\S]*?)\n---\s*\n([\s\S]*)$/);
+  if (!match) return null;
+  const yamlBlock = match[1];
+  const body = match[2];
+  const fm2 = {};
+  let currentKey = "";
+  let inNestedBlock = false;
+  const nestedObj = {};
+  for (const line of yamlBlock.split("\n")) {
+    const trimmed = line.trim();
+    if (!trimmed || trimmed.startsWith("#")) continue;
+    if (inNestedBlock) {
+      if (/^\s{2,}/.test(line) && line.includes(":")) {
+        parseNestedValue(line, nestedObj);
+        continue;
+      }
+      fm2[currentKey] = { ...nestedObj };
+      inNestedBlock = false;
+    }
+    const kvMatch = trimmed.match(/^(\w[\w-]*):\s*(.*)$/);
+    if (!kvMatch) continue;
+    const [, key, rawValue] = kvMatch;
+    const value = rawValue.trim();
+    if (value === "" || value === "|") {
+      currentKey = key;
+      inNestedBlock = true;
+      for (const k of Object.keys(nestedObj)) delete nestedObj[k];
+      continue;
+    }
+    fm2[key] = parseTopLevelValue(value);
   }
-});
-
-// node_modules/russian-bad-words/dist/russian-bad-words.cjs.development.js
-var require_russian_bad_words_cjs_development = __commonJS({
-  "node_modules/russian-bad-words/dist/russian-bad-words.cjs.development.js"(exports) {
-    "use strict";
-    Object.defineProperty(exports, "__esModule", { value: true });
-    var \u043D\u0430\u0445\u0443\u0439 = {
-      type: "non qualifying adverb",
-      adverb: "\u043D\u0430\u0445\u0443\u0439"
-    };
-    var \u0445\u0443\u0451\u0432\u043E = {
-      type: "qualifying adverb",
-      adverb: "\u0445\u0443\u0451\u0432\u043E",
-      comparative: "\u0445\u0443\u0451\u0432\u0435\u0435",
-      superlative: "\u0445\u0443\u0451\u0432\u0435\u0439\u0448\u0435"
-    };
-    var \u043D\u0430\u0445 = {
-      type: "non qualifying adverb",
-      adverb: "\u043D\u0430\u0445"
-    };
-    var \u0437\u0430\u0435\u0431\u0438\u0441\u044C = {
-      type: "non qualifying adverb",
-      adverb: "\u0437\u0430\u0435\u0431\u0438\u0441\u044C"
-    };
-    var \u043E\u0445\u0443\u0435\u043D\u043D\u043E = {
-      type: "qualifying adverb",
-      adverb: "\u043E\u0445\u0443\u0435\u043D\u043D\u043E",
-      comparative: "\u043E\u0445\u0443\u0435\u043D\u043D\u0435\u0435",
-      superlative: "\u043E\u0445\u0443\u0435\u043D\u043D\u0435\u0439"
-    };
-    var adverbs = [\u0437\u0430\u0435\u0431\u0438\u0441\u044C, \u043D\u0430\u0445, \u043D\u0430\u0445\u0443\u0439, \u043E\u0445\u0443\u0435\u043D\u043D\u043E, \u0445\u0443\u0451\u0432\u043E];
-    var \u0451\u0431\u0430 = {
-      type: "interjection",
-      interjection: "\u0451\u0431\u0430"
-    };
-    var \u0431\u043B\u044F = {
-      type: "interjection",
-      interjection: "\u0431\u043B\u044F"
-    };
-    var \u0431\u043B\u044F\u0442\u044C = {
-      type: "interjection",
-      interjection: "\u0431\u043B\u044F\u0442\u044C"
-    };
-    var \u0451\u043F\u0442 = {
-      type: "interjection",
-      interjection: "\u0451\u043F\u0442"
-    };
-    var interjections = [\u0431\u043B\u044F, \u0431\u043B\u044F\u0442\u044C, \u0451\u0431\u0430, \u0451\u043F\u0442];
-    var \u0431\u043B\u044F\u0434\u044C = {
-      type: "noun",
-      nominativeSingular: "\u0431\u043B\u044F\u0434\u044C",
-      genitiveSingular: "\u0431\u043B\u044F\u0434\u0438",
-      dativeSingular: "\u0431\u043B\u044F\u0434\u0438",
-      accusativeSingular: "\u0431\u043B\u044F\u0434\u044C",
-      instrumentalSingular: "\u0431\u043B\u044F\u0434\u044C\u044E",
-      prepositionalSingular: "\u0431\u043B\u044F\u0434\u0438",
-      nominativePlural: "\u0431\u043B\u044F\u0434\u0438",
-      genitivePlural: "\u0431\u043B\u044F\u0434\u0435\u0439",
-      dativePlural: "\u0431\u043B\u044F\u0434\u044F\u043C",
-      accusativePlural: "\u0431\u043B\u044F\u0434\u0435\u0439",
-      instrumentalPlural: "\u0431\u043B\u044F\u0434\u044F\u043C\u0438",
-      prepositionalPlural: "\u0431\u043B\u044F\u0434\u044F\u0445"
-    };
-    var \u043F\u0438\u0437\u0434\u0430 = {
-      type: "noun",
-      nominativeSingular: "\u043F\u0438\u0437\u0434\u0430",
-      genitiveSingular: "\u043F\u0438\u0437\u0434\u044B",
-      dativeSingular: "\u043F\u0438\u0437\u0434\u0435",
-      accusativeSingular: "\u043F\u0438\u0437\u0434\u0443",
-      instrumentalSingular: "\u043F\u0438\u0437\u0434\u043E\u0439",
-      prepositionalSingular: "\u043F\u0438\u0437\u0434\u0435",
-      nominativePlural: "\u043F\u0438\u0437\u0434\u044B",
-      genitivePlural: "\u043F\u0438\u0437\u0434",
-      dativePlural: "\u043F\u0438\u0437\u0434\u0430\u043C",
-      accusativePlural: "\u043F\u0438\u0437\u0434\u044B",
-      instrumentalPlural: "\u043F\u0438\u0437\u0434\u0430\u043C\u0438",
-      prepositionalPlural: "\u043F\u0438\u0437\u0434\u0430\u0445"
-    };
-    var \u043F\u0438\u0437\u0434\u0435\u0446 = {
-      type: "noun",
-      nominativeSingular: "\u043F\u0438\u0437\u0434\u0435\u0446",
-      genitiveSingular: "\u043F\u0438\u0437\u0434\u0435\u0446\u0430",
-      dativeSingular: "\u043F\u0438\u0437\u0434\u0435\u0446\u0443",
-      accusativeSingular: "\u043F\u0438\u0437\u0434\u0435\u0446",
-      instrumentalSingular: "\u043F\u0438\u0437\u0434\u0435\u0446\u043E\u043C",
-      prepositionalSingular: "\u043F\u0438\u0437\u0434\u0435\u0446\u0435",
-      nominativePlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u044B",
-      genitivePlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u043E\u0432",
-      dativePlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u0430\u043C",
-      accusativePlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u044B",
-      instrumentalPlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u0430\u043C\u0438",
-      prepositionalPlural: "\u043F\u0438\u0437\u0434\u0435\u0446\u0430\u0445"
-    };
-    var \u0441\u0443\u043A\u0430 = {
-      type: "noun",
-      nominativeSingular: "\u0441\u0443\u043A\u0430",
-      genitiveSingular: "\u0441\u0443\u043A\u0438",
-      dativeSingular: "\u0441\u0443\u043A\u0435",
-      accusativeSingular: "\u0441\u0443\u043A\u0443",
-      instrumentalSingular: "\u0441\u0443\u043A\u043E\u0439",
-      prepositionalSingular: "\u0441\u0443\u043A\u0435",
-      nominativePlural: "\u0441\u0443\u043A\u0438",
-      genitivePlural: "\u0441\u0443\u043A",
-      dativePlural: "\u0441\u0443\u043A\u0430\u043C",
-      accusativePlural: "\u0441\u0443\u043A",
-      instrumentalPlural: "\u0441\u0443\u043A\u0430\u043C\u0438",
-      prepositionalPlural: "\u0441\u0443\u043A\u0430\u0445"
-    };
-    var \u0445\u0443\u0439 = {
-      type: "noun",
-      nominativeSingular: "\u0445\u0443\u0439",
-      genitiveSingular: "\u0445\u0443\u044F",
-      dativeSingular: "\u0445\u0443\u044E",
-      accusativeSingular: "\u0445\u0443\u0439",
-      instrumentalSingular: "\u0445\u0443\u0451\u043C",
-      prepositionalSingular: "\u0445\u0443\u0435",
-      nominativePlural: "\u0445\u0443\u0438",
-      genitivePlural: "\u0445\u0443\u0451\u0432",
-      dativePlural: "\u0445\u0443\u044F\u043C",
-      accusativePlural: "\u0445\u0443\u0438",
-      instrumentalPlural: "\u0445\u0443\u044F\u043C\u0438",
-      prepositionalPlural: "\u0445\u0443\u044F\u0445"
-    };
-    var \u0434\u043E\u043B\u0431\u043E\u0451\u0431 = {
-      type: "noun",
-      nominativeSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431",
-      genitiveSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0430",
-      dativeSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0443",
-      accusativeSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0430",
-      instrumentalSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u043E\u043C",
-      prepositionalSingular: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0435",
-      nominativePlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u044B",
-      genitivePlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u043E\u0432",
-      dativePlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0430\u043C",
-      accusativePlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u043E\u0432",
-      instrumentalPlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0430\u043C\u0438",
-      prepositionalPlural: "\u0434\u043E\u043B\u0431\u043E\u0451\u0431\u0430\u0445"
-    };
-    var \u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u043E = {
-      type: "singular noun",
-      nominativeSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u043E",
-      genitiveSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u0430",
-      dativeSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u0443",
-      accusativeSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u043E",
-      instrumentalSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u043E\u043C",
-      prepositionalSingular: "\u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u0435"
-    };
-    var \u0445\u0443\u0435\u0442\u0430 = {
-      type: "noun",
-      nominativeSingular: "\u0445\u0443\u0435\u0442\u0430",
-      genitiveSingular: "\u0445\u0443\u0435\u0442\u044B",
-      dativeSingular: "\u0445\u0443\u0435\u0442\u0435",
-      accusativeSingular: "\u0445\u0443\u0435\u0442\u0443",
-      instrumentalSingular: "\u0445\u0443\u0435\u0442\u043E\u0439",
-      prepositionalSingular: "\u0445\u0443\u0435\u0442\u0435",
-      nominativePlural: "\u0445\u0443\u0435\u0442\u044B",
-      genitivePlural: "\u0445\u0443\u0435\u0442",
-      dativePlural: "\u0445\u0443\u0435\u0442\u0430\u043C",
-      accusativePlural: "\u0445\u0443\u0435\u0442\u044B",
-      instrumentalPlural: "\u0445\u0443\u0435\u0442\u0430\u043C\u0438",
-      prepositionalPlural: "\u0445\u0443\u0435\u0442\u0430\u0445"
-    };
-    var \u0445\u0443\u0439\u043D\u044F = {
-      type: "singular noun",
-      nominativeSingular: "\u0445\u0443\u0439\u043D\u044F",
-      genitiveSingular: "\u0445\u0443\u0439\u043D\u0438",
-      dativeSingular: "\u0445\u0443\u0439\u043D\u0435",
-      accusativeSingular: "\u0445\u0443\u0439\u043D\u044E",
-      instrumentalSingular: "\u0445\u0443\u0439\u043D\u0451\u0439",
-      prepositionalSingular: "\u0445\u0443\u0439\u043D\u0435"
-    };
-    var \u0437\u0430\u0435\u0431\u0443\u043C\u0431\u0430 = {
-      type: "singular noun",
-      nominativeSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u0430",
-      genitiveSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u044B",
-      dativeSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u0435",
-      accusativeSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u0443",
-      instrumentalSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u043E\u0439",
-      prepositionalSingular: "\u0437\u0430\u0435\u0431\u0443\u043C\u0431\u0435"
-    };
-    var nouns = [\u0431\u043B\u044F\u0434\u044C, \u0434\u043E\u043B\u0431\u043E\u0451\u0431, \u0437\u0430\u0435\u0431\u0443\u043C\u0431\u0430, \u043D\u0430\u0435\u0431\u0430\u043B\u043E\u0432\u043E, \u043F\u0438\u0437\u0434\u0430, \u043F\u0438\u0437\u0434\u0435\u0446, \u0441\u0443\u043A\u0430, \u0445\u0443\u0435\u0442\u0430, \u0445\u0443\u0439, \u0445\u0443\u0439\u043D\u044F];
-    var \u0451\u0431\u043D\u0443\u0442\u044C = {
-      type: "perfective verb",
-      infinitive: "\u0451\u0431\u043D\u0443\u0442\u044C",
-      imperativePluralSecondPerson: "\u0451\u0431\u043D\u0438\u0442\u0435",
-      imperativeSingularSecondPerson: "\u0451\u0431\u043D\u0438",
-      indicativeFuturePluralFirstPerson: "\u0451\u0431\u043D\u0435\u043C",
-      indicativeFuturePluralSecondPerson: "\u0451\u0431\u043D\u0435\u0442\u0435",
-      indicativeFuturePluralThirdPerson: "\u0451\u0431\u043D\u0443\u0442",
-      indicativeFutureSingularFirstPerson: "\u0451\u0431\u043D\u0443",
-      indicativeFutureSingularSecondPerson: "\u0451\u0431\u043D\u0435\u0448\u044C",
-      indicativeFutureSingularThirdPerson: "\u0451\u0431\u043D\u0435\u0442",
-      indicativePastPlural: "\u0451\u0431\u043D\u0443\u043B\u0438",
-      indicativePastSingularFeminine: "\u0451\u0431\u043D\u0443\u043B\u0430",
-      indicativePastSingularMasculine: "\u0451\u0431\u043D\u0443\u043B",
-      indicativePastSingularNeuter: "\u0451\u0431\u043D\u0443\u043B\u043E"
-    };
-    var \u0435\u0431\u0430\u0442\u044C = {
-      type: "imperfective verb",
-      infinitive: "\u0435\u0431\u0430\u0442\u044C",
-      indicativePastSingularMasculine: "\u0435\u0431\u0430\u043B",
-      indicativePastSingularFeminine: "\u0435\u0431\u0430\u043B\u0430",
-      indicativePastSingularNeuter: "\u0435\u0431\u0430\u043B\u043E",
-      indicativePastPlural: "\u0435\u0431\u0430\u043B\u0438",
-      indicativePresentSingularFirstPerson: "\u0435\u0431\u0443",
-      indicativePresentSingularSecondPerson: "\u0435\u0431\u0451\u0448\u044C",
-      indicativePresentSingularThirdPerson: "\u0435\u0431\u0451\u0442",
-      indicativePresentPluralFirstPerson: "\u0435\u0431\u0451\u043C",
-      indicativePresentPluralSecondPerson: "\u0435\u0431\u0451\u0442\u0435",
-      indicativePresentPluralThirdPerson: "\u0435\u0431\u0443\u0442",
-      imperativeSingularSecondPerson: "\u0435\u0431\u0438",
-      imperativePluralSecondPerson: "\u0435\u0431\u0438\u0442\u0435"
-    };
-    var \u0435\u0431\u0430\u0442\u044C\u0441\u044F = {
-      type: "imperfective verb",
-      infinitive: "\u0435\u0431\u0430\u0442\u044C\u0441\u044F",
-      indicativePastSingularMasculine: "\u0435\u0431\u0430\u043B\u0441\u044F",
-      indicativePastSingularFeminine: "\u0435\u0431\u0430\u043B\u0430\u0441\u044C",
-      indicativePastSingularNeuter: "\u0435\u0431\u0430\u043B\u043E\u0441\u044C",
-      indicativePastPlural: "\u0435\u0431\u0430\u043B\u0438\u0441\u044C",
-      indicativePresentSingularFirstPerson: "\u0435\u0431\u0443\u0441\u044C",
-      indicativePresentSingularSecondPerson: "\u0435\u0431\u0451\u0448\u044C\u0441\u044F",
-      indicativePresentSingularThirdPerson: "\u0435\u0431\u0451\u0442\u0441\u044F",
-      indicativePresentPluralFirstPerson: "\u0435\u0431\u0451\u043C\u0441\u044F",
-      indicativePresentPluralSecondPerson: "\u0435\u0431\u0451\u0442\u0435\u0441\u044C",
-      indicativePresentPluralThirdPerson: "\u0435\u0431\u0443\u0442\u0441\u044F",
-      imperativeSingularSecondPerson: "\u0435\u0431\u0438\u0441\u044C",
-      imperativePluralSecondPerson: "\u0435\u0431\u0438\u0442\u0435\u0441\u044C"
-    };
-    var \u0435\u0431\u0430\u0448\u0438\u0442\u044C = {
-      type: "imperfective verb",
-      infinitive: "\u0435\u0431\u0430\u0448\u0438\u0442\u044C",
-      imperativePluralSecondPerson: "\u0435\u0431\u0430\u0448\u044C\u0442\u0435",
-      imperativeSingularSecondPerson: "\u0435\u0431\u0430\u0448\u044C",
-      indicativePastPlural: "\u0435\u0431\u0430\u0448\u0438\u043B\u0438",
-      indicativePastSingularFeminine: "\u0435\u0431\u0430\u0448\u0438\u043B\u0430",
-      indicativePastSingularMasculine: "\u0435\u0431\u0430\u0448\u0438\u043B",
-      indicativePastSingularNeuter: "\u0435\u0431\u0430\u0448\u0438\u043B\u043E",
-      indicativePresentPluralFirstPerson: "\u0435\u0431\u0430\u0448\u0438\u043C",
-      indicativePresentPluralSecondPerson: "\u0435\u0431\u0430\u0448\u0438\u0442\u0435",
-      indicativePresentPluralThirdPerson: "\u0435\u0431\u0430\u0448\u0430\u0442",
-      indicativePresentSingularFirstPerson: "\u0435\u0431\u0430\u0448\u0443",
-      indicativePresentSingularSecondPerson: "\u0435\u0431\u0430\u0448\u0438\u0448\u044C",
-      indicativePresentSingularThirdPerson: "\u0435\u0431\u0430\u0448\u0438\u0442"
-    };
-    var \u0437\u0430\u0435\u0431\u0430\u0442\u044C = {
-      type: "perfective verb",
-      infinitive: "\u0437\u0430\u0435\u0431\u0430\u0442\u044C",
-      imperativePluralSecondPerson: "\u0437\u0430\u0435\u0431\u0438\u0442\u0435",
-      imperativeSingularSecondPerson: "\u0437\u0430\u0435\u0431\u0438",
-      indicativeFuturePluralFirstPerson: "\u0437\u0430\u0435\u0431\u0451\u043C",
-      indicativeFuturePluralSecondPerson: "\u0437\u0430\u0435\u0431\u0451\u0442\u0435",
-      indicativeFuturePluralThirdPerson: "\u0437\u0430\u0435\u0431\u0443\u0442",
-      indicativeFutureSingularFirstPerson: "\u0437\u0430\u0435\u0431\u0443",
-      indicativeFutureSingularSecondPerson: "\u0437\u0430\u0435\u0431\u0451\u0448\u044C",
-      indicativeFutureSingularThirdPerson: "\u0437\u0430\u0435\u0431\u0451\u0442",
-      indicativePastPlural: "\u0437\u0430\u0435\u0431\u0430\u043B\u0438",
-      indicativePastSingularFeminine: "\u0437\u0430\u0435\u0431\u0430\u043B\u0430",
-      indicativePastSingularMasculine: "\u0437\u0430\u0435\u0431\u0430\u043B",
-      indicativePastSingularNeuter: "\u0437\u0430\u0435\u0431\u0430\u043B\u043E"
-    };
-    var \u043F\u0438\u0437\u0434\u0435\u0442\u044C = {
-      type: "imperfective verb",
-      infinitive: "\u043F\u0438\u0437\u0434\u0435\u0442\u044C",
-      imperativePluralSecondPerson: "\u043F\u0438\u0437\u0434\u0438\u0442\u0435",
-      imperativeSingularSecondPerson: "\u043F\u0438\u0437\u0434\u0438",
-      indicativePastPlural: "\u043F\u0438\u0437\u0434\u0435\u043B\u0438",
-      indicativePastSingularFeminine: "\u043F\u0438\u0437\u0434\u0435\u043B\u0430",
-      indicativePastSingularMasculine: "\u043F\u0438\u0437\u0434\u0435\u043B",
-      indicativePastSingularNeuter: "\u043F\u0438\u0437\u0434\u0435\u043B\u043E",
-      indicativePresentPluralFirstPerson: "\u043F\u0438\u0437\u0434\u0438\u043C",
-      indicativePresentPluralSecondPerson: "\u043F\u0438\u0437\u0434\u0438\u0442\u0435",
-      indicativePresentPluralThirdPerson: "\u043F\u0438\u0437\u0434\u044F\u0442",
-      indicativePresentSingularFirstPerson: "\u043F\u0438\u0437\u0436\u0443",
-      indicativePresentSingularSecondPerson: "\u043F\u0438\u0437\u0434\u0438\u0448\u044C",
-      indicativePresentSingularThirdPerson: "\u043F\u0438\u0437\u0434\u0438\u0442"
-    };
-    var \u043F\u0440\u043E\u0435\u0431\u0430\u0442\u044C = {
-      type: "perfective verb",
-      infinitive: "\u043F\u0440\u043E\u0435\u0431\u0430\u0442\u044C",
-      imperativePluralSecondPerson: "\u043F\u0440\u043E\u0435\u0431\u0438\u0442\u0435",
-      imperativeSingularSecondPerson: "\u043F\u0440\u043E\u0435\u0431\u0438",
-      indicativeFuturePluralFirstPerson: "\u043F\u0440\u043E\u0435\u0431\u0451\u043C",
-      indicativeFuturePluralSecondPerson: "\u043F\u0440\u043E\u0435\u0431\u0451\u0442\u0435",
-      indicativeFuturePluralThirdPerson: "\u043F\u0440\u043E\u0435\u0431\u0443\u0442",
-      indicativeFutureSingularFirstPerson: "\u043F\u0440\u043E\u0435\u0431\u0443",
-      indicativeFutureSingularSecondPerson: "\u043F\u0440\u043E\u0435\u0431\u0451\u0448\u044C",
-      indicativeFutureSingularThirdPerson: "\u043F\u0440\u043E\u0435\u0431\u0451\u0442",
-      indicativePastPlural: "\u043F\u0440\u043E\u0435\u0431\u0430\u043B\u0438",
-      indicativePastSingularFeminine: "\u043F\u0440\u043E\u0435\u0431\u0430\u043B\u0430",
-      indicativePastSingularMasculine: "\u043F\u0440\u043E\u0435\u0431\u0430\u043B",
-      indicativePastSingularNeuter: "\u043F\u0440\u043E\u0435\u0431\u0430\u043B\u043E"
-    };
-    var \u0441\u043F\u0438\u0437\u0434\u0438\u0442\u044C = {
-      type: "perfective verb",
-      infinitive: "\u0441\u043F\u0438\u0437\u0434\u0438\u0442\u044C",
-      imperativePluralSecondPerson: "\u0441\u043F\u0438\u0437\u0434\u0438\u0442\u0435",
-      imperativeSingularSecondPerson: "\u0441\u043F\u0438\u0437\u0434\u0438",
-      indicativeFuturePluralFirstPerson: "\u0441\u043F\u0438\u0437\u0434\u0438\u043C",
-      indicativeFuturePluralSecondPerson: "\u0441\u043F\u0438\u0437\u0434\u0438\u0442\u0435",
-      indicativeFuturePluralThirdPerson: "\u0441\u043F\u0438\u0437\u0434\u044F\u0442",
-      indicativeFutureSingularFirstPerson: "\u0441\u043F\u0438\u0437\u0436\u0443",
-      indicativeFutureSingularSecondPerson: "\u0441\u043F\u0438\u0437\u0434\u0438\u0448\u044C",
-      indicativeFutureSingularThirdPerson: "\u0441\u043F\u0438\u0437\u0434\u0438\u0442",
-      indicativePastPlural: "\u0441\u043F\u0438\u0437\u0434\u0438\u043B\u0438",
-      indicativePastSingularFeminine: "\u0441\u043F\u0438\u0437\u0434\u0438\u043B\u0430",
-      indicativePastSingularMasculine: "\u0441\u043F\u0438\u0437\u0434\u0438\u043B",
-      indicativePastSingularNeuter: "\u0441\u043F\u0438\u0437\u0434\u0438\u043B\u043E"
-    };
-    var verbs = [\u0435\u0431\u0430\u0442\u044C, \u0435\u0431\u0430\u0442\u044C\u0441\u044F, \u0435\u0431\u0430\u0448\u0438\u0442\u044C, \u0451\u0431\u043D\u0443\u0442\u044C, \u0437\u0430\u0435\u0431\u0430\u0442\u044C, \u043F\u0438\u0437\u0434\u0435\u0442\u044C, \u043F\u0440\u043E\u0435\u0431\u0430\u0442\u044C, \u0441\u043F\u0438\u0437\u0434\u0438\u0442\u044C];
-    var \u043F\u043E\u0445\u0443\u0439 = {
-      type: "predicative",
-      predicative: "\u043F\u043E\u0445\u0443\u0439"
-    };
-    var predicatives = [\u043F\u043E\u0445\u0443\u0439];
-    var words = /* @__PURE__ */ [].concat(adverbs, interjections, nouns, verbs, predicatives);
-    var flatten = function flatten2(words2) {
-      return words2.reduce(function(result, word) {
-        Object.values(word).forEach(function(wordForm) {
-          return result.push(wordForm);
-        });
-        return result;
-      }, []);
-    };
-    var flatWords = /* @__PURE__ */ flatten(words);
-    exports.flatWords = flatWords;
-    exports.words = words;
+  if (inNestedBlock) {
+    fm2[currentKey] = { ...nestedObj };
   }
-});
+  return { frontmatter: fm2, body };
+}
+function parseSection(body, heading) {
+  const regex = new RegExp(`^#+\\s+${heading}\\s*\\n([\\s\\S]*?)(?=^#+\\s|(?![\\s\\S]))`, "mi");
+  const match = body.match(regex);
+  return match ? match[1].trim() : "";
+}
+function parseDetectionLogic(body) {
+  const logicBlock = body.match(/```detect\s*\n([\s\S]*?)```/);
+  if (!logicBlock) return [];
+  const lines = logicBlock[1].split("\n").filter((l) => l.trim());
+  const conditions = [];
+  for (const line of lines) {
+    const trimmed = line.trim();
+    if (trimmed.startsWith("filter:")) {
+      conditions.push(parseFilterLine(trimmed.slice(7).trim()));
+    } else if (trimmed.startsWith("check:")) {
+      conditions.push(parseCheckLine(trimmed.slice(6).trim()));
+    } else if (trimmed.startsWith("aggregate:")) {
+      conditions.push(parseAggregateLine(trimmed.slice(10).trim()));
+    } else if (trimmed.startsWith("group-by:")) {
+      conditions.push({ type: "group-by", field: trimmed.slice(9).trim() });
+    } else if (trimmed.startsWith("match:")) {
+      const pattern = trimmed.slice(6).trim();
+      conditions.push({ type: "regex-match", pattern, flags: "i" });
+    } else if (trimmed.startsWith("custom:")) {
+      conditions.push({ type: "custom", field: trimmed.slice(7).trim() });
+    }
+  }
+  return conditions;
+}
+function parseFilterLine(expr) {
+  const parts = expr.split(/\s+AND\s+/i);
+  if (parts.length > 1) {
+    return {
+      type: "filter-requests",
+      logic: "and",
+      conditions: parts.map((p) => parseSingleCondition(p.trim()))
+    };
+  }
+  const orParts = expr.split(/\s+OR\s+/i);
+  if (orParts.length > 1) {
+    return {
+      type: "filter-requests",
+      logic: "or",
+      conditions: orParts.map((p) => parseSingleCondition(p.trim()))
+    };
+  }
+  return parseSingleCondition(expr);
+}
+function parseCheckLine(expr) {
+  const parts = expr.split(/\s+AND\s+/i);
+  const conditions = parts.map((p) => {
+    const trimmed = p.trim();
+    if (trimmed.startsWith("ratio")) {
+      const match = trimmed.match(/ratio\s*(>|<|>=|<=)\s*(.+)/);
+      if (match) {
+        return {
+          type: "ratio-check",
+          op: parseOp(match[1]),
+          threshold: parseValue(match[2])
+        };
+      }
+    }
+    if (trimmed.startsWith("count")) {
+      const match = trimmed.match(/count\s*(>|<|>=|<=)\s*(.+)/);
+      if (match) {
+        return {
+          type: "count-check",
+          op: parseOp(match[1]),
+          value: parseValue(match[2])
+        };
+      }
+    }
+    return parseSingleCondition(trimmed);
+  });
+  if (conditions.length === 1) return conditions[0];
+  return { type: "filter-requests", logic: "and", conditions };
+}
+function parseSingleCondition(expr) {
+  const match = expr.match(/^(\S+)\s*(<=|>=|!=|<|>|==|=|includes|not-includes|matches|not-matches)\s*(.+)$/);
+  if (!match) return { type: "field-check", field: expr };
+  const [, field, rawOp, rawVal] = match;
+  return {
+    type: "field-check",
+    field,
+    op: parseOp(rawOp),
+    value: parseValue(rawVal)
+  };
+}
+function parseOp(op) {
+  switch (op) {
+    case "<":
+      return "lt";
+    case ">":
+      return "gt";
+    case "<=":
+      return "lte";
+    case ">=":
+      return "gte";
+    case "==":
+    case "=":
+      return "eq";
+    case "!=":
+      return "ne";
+    default:
+      return op;
+  }
+}
+function parseValue(val) {
+  const trimmed = val.trim();
+  if (trimmed === "true") return true;
+  if (trimmed === "false") return false;
+  const num = Number.parseFloat(trimmed);
+  if (!Number.isNaN(num) && /^[\d.]+$/.test(trimmed)) return num;
+  return trimmed;
+}
+function parseAggregateLine(expr) {
+  const match = expr.match(/^(\w+)\((\S+)\)\s*(>|<|>=|<=)\s*(.+)$/);
+  if (match) {
+    return {
+      type: "aggregate",
+      aggregation: match[1],
+      field: match[2],
+      op: parseOp(match[3]),
+      value: parseValue(match[4])
+    };
+  }
+  return { type: "aggregate", field: expr };
+}
+function extractRuleMaps(fm2) {
+  const rawThresholds = fm2.thresholds;
+  const thresholds = {};
+  if (rawThresholds) {
+    for (const [k, v] of Object.entries(rawThresholds)) {
+      if (typeof v === "number") thresholds[k] = v;
+    }
+  }
+  const patterns = {};
+  const rawPatterns = fm2.patterns;
+  if (rawPatterns) {
+    for (const [k, v] of Object.entries(rawPatterns)) {
+      if (Array.isArray(v)) patterns[k] = v;
+      else if (typeof v === "string") patterns[k] = [v];
+    }
+  }
+  const fileTypes = {};
+  const rawFileTypes = fm2.fileTypes;
+  if (rawFileTypes) {
+    for (const [k, v] of Object.entries(rawFileTypes)) {
+      if (Array.isArray(v)) fileTypes[k] = v;
+      else if (typeof v === "string") fileTypes[k] = [v];
+    }
+  }
+  return { thresholds, patterns, fileTypes };
+}
+var VALID_GROUPS = new Set(Object.keys(PRACTICE_GROUPS));
+var VALID_SEVERITIES = /* @__PURE__ */ new Set(["high", "medium", "low"]);
+var VALID_SCOPES = /* @__PURE__ */ new Set(["requests", "sessions", "both"]);
+function parseRule(markdown) {
+  const parsed = parseFrontmatter(markdown);
+  if (!parsed) return null;
+  const { frontmatter: fm2, body } = parsed;
+  if (!fm2.id || !fm2.name || !fm2.group || !fm2.severity) return null;
+  if (!VALID_GROUPS.has(fm2.group)) return null;
+  if (!VALID_SEVERITIES.has(fm2.severity)) return null;
+  const scope = fm2.scope || "requests";
+  if (!VALID_SCOPES.has(scope)) return null;
+  const description = parseSection(body, "Description");
+  const descriptionTemplate = parseSection(body, "When Triggered");
+  const suggestionTemplate = parseSection(body, "How to Improve");
+  const exampleTemplate = parseSection(body, "Examples");
+  const conditions = parseDetectionLogic(body);
+  const tests = parseTestFixtures(body);
+  const { thresholds, patterns, fileTypes } = extractRuleMaps(fm2);
+  return {
+    id: fm2.id,
+    name: fm2.name,
+    group: fm2.group,
+    severity: fm2.severity,
+    requiresIdeContext: fm2.requiresIdeContext ?? false,
+    scope,
+    description: description || `Detects ${fm2.name.toLowerCase()} patterns.`,
+    descriptionTemplate: descriptionTemplate || "{{count}} occurrences detected.",
+    suggestionTemplate: suggestionTemplate || "Review your practices.",
+    exampleTemplate: exampleTemplate || "",
+    maxExamples: 3,
+    conditions,
+    thresholds,
+    patterns,
+    fileTypes,
+    extendsRule: fm2.extends ? String(fm2.extends) : void 0,
+    tests,
+    source: "built-in",
+    sourceFilePath: "",
+    version: fm2.version || 1,
+    tags: fm2.tags || [],
+    rawSource: markdown
+  };
+}
+function parseTestFixtures(body) {
+  const block = body.match(/```test\s*\n([\s\S]*?)```/);
+  if (!block) return [];
+  const tests = [];
+  for (const line of block[1].split("\n")) {
+    const trimmed = line.trim();
+    if (!trimmed) continue;
+    const arrowIdx = trimmed.lastIndexOf("->");
+    if (arrowIdx < 0) continue;
+    const jsonPart = trimmed.substring(0, arrowIdx).trim();
+    const expectPart = trimmed.substring(arrowIdx + 2).trim().toLowerCase();
+    if (expectPart !== "triggered" && expectPart !== "clean") continue;
+    try {
+      const strict = jsonPart.replaceAll(/(\w+)\s*:/g, '"$1":').replaceAll("'", '"');
+      const input = JSON.parse(strict);
+      tests.push({ input, expect: expectPart });
+    } catch {
+    }
+  }
+  return tests;
+}
+function fillTemplate(template, vars) {
+  return template.replaceAll(/\{\{(\w+(?:\.\w+)*)\}\}/g, (_match, path18) => {
+    const parts = path18.split(".");
+    let val = vars;
+    for (const p of parts) {
+      if (val && typeof val === "object") val = val[p];
+      else return "";
+    }
+    if (typeof val === "number") {
+      if (Number.isInteger(val)) return String(val);
+      return val.toFixed(1);
+    }
+    if (val == null) return "";
+    if (typeof val === "string") return val;
+    if (typeof val === "boolean") return String(val);
+    if (Array.isArray(val)) return val.join(", ");
+    return JSON.stringify(val);
+  });
+}
 
-// node_modules/russian-bad-words/dist/index.js
-var require_dist3 = __commonJS({
-  "node_modules/russian-bad-words/dist/index.js"(exports, module) {
-    "use strict";
-    if (process.env.NODE_ENV === "production") {
-      module.exports = require_russian_bad_words_cjs_production_min();
+// core/log.ts
+var recentEntries = [];
+var MAX_RECENT_ENTRIES = 200;
+function detailToString(detail) {
+  if (detail === void 0 || detail === null) return void 0;
+  if (detail instanceof Error) return detail.message;
+  if (typeof detail === "string") return detail;
+  if (typeof detail === "number" || typeof detail === "boolean" || typeof detail === "bigint") {
+    return `${detail}`;
+  }
+  try {
+    return JSON.stringify(detail);
+  } catch {
+    return Object.prototype.toString.call(detail);
+  }
+}
+function emit(level, scope, message, detail) {
+  const entry = {
+    timestamp: Date.now(),
+    level,
+    scope,
+    message,
+    detail: detailToString(detail)
+  };
+  recentEntries.push(entry);
+  if (recentEntries.length > MAX_RECENT_ENTRIES) recentEntries.shift();
+  const prefix = `[${scope}] ${message}`;
+  const suffix = entry.detail ? `: ${entry.detail}` : "";
+  if (level === "debug") console.debug(prefix + suffix);
+  else if (level === "info") console.info(prefix + suffix);
+  else if (level === "warn") console.warn(prefix + suffix);
+  else console.error(prefix + suffix);
+}
+function debugCore(scope, message, detail) {
+  emit("debug", scope, message, detail);
+}
+function infoCore(scope, message, detail) {
+  emit("info", scope, message, detail);
+}
+function warnCore(scope, message, detail) {
+  emit("warn", scope, message, detail);
+}
+function errorCore(scope, message, detail) {
+  emit("error", scope, message, detail);
+}
+
+// core/rule-engine.ts
+var BUILTIN_RULE_SOURCES = {};
+var PERSONAL_RULE_SOURCES = {};
+var PROJECT_RULE_SOURCES = {};
+var builtinRules = null;
+var personalRules = null;
+var projectRules = null;
+var inMemoryOverrides = [];
+function registerBuiltinRuleSource(id, source) {
+  BUILTIN_RULE_SOURCES[id] = source;
+}
+function registerPersonalRuleSource(id, source, filePath) {
+  PERSONAL_RULE_SOURCES[id] = { source, filePath };
+  personalRules = null;
+}
+function clearLayerRules(layer) {
+  if (layer === "personal") {
+    for (const k of Object.keys(PERSONAL_RULE_SOURCES)) delete PERSONAL_RULE_SOURCES[k];
+    personalRules = null;
+  } else {
+    for (const k of Object.keys(PROJECT_RULE_SOURCES)) delete PROJECT_RULE_SOURCES[k];
+    projectRules = null;
+  }
+}
+function loadBuiltinRules() {
+  if (builtinRules) return builtinRules;
+  builtinRules = [];
+  for (const [id, source] of Object.entries(BUILTIN_RULE_SOURCES)) {
+    const rule = parseRule(source);
+    if (rule) {
+      rule.source = "built-in";
+      rule.sourceFilePath = "";
+      builtinRules.push(rule);
     } else {
-      module.exports = require_russian_bad_words_cjs_development();
+      warnCore("RuleEngine", `Failed to parse built-in rule: ${id}`);
     }
   }
-});
+  return builtinRules;
+}
+function loadPersonalRules() {
+  if (personalRules) return personalRules;
+  personalRules = [];
+  for (const [id, { source, filePath }] of Object.entries(PERSONAL_RULE_SOURCES)) {
+    const rule = parseRule(source);
+    if (rule) {
+      rule.source = "personal";
+      rule.sourceFilePath = filePath;
+      personalRules.push(rule);
+    } else {
+      warnCore("RuleEngine", `Failed to parse personal rule: ${id}`);
+    }
+  }
+  return personalRules;
+}
+function loadProjectRules() {
+  if (projectRules) return projectRules;
+  projectRules = [];
+  for (const [id, { source, filePath }] of Object.entries(PROJECT_RULE_SOURCES)) {
+    const rule = parseRule(source);
+    if (rule) {
+      rule.source = "project";
+      rule.sourceFilePath = filePath;
+      projectRules.push(rule);
+    } else {
+      warnCore("RuleEngine", `Failed to parse project rule: ${id}`);
+    }
+  }
+  return projectRules;
+}
+function getAllRules() {
+  const builtin = loadBuiltinRules();
+  const personal = loadPersonalRules();
+  const project = loadProjectRules();
+  const merged = /* @__PURE__ */ new Map();
+  for (const r of builtin) merged.set(r.id, r);
+  for (const r of personal) merged.set(r.id, r);
+  for (const r of project) merged.set(r.id, r);
+  for (const r of inMemoryOverrides) merged.set(r.id, r);
+  return [...merged.values()];
+}
 
-// node_modules/leo-profanity/src/index.js
-var require_src = __commonJS({
-  "node_modules/leo-profanity/src/index.js"(exports, module) {
-    var LeoProfanity = {
-      /** @type {Object.<string, Array.string>} */
-      wordDictionary: {},
-      /** @type {Array.string} */
-      words: [],
-      /** @type {Set<string>} Internal Set for O(1) lookups */
-      _wordsSet: /* @__PURE__ */ new Set(),
-      /** @type {Set<string>} Whitelist of words to exclude from filtering */
-      _whitelist: /* @__PURE__ */ new Set(),
-      /**
-       * Sync the internal Set with the words array
-       *
-       * @private
-       */
-      _syncSet: function() {
-        this._wordsSet = new Set(this.words);
-      },
-      /**
-       * Remove word from the list
-       *
-       * @private
-       * @param {string} str - word
-       */
-      removeWord: function(str2) {
-        const index = this.words.indexOf(str2);
-        if (index !== -1) {
-          this.words.splice(index, 1);
-          this._syncSet();
-        }
-        return this;
-      },
-      /**
-       * Add word into the list
-       *
-       * @private
-       * @param {string} str - word
-       */
-      addWord: function(str2) {
-        if (this.words.indexOf(str2) === -1) {
-          this.words.push(str2);
-          this._syncSet();
-        }
-        return this;
-      },
-      /**
-       * Return replacement word from key
-       *
-       * @example
-       * // output: '***'
-       * getReplacementWord('*', 3)
-       *
-       * // output: '----'
-       * getReplacementWord('-', 4)
-       *
-       * @private
-       * @param {string} key
-       * @param {number} n
-       * @returns string
-       */
-      getReplacementWord: function(key, n) {
-        let replacementWord = "";
-        for (let i = 0; i < n; i++) {
-          replacementWord += key;
-        }
-        return replacementWord;
-      },
-      /**
-       * Sanitize string for this project
-       * 1. Convert to lower case
-       * 2. Replace comma and dot with space
-       *
-       * @private
-       * @param {string} str
-       * @returns {string}
-       */
-      sanitize: function(str2) {
-        return str2.toLowerCase().replace(/\.|,/g, " ");
-      },
-      /**
-       * Return all current profanity words
-       *
-       * @example
-       * filter.list();
-       *
-       * @public
-       * @returns {Array.string}
-       */
-      list: function() {
-        return this.words;
-      },
-      /**
-       * Check the string contain profanity words or not
-       * Approach, to make it fast ASAP.
-       * Check out more cases on "clean" method
-       *
-       * @example
-       * // output: true
-       * filter.check('I have boob');
-       *
-       * @see http://stackoverflow.com/questions/26425637/javascript-split-string-with-white-space
-       * @see http://stackoverflow.com/questions/6116474/how-to-find-if-an-array-contains-a-specific-string-in-javascript-jquery
-       * @see http://stackoverflow.com/questions/9141951/splitting-string-by-whitespace-without-empty-elements
-       * @public
-       * @param {string} str
-       * @returns {boolean}
-       */
-      check: function(str2) {
-        if (!str2) return false;
-        const sanitizedStr = this.sanitize(str2);
-        const strs = sanitizedStr.match(/[^ ]+/g) || [];
-        for (const word of strs) {
-          if (this._wordsSet.has(word) && !this._whitelist.has(word)) return true;
-        }
-        return false;
-      },
-      /**
-       * Internal proceeding method
-       *
-       * @todo improve algorithm
-       * @see http://stackoverflow.com/questions/26425637/javascript-split-string-with-white-space
-       * @private
-       * @param {string} str
-       * @param {string} [replaceKey=*] one character only
-       * @param {string} [nbLetters=0] number of ignoring letters from the beginning
-       * @returns {string}
-       */
-      proceed: function(str2, replaceKey, nbLetters) {
-        if (!str2) return "";
-        if (typeof replaceKey === "undefined") replaceKey = "*";
-        if (typeof nbLetters === "undefined") nbLetters = 0;
-        const sanitizedStr = this.sanitize(str2);
-        const sanitizedArr = sanitizedStr.split(/(\s)/);
-        const resultArr = str2.split(/(\s|,|\.)/);
-        const badWords = [];
-        sanitizedArr.forEach((item, index) => {
-          if (this._wordsSet.has(item) && !this._whitelist.has(item)) {
-            const replacementWord = item.slice(0, nbLetters) + this.getReplacementWord(replaceKey, item.length - nbLetters);
-            badWords.push(resultArr[index]);
-            resultArr[index] = replacementWord;
-          }
-        });
-        const result = resultArr.join("");
-        return [result, badWords];
-      },
-      /**
-       * Replace profanity words
-       *
-       * @example
-       * // no bad word
-       * // output: I have 2 eyes
-       * filter.clean('I have 2 eyes');
-       *
-       * // normal case
-       * // output: I have ****, etc.
-       * filter.clean('I have boob, etc.');
-       *
-       * // case sensitive
-       * // output: I have ****
-       * filter.clean('I have BoOb');
-       *
-       * // separated by comma and dot
-       * // output: I have ****.
-       * filter.clean('I have BoOb.');
-       *
-       * // multi occurrence
-       * // output: I have ****,****, ***, and etc.
-       * filter.clean('I have boob,boob, ass, and etc.');
-       *
-       * // should not detect unspaced-word
-       * // output: Buy classic watches online
-       * filter.clean('Buy classic watches online');
-       *
-       * // clean with custom replacement-character
-       * // output: I have ++++
-       * filter.clean('I have boob', '+');
-       *
-       * // support "clear letter" in the beginning of the word
-       * // output: I have bo++
-       * filter.clean('I have boob', '+', 2);
-       *
-       * // using options object
-       * // output: I have bo++
-       * filter.clean('I have boob', { replaceKey: '+', nbLetters: 2 });
-       *
-       * @public
-       * @param {string} str
-       * @param {string|Object} [replaceKeyOrOptions=*] one character or options object
-       * @param {string} [replaceKeyOrOptions.replaceKey=*] replacement character
-       * @param {number} [replaceKeyOrOptions.nbLetters=0] letters to keep from beginning
-       * @param {number} [nbLetters=0] number of ignoring letters from the beginning
-       * @returns {string}
-       */
-      clean: function(str2, replaceKeyOrOptions, nbLetters) {
-        if (!str2) return "";
-        let replaceKey = "*";
-        let letters = 0;
-        if (typeof replaceKeyOrOptions === "object" && replaceKeyOrOptions !== null) {
-          replaceKey = replaceKeyOrOptions.replaceKey || "*";
-          letters = replaceKeyOrOptions.nbLetters || 0;
-        } else {
-          replaceKey = replaceKeyOrOptions || "*";
-          letters = nbLetters || 0;
-        }
-        return this.proceed(str2, replaceKey, letters)[0];
-      },
-      /**
-       * Get list of used bad/profanity words
-       *
-       * @example
-       * // should return original string if string not contain profanity word
-       * // output: []
-       * filter.badWordsUsed('I have 2 eyes')
-       *
-       * // should found profanity word
-       * // output: ['zoophilia']
-       * filter.badWordsUsed('lorem zoophilia ipsum')
-       *
-       * // should detect case sensitive
-       * // output: ['BoOb']
-       * filter.badWordsUsed('I have BoOb')
-       *
-       * // should detect multi occurrence
-       * // output: ['boob', 'boob', 'ass']
-       * filter.badWordsUsed('I have boob,boob, ass, and etc.')
-       *
-       * // should not detect unspaced-word
-       * // output: []
-       * filter.badWordsUsed('Buy classic watches online')
-       *
-       * // should detect multi-length-space and multi-space
-       * // output: ['BoOb']
-       * filter.badWordsUsed(',I h  a.   v e BoOb.')
-       *
-       * @public
-       * @param {string} str
-       * @returns {Array.string}
-       */
-      badWordsUsed: function(str2) {
-        if (!str2) return [];
-        return this.proceed(str2, "*")[1];
-      },
-      /**
-       * Add word to the list
-       *
-       * @example
-       * // add word
-       * filter.add('b00b');
-       *
-       * // add word's array
-       * // check duplication automatically
-       * filter.add(['b00b', 'b@@b']);
-       *
-       * @public
-       * @param {string|Array.string} data
-       */
-      add: function(data) {
-        if (typeof data === "string") {
-          this.addWord(data);
-        } else if (data.constructor === Array) {
-          data.forEach((word) => {
-            this.addWord(word);
-          });
-        }
-        return this;
-      },
-      /**
-       * Remove word from the list
-       *
-       * @example
-       * // remove word
-       * filter.remove('b00b');
-       *
-       * // remove word's array
-       * filter.remove(['b00b', 'b@@b']);
-       *
-       * @public
-       * @param {string|Array.string} data
-       */
-      remove: function(data) {
-        if (typeof data === "string") {
-          this.removeWord(data);
-        } else if (data.constructor === Array) {
-          data.forEach((word) => {
-            this.removeWord(word);
-          });
-        }
-        return this;
-      },
-      /**
-       * Reset word list by using en dictionary
-       * (also remove word that manually add)
-       *
-       * @public
-       */
-      reset: function() {
-        this.loadDictionary("en");
-        return this;
-      },
-      /**
-       * Clear all words in the list
-       *
-       * @public
-       */
-      clearList: function() {
-        this.words = [];
-        this._syncSet();
-        return this;
-      },
-      /**
-       * Return word list from dictionary
-       *
-       * @example
-       * // returns words in en dictionary
-       * filter.getDictionary();
-       *
-       * // returns words in fr dictionary
-       * filter.getDictionary('fr');
-       *
-       * @public
-       * @param {string} [name=en] dictionary name
-       * @returns {Array.string}
-       */
-      getDictionary: function(name = "en") {
-        name = name in this.wordDictionary ? name : "en";
-        return this.wordDictionary[name];
-      },
-      /**
-       * Load word list from dictionary to using in the filter
-       *
-       * @example
-       * // replace current dictionary with the french one
-       * filter.loadDictionary('fr');
-       *
-       * // replace dictionary with the default one (same as filter.reset())
-       * filter.loadDictionary();
-       *
-       * @public
-       * @param {string} [name=en]
-       */
-      loadDictionary: function(name = "en") {
-        this.words = JSON.parse(JSON.stringify(this.getDictionary(name)));
-        this._syncSet();
-      },
-      /**
-       * Add or create dictionary
-       *
-       * @example
-       * // create new dictionary
-       * filter.addDictionary('th', ['หนึ่ง', 'สอง', 'สาม', 'สี่', 'ห้า'])
-       *
-       * @public
-       * @param {string} name dictionary name
-       * @param {Array.string} words dictionary words
-       */
-      addDictionary: function(name, words) {
-        this.wordDictionary[name] = words;
-        this.loadDictionary(name);
-        return this;
-      },
-      /**
-       * Remove dictionary
-       *
-       * @example
-       * // remove dictionary
-       * filter.removeDictionary('th')
-       *
-       * @public
-       * @param {string} name dictionary name
-       */
-      removeDictionary: function(name) {
-        delete this.wordDictionary[name];
-        return this;
-      },
-      /**
-       * Add word(s) to whitelist (words that should not be filtered)
-       *
-       * @example
-       * // whitelist a word
-       * filter.addWhitelist('classic');
-       *
-       * // whitelist multiple words
-       * filter.addWhitelist(['classic', 'assess']);
-       *
-       * @public
-       * @param {string|Array.string} data
-       * @returns this for chaining
-       */
-      addWhitelist: function(data) {
-        if (typeof data === "string") {
-          this._whitelist.add(data.toLowerCase());
-        } else if (Array.isArray(data)) {
-          data.forEach((word) => {
-            this._whitelist.add(word.toLowerCase());
-          });
-        }
-        return this;
-      },
-      /**
-       * Remove word(s) from whitelist
-       *
-       * @example
-       * // remove from whitelist
-       * filter.removeWhitelist('classic');
-       *
-       * // remove multiple words
-       * filter.removeWhitelist(['classic', 'assess']);
-       *
-       * @public
-       * @param {string|Array.string} data
-       * @returns this for chaining
-       */
-      removeWhitelist: function(data) {
-        if (typeof data === "string") {
-          this._whitelist.delete(data.toLowerCase());
-        } else if (Array.isArray(data)) {
-          data.forEach((word) => {
-            this._whitelist.delete(word.toLowerCase());
-          });
-        }
-        return this;
-      },
-      /**
-       * Clear all words from whitelist
-       *
-       * @example
-       * filter.clearWhitelist();
-       *
-       * @public
-       * @returns this for chaining
-       */
-      clearWhitelist: function() {
-        this._whitelist.clear();
-        return this;
-      },
-      /**
-       * Get all whitelisted words
-       *
-       * @example
-       * filter.getWhitelist();
-       *
-       * @public
-       * @returns {Array.string}
-       */
-      getWhitelist: function() {
-        return Array.from(this._whitelist);
-      }
-    };
-    if (typeof module !== "undefined" && module.exports != null) {
-      LeoProfanity.wordDictionary["en"] = require_default();
-      try {
-        LeoProfanity.wordDictionary["fr"] = require_dist2().array;
-      } catch (e) {
-      }
-      try {
-        LeoProfanity.wordDictionary["ru"] = require_dist3().flatWords;
-      } catch (e) {
-      }
-      LeoProfanity.words = JSON.parse(JSON.stringify(LeoProfanity.wordDictionary ? LeoProfanity.wordDictionary["en"] : []));
-      LeoProfanity._syncSet();
-      module.exports = LeoProfanity;
-      exports.default = LeoProfanity;
+// core/dsl/types.ts
+var TokenType = /* @__PURE__ */ ((TokenType2) => {
+  TokenType2[TokenType2["NUMBER"] = 0] = "NUMBER";
+  TokenType2[TokenType2["STRING"] = 1] = "STRING";
+  TokenType2[TokenType2["BOOLEAN"] = 2] = "BOOLEAN";
+  TokenType2[TokenType2["IDENTIFIER"] = 3] = "IDENTIFIER";
+  TokenType2[TokenType2["LT"] = 4] = "LT";
+  TokenType2[TokenType2["GT"] = 5] = "GT";
+  TokenType2[TokenType2["LTE"] = 6] = "LTE";
+  TokenType2[TokenType2["GTE"] = 7] = "GTE";
+  TokenType2[TokenType2["EQ"] = 8] = "EQ";
+  TokenType2[TokenType2["NEQ"] = 9] = "NEQ";
+  TokenType2[TokenType2["AND"] = 10] = "AND";
+  TokenType2[TokenType2["OR"] = 11] = "OR";
+  TokenType2[TokenType2["NOT"] = 12] = "NOT";
+  TokenType2[TokenType2["PLUS"] = 13] = "PLUS";
+  TokenType2[TokenType2["MINUS"] = 14] = "MINUS";
+  TokenType2[TokenType2["STAR"] = 15] = "STAR";
+  TokenType2[TokenType2["SLASH"] = 16] = "SLASH";
+  TokenType2[TokenType2["LPAREN"] = 17] = "LPAREN";
+  TokenType2[TokenType2["RPAREN"] = 18] = "RPAREN";
+  TokenType2[TokenType2["LBRACKET"] = 19] = "LBRACKET";
+  TokenType2[TokenType2["RBRACKET"] = 20] = "RBRACKET";
+  TokenType2[TokenType2["DOT"] = 21] = "DOT";
+  TokenType2[TokenType2["COMMA"] = 22] = "COMMA";
+  TokenType2[TokenType2["PIPE"] = 23] = "PIPE";
+  TokenType2[TokenType2["COLON"] = 24] = "COLON";
+  TokenType2[TokenType2["EOF"] = 25] = "EOF";
+  return TokenType2;
+})(TokenType || {});
+
+// core/dsl/lexer.ts
+var KEYWORDS = {
+  and: 10 /* AND */,
+  or: 11 /* OR */,
+  not: 12 /* NOT */,
+  true: 2 /* BOOLEAN */,
+  false: 2 /* BOOLEAN */,
+  AND: 10 /* AND */,
+  OR: 11 /* OR */,
+  NOT: 12 /* NOT */,
+  TRUE: 2 /* BOOLEAN */,
+  FALSE: 2 /* BOOLEAN */
+};
+var TWO_CHAR_TOKENS = {
+  "<=": 6 /* LTE */,
+  ">=": 7 /* GTE */,
+  "==": 8 /* EQ */,
+  "!=": 9 /* NEQ */
+};
+var SINGLE_CHAR_TOKENS = {
+  "<": 4 /* LT */,
+  ">": 5 /* GT */,
+  "(": 17 /* LPAREN */,
+  ")": 18 /* RPAREN */,
+  "[": 19 /* LBRACKET */,
+  "]": 20 /* RBRACKET */,
+  ".": 21 /* DOT */,
+  ",": 22 /* COMMA */,
+  "|": 23 /* PIPE */,
+  ":": 24 /* COLON */,
+  "+": 13 /* PLUS */,
+  "*": 15 /* STAR */
+};
+var REGEX_FLAG_RE = /[gimsuy]/;
+var LexerError = class extends Error {
+  constructor(message, pos) {
+    super(`Lexer error at position ${pos}: ${message}`);
+    this.pos = pos;
+  }
+  pos;
+};
+function lex(input) {
+  const tokens = [];
+  let index = 0;
+  while (index < input.length) {
+    index = skipWhitespace(input, index);
+    if (index >= input.length) break;
+    const prevToken = tokens[tokens.length - 1];
+    const token = readTwoCharToken(input, index) ?? readSingleCharToken(input, index) ?? readSlashToken(input, index, prevToken) ?? readMinusToken(input, index, prevToken) ?? readNumberToken(input, index) ?? readQuotedStringToken(input, index) ?? readIdentifierToken(input, index);
+    if (!token) {
+      throw new LexerError(`Unexpected character '${input[index]}'`, index);
+    }
+    tokens.push(token.token);
+    index = token.nextIndex;
+  }
+  tokens.push({ type: 25 /* EOF */, value: "", pos: input.length });
+  return tokens;
+}
+function skipWhitespace(input, start) {
+  let index = start;
+  while (index < input.length && isWhitespace(input[index])) index++;
+  return index;
+}
+function isWhitespace(char) {
+  return char === " " || char === "	" || char === "\r" || char === "\n";
+}
+function createToken(type, value, pos, nextIndex) {
+  return { token: { type, value, pos }, nextIndex };
+}
+function readTwoCharToken(input, index) {
+  const type = TWO_CHAR_TOKENS[input.slice(index, index + 2)];
+  return type === void 0 ? null : createToken(type, input.slice(index, index + 2), index, index + 2);
+}
+function readSingleCharToken(input, index) {
+  const char = input[index];
+  const type = SINGLE_CHAR_TOKENS[char];
+  return type === void 0 ? null : createToken(type, char, index, index + 1);
+}
+function isDivisionContext(token) {
+  return token?.type === 0 /* NUMBER */ || token?.type === 3 /* IDENTIFIER */ || token?.type === 18 /* RPAREN */ || token?.type === 20 /* RBRACKET */;
+}
+function readSlashToken(input, index, prevToken) {
+  if (input[index] !== "/") return null;
+  if (isDivisionContext(prevToken)) {
+    return createToken(16 /* SLASH */, "/", index, index + 1);
+  }
+  return readRegexToken(input, index);
+}
+function isUnaryMinusContext(token) {
+  return token === void 0 || token.type === 17 /* LPAREN */ || token.type === 22 /* COMMA */ || token.type === 4 /* LT */ || token.type === 5 /* GT */ || token.type === 6 /* LTE */ || token.type === 7 /* GTE */ || token.type === 8 /* EQ */ || token.type === 9 /* NEQ */ || token.type === 10 /* AND */ || token.type === 11 /* OR */ || token.type === 12 /* NOT */ || token.type === 13 /* PLUS */ || token.type === 14 /* MINUS */ || token.type === 15 /* STAR */ || token.type === 16 /* SLASH */;
+}
+function readMinusToken(input, index, prevToken) {
+  if (input[index] !== "-") return null;
+  if (isUnaryMinusContext(prevToken) && isDigit(input[index + 1] ?? "")) {
+    return readNumberToken(input, index, true);
+  }
+  return createToken(14 /* MINUS */, "-", index, index + 1);
+}
+function readNumberToken(input, index, allowLeadingMinus = false) {
+  const firstChar = input[index];
+  if (!isDigit(firstChar) && !(allowLeadingMinus && firstChar === "-")) return null;
+  let nextIndex = index + 1;
+  while (nextIndex < input.length && (isDigit(input[nextIndex]) || input[nextIndex] === ".")) {
+    nextIndex++;
+  }
+  return createToken(0 /* NUMBER */, input.slice(index, nextIndex), index, nextIndex);
+}
+function readQuotedStringToken(input, index) {
+  const quote = input[index];
+  if (quote !== '"' && quote !== "'") return null;
+  let nextIndex = index + 1;
+  let value = "";
+  while (nextIndex < input.length && input[nextIndex] !== quote) {
+    if (input[nextIndex] === "\\" && nextIndex + 1 < input.length) nextIndex++;
+    value += input[nextIndex];
+    nextIndex++;
+  }
+  if (nextIndex < input.length) nextIndex++;
+  return createToken(1 /* STRING */, value, index, nextIndex);
+}
+function readRegexToken(input, index) {
+  let nextIndex = index + 1;
+  let pattern = "";
+  while (nextIndex < input.length && input[nextIndex] !== "/") {
+    if (input[nextIndex] === "\\" && nextIndex + 1 < input.length) {
+      pattern += input[nextIndex];
+      nextIndex++;
+    }
+    pattern += input[nextIndex];
+    nextIndex++;
+  }
+  if (nextIndex < input.length) nextIndex++;
+  const flagsStart = nextIndex;
+  while (nextIndex < input.length && REGEX_FLAG_RE.test(input[nextIndex])) nextIndex++;
+  const flags = input.slice(flagsStart, nextIndex);
+  return createToken(1 /* STRING */, `/${pattern}/${flags}`, index, nextIndex);
+}
+function readIdentifierToken(input, index) {
+  if (!isIdentStart(input[index])) return null;
+  let nextIndex = index + 1;
+  while (nextIndex < input.length && isIdentPart(input[nextIndex])) nextIndex++;
+  const value = input.slice(index, nextIndex);
+  return createToken(KEYWORDS[value] ?? 3 /* IDENTIFIER */, value, index, nextIndex);
+}
+function isDigit(c) {
+  return c >= "0" && c <= "9";
+}
+function isIdentStart(c) {
+  return c >= "a" && c <= "z" || c >= "A" && c <= "Z" || c === "_";
+}
+function isIdentPart(c) {
+  return isIdentStart(c) || isDigit(c);
+}
+
+// core/dsl/parser.ts
+var ParseError = class extends Error {
+  constructor(message, pos) {
+    super(`Parse error at position ${pos}: ${message}`);
+    this.pos = pos;
+  }
+  pos;
+};
+var MAX_PARSE_DEPTH = 64;
+function parse(tokens) {
+  let pos = 0;
+  let depth = 0;
+  function peek() {
+    return tokens[pos];
+  }
+  function advance() {
+    return tokens[pos++];
+  }
+  function expect(type) {
+    const t = peek();
+    if (t.type !== type) {
+      throw new ParseError(`Expected ${TokenType[type]}, got ${TokenType[t.type]} '${t.value}'`, t.pos);
+    }
+    return advance();
+  }
+  function enter() {
+    depth++;
+    if (depth > MAX_PARSE_DEPTH) {
+      throw new ParseError(`Expression too deeply nested (max depth ${MAX_PARSE_DEPTH})`, peek().pos);
     }
   }
-});
+  function exit() {
+    depth--;
+  }
+  function parseExpr() {
+    return parseOr();
+  }
+  function parseOr() {
+    enter();
+    try {
+      let left = parseAnd();
+      while (peek().type === 11 /* OR */) {
+        advance();
+        const right = parseAnd();
+        left = { type: "binary", op: "OR", left, right };
+      }
+      return left;
+    } finally {
+      exit();
+    }
+  }
+  function parseAnd() {
+    enter();
+    try {
+      let left = parseNot();
+      while (peek().type === 10 /* AND */) {
+        advance();
+        const right = parseNot();
+        left = { type: "binary", op: "AND", left, right };
+      }
+      return left;
+    } finally {
+      exit();
+    }
+  }
+  function parseNot() {
+    enter();
+    try {
+      if (peek().type === 12 /* NOT */) {
+        advance();
+        const operand = parseNot();
+        return { type: "unary", op: "NOT", operand };
+      }
+      return parseComparison();
+    } finally {
+      exit();
+    }
+  }
+  function parseComparison() {
+    enter();
+    try {
+      const left = parseAddition();
+      const t = peek();
+      if (t.type === 4 /* LT */ || t.type === 5 /* GT */ || t.type === 6 /* LTE */ || t.type === 7 /* GTE */ || t.type === 8 /* EQ */ || t.type === 9 /* NEQ */) {
+        const op = advance().value;
+        const right = parseAddition();
+        return { type: "binary", op, left, right };
+      }
+      return left;
+    } finally {
+      exit();
+    }
+  }
+  function parseAddition() {
+    enter();
+    try {
+      let left = parseMultiplication();
+      while (peek().type === 13 /* PLUS */ || peek().type === 14 /* MINUS */) {
+        const op = advance().value;
+        const right = parseMultiplication();
+        left = { type: "binary", op, left, right };
+      }
+      return left;
+    } finally {
+      exit();
+    }
+  }
+  function parseMultiplication() {
+    enter();
+    try {
+      let left = parsePipe();
+      while (peek().type === 15 /* STAR */ || peek().type === 16 /* SLASH */) {
+        const op = advance().value;
+        const right = parsePipe();
+        left = { type: "binary", op, left, right };
+      }
+      return left;
+    } finally {
+      exit();
+    }
+  }
+  function parsePipe() {
+    enter();
+    try {
+      let left = parsePrimary();
+      while (peek().type === 23 /* PIPE */) {
+        advance();
+        const filterName = expect(3 /* IDENTIFIER */).value;
+        let arg;
+        if (peek().type === 24 /* COLON */) {
+          advance();
+          arg = parsePrimary();
+        }
+        left = { type: "pipe", value: left, filter: filterName, arg };
+      }
+      return left;
+    } finally {
+      exit();
+    }
+  }
+  function parsePrimary() {
+    enter();
+    try {
+      const t = peek();
+      if (t.type === 0 /* NUMBER */) {
+        advance();
+        return { type: "number", value: Number.parseFloat(t.value) };
+      }
+      if (t.type === 1 /* STRING */) {
+        advance();
+        return { type: "string", value: t.value };
+      }
+      if (t.type === 2 /* BOOLEAN */) {
+        advance();
+        return { type: "boolean", value: t.value.toLowerCase() === "true" };
+      }
+      if (t.type === 19 /* LBRACKET */) {
+        advance();
+        const elements = [];
+        if (peek().type !== 20 /* RBRACKET */) {
+          elements.push(parseExpr());
+          while (peek().type === 22 /* COMMA */) {
+            advance();
+            elements.push(parseExpr());
+          }
+        }
+        expect(20 /* RBRACKET */);
+        return { type: "array", elements };
+      }
+      if (t.type === 17 /* LPAREN */) {
+        advance();
+        const inner = parseExpr();
+        expect(18 /* RPAREN */);
+        return inner;
+      }
+      if (t.type === 3 /* IDENTIFIER */) {
+        return parseCallOrField();
+      }
+      throw new ParseError(`Unexpected token '${t.value}'`, t.pos);
+    } finally {
+      exit();
+    }
+  }
+  function parseCallOrField() {
+    const name = advance().value;
+    if (peek().type === 17 /* LPAREN */) {
+      advance();
+      const args = [];
+      if (peek().type !== 18 /* RPAREN */) {
+        args.push(parseExpr());
+        while (peek().type === 22 /* COMMA */) {
+          advance();
+          args.push(parseExpr());
+        }
+      }
+      expect(18 /* RPAREN */);
+      let result = { type: "call", name, args };
+      while (peek().type === 21 /* DOT */) {
+        advance();
+        const field = expect(3 /* IDENTIFIER */).value;
+        result = { type: "field_access", object: result, field };
+      }
+      return result;
+    }
+    let node = { type: "identifier", name };
+    while (peek().type === 21 /* DOT */) {
+      advance();
+      const field = expect(3 /* IDENTIFIER */).value;
+      node = { type: "field_access", object: node, field };
+    }
+    return node;
+  }
+  const ast = parseExpr();
+  if (peek().type !== 25 /* EOF */) {
+    throw new ParseError(`Unexpected trailing token '${peek().value}'`, peek().pos);
+  }
+  return ast;
+}
+
+// core/profanity.ts
+var import_leo_profanity = __toESM(require_src(), 1);
+function stripCode(text) {
+  return text.replaceAll(/```[\s\S]*?```/g, "").replaceAll(/`[^`]+`/g, "");
+}
+function containsProfanity(text) {
+  if (!text) return false;
+  return import_leo_profanity.default.check(stripCode(text));
+}
+function extractProfaneWords(text) {
+  if (!text) return [];
+  const cleaned = stripCode(text);
+  const found = import_leo_profanity.default.badWordsUsed(cleaned);
+  const seen = /* @__PURE__ */ new Set();
+  const out = [];
+  for (const raw of found) {
+    const w = raw.toLowerCase();
+    if (!seen.has(w)) {
+      seen.add(w);
+      out.push(w);
+    }
+  }
+  return out;
+}
+
+// core/dsl/safe-regex.ts
+var MAX_PATTERN_LEN = 1e3;
+var MAX_TEST_INPUT_LEN = 1e5;
+var CACHE_MAX = 256;
+var regexCache = /* @__PURE__ */ new Map();
+var rejectedPatterns = /* @__PURE__ */ new Set();
+function compileSafe(pattern, flags = "") {
+  const key = `${pattern}::${flags}`;
+  const cached3 = regexCache.get(key);
+  if (cached3) return cached3;
+  if (rejectedPatterns.has(key)) return null;
+  if (typeof pattern !== "string" || pattern.length > MAX_PATTERN_LEN) {
+    rejectedPatterns.add(key);
+    warnCore("SafeRegex", `Pattern rejected (length > ${MAX_PATTERN_LEN}): ${pattern.slice(0, 40)}...`);
+    return null;
+  }
+  if (!isLikelySafe(pattern)) {
+    rejectedPatterns.add(key);
+    warnCore("SafeRegex", `Pattern rejected (potential catastrophic backtracking): ${pattern}`);
+    return null;
+  }
+  let re;
+  try {
+    re = new RegExp(pattern, flags);
+  } catch (err) {
+    rejectedPatterns.add(key);
+    warnCore("SafeRegex", `Invalid regex '${pattern}' flags='${flags}': ${err.message}`);
+    return null;
+  }
+  if (regexCache.size >= CACHE_MAX) {
+    const firstKey = regexCache.keys().next().value;
+    if (firstKey !== void 0) regexCache.delete(firstKey);
+  }
+  regexCache.set(key, re);
+  return re;
+}
+function testSafe(re, input) {
+  if (!re) return false;
+  const s = input.length > MAX_TEST_INPUT_LEN ? input.slice(0, MAX_TEST_INPUT_LEN) : input;
+  try {
+    re.lastIndex = 0;
+    return re.test(s);
+  } catch {
+    return false;
+  }
+}
+function skipEscapedChar(pattern, index) {
+  return pattern[index] === "\\" ? index + 1 : index;
+}
+function skipCharacterClass(pattern, index) {
+  let nextIndex = index + 1;
+  while (nextIndex < pattern.length && pattern[nextIndex] !== "]") {
+    if (pattern[nextIndex] === "\\") nextIndex++;
+    nextIndex++;
+  }
+  return nextIndex;
+}
+function hasUnboundedQuantifierAt(pattern, index) {
+  const char = pattern[index];
+  return char === "+" || char === "*" || char === "{" && /^\{\d+,\d*\}/.test(pattern.slice(index));
+}
+function closeGroup(pattern, index, groupStack, starHeight, maxStarHeight) {
+  const group = groupStack.pop();
+  if (!hasUnboundedQuantifierAt(pattern, index + 1)) {
+    return { safe: true, starHeight, maxStarHeight };
+  }
+  const nextStarHeight = starHeight + 1;
+  const nextMaxStarHeight = Math.max(maxStarHeight, nextStarHeight);
+  if (group?.hasInnerUnbounded) return { safe: false, starHeight: nextStarHeight, maxStarHeight: nextMaxStarHeight };
+  const body = pattern.slice(group ? group.start + 1 : 0, index);
+  if (hasOverlappingAlternation(body)) {
+    return { safe: false, starHeight: nextStarHeight, maxStarHeight: nextMaxStarHeight };
+  }
+  if (isNullableBody(body)) {
+    return { safe: false, starHeight: nextStarHeight, maxStarHeight: nextMaxStarHeight };
+  }
+  return { safe: true, starHeight: nextStarHeight, maxStarHeight: nextMaxStarHeight };
+}
+function markInnerUnbounded(groupStack) {
+  const top = groupStack[groupStack.length - 1];
+  if (top) top.hasInnerUnbounded = true;
+}
+function isLikelySafe(pattern) {
+  let starHeight = 0;
+  let maxStarHeight = 0;
+  const groupStack = [];
+  for (let i = 0; i < pattern.length; i++) {
+    const ch = pattern[i];
+    if (ch === "\\") {
+      i = skipEscapedChar(pattern, i);
+      continue;
+    }
+    if (ch === "[") {
+      i = skipCharacterClass(pattern, i);
+      continue;
+    }
+    if (ch === "(") {
+      groupStack.push({ start: i, hasInnerUnbounded: false });
+      continue;
+    }
+    if (ch === ")") {
+      const result = closeGroup(pattern, i, groupStack, starHeight, maxStarHeight);
+      if (!result.safe) return false;
+      starHeight = result.starHeight;
+      maxStarHeight = result.maxStarHeight;
+      continue;
+    }
+    if (hasUnboundedQuantifierAt(pattern, i)) {
+      markInnerUnbounded(groupStack);
+    }
+  }
+  return maxStarHeight <= 2;
+}
+var CLASS_ESCAPES = /* @__PURE__ */ new Set(["w", "W", "d", "D", "s", "S"]);
+function splitTopLevelBranches(body) {
+  const branches = [];
+  let depth = 0;
+  let start = 0;
+  for (let i = 0; i < body.length; i++) {
+    const ch = body[i];
+    if (ch === "\\") {
+      i++;
+      continue;
+    }
+    if (ch === "[") {
+      i = skipCharacterClass(body, i);
+      continue;
+    }
+    if (ch === "(") depth++;
+    else if (ch === ")") depth--;
+    else if (ch === "|" && depth === 0) {
+      branches.push(body.slice(start, i));
+      start = i + 1;
+    }
+  }
+  branches.push(body.slice(start));
+  return branches;
+}
+function hasOverlappingAlternation(body) {
+  const tokens = splitTopLevelBranches(body).map(firstToken);
+  if (tokens.length < 2) return false;
+  for (let i = 0; i < tokens.length; i++) {
+    for (let j = i + 1; j < tokens.length; j++) {
+      if (tokensOverlap(tokens[i], tokens[j])) return true;
+    }
+  }
+  return false;
+}
+function firstToken(branch) {
+  const body = branch.startsWith("^") ? branch.slice(1) : branch;
+  if (body.length === 0) return null;
+  if (body[0] === ".") return { set: true, source: "." };
+  if (body[0] === "[") return { set: true, source: body.slice(0, skipCharacterClass(body, 0) + 1) };
+  if (body[0] === "\\" && body.length > 1 && CLASS_ESCAPES.has(body[1])) {
+    return { set: true, source: body.slice(0, 2) };
+  }
+  const prefix = literalPrefix(body);
+  return prefix ? { set: false, literal: prefix } : null;
+}
+function tokensOverlap(a, b) {
+  if (!a || !b) return false;
+  if (a.set && b.set) return true;
+  if (!a.set && !b.set) {
+    const al = a.literal;
+    const bl = b.literal;
+    return al.startsWith(bl) || bl.startsWith(al);
+  }
+  const set2 = a.set ? a : b;
+  const literal2 = a.set ? b : a;
+  return setMatchesChar(set2.source, literal2.literal[0]);
+}
+function setMatchesChar(source, ch) {
+  try {
+    return new RegExp(`^(?:${source})$`).test(ch);
+  } catch {
+    return true;
+  }
+}
+function literalPrefix(branch) {
+  let out = "";
+  for (let i = 0; i < branch.length; i++) {
+    const ch = branch[i];
+    if (ch === "\\" && i + 1 < branch.length) {
+      out += branch[i + 1];
+      i++;
+      continue;
+    }
+    if ("()[]{}|+*?.^$".includes(ch)) break;
+    out += ch;
+  }
+  return out;
+}
+function isNullableBody(body) {
+  let b = body;
+  if (b.startsWith("?:")) {
+    b = b.slice(2);
+  } else if (b.startsWith("?<") && !b.startsWith("?<=") && !b.startsWith("?<!")) {
+    const close = b.indexOf(">");
+    if (close === -1) return true;
+    b = b.slice(close + 1);
+  } else if (b.startsWith("?")) {
+    return true;
+  }
+  return splitTopLevelBranches(b).some(isNullableBranch);
+}
+function isNullableBranch(branch) {
+  let i = 0;
+  while (i < branch.length) {
+    const ch = branch[i];
+    if (ch === "^" || ch === "$") {
+      i++;
+      continue;
+    }
+    let atomEnd = i;
+    let atomNullable = false;
+    if (ch === "\\") {
+      atomEnd = i + 1;
+    } else if (ch === "[") {
+      atomEnd = skipCharacterClass(branch, i);
+    } else if (ch === "(") {
+      atomEnd = findGroupEnd(branch, i);
+      atomNullable = isNullableBody(branch.slice(i + 1, atomEnd));
+    }
+    let next = atomEnd + 1;
+    const q = branch[next];
+    if (q === "?" || q === "*") {
+      atomNullable = true;
+      next++;
+    } else if (q === "+") {
+      next++;
+    } else if (q === "{") {
+      const m = /^\{(\d+),?\d*\}/.exec(branch.slice(next));
+      if (m) {
+        if (m[1] === "0") atomNullable = true;
+        next += m[0].length;
+      }
+    }
+    if (branch[next] === "?") next++;
+    if (!atomNullable) return false;
+    i = next;
+  }
+  return true;
+}
+function findGroupEnd(s, start) {
+  let depth = 0;
+  for (let i = start; i < s.length; i++) {
+    const ch = s[i];
+    if (ch === "\\") {
+      i++;
+      continue;
+    }
+    if (ch === "[") {
+      i = skipCharacterClass(s, i);
+      continue;
+    }
+    if (ch === "(") depth++;
+    else if (ch === ")") {
+      depth--;
+      if (depth === 0) return i;
+    }
+  }
+  return s.length;
+}
+
+// core/dsl/interpreter.ts
+var InterpreterError = class extends Error {
+  constructor(message) {
+    super(`DSL runtime error: ${message}`);
+  }
+};
+function asStr(v, fallback = "") {
+  if (typeof v === "string") return v;
+  if (typeof v === "number" || typeof v === "boolean") return String(v);
+  return fallback;
+}
+function numOpt(arg, def) {
+  return arg != null ? toNum(arg) : def;
+}
+var MAX_EVAL_STEPS = 5e6;
+var MAX_EVAL_DEPTH = 500;
+var evalSteps = 0;
+var evalDepth = 0;
+function evaluate(node, ctx) {
+  if (evalDepth === 0) evalSteps = 0;
+  if (++evalSteps > MAX_EVAL_STEPS) {
+    throw new InterpreterError(`evaluation budget exceeded (${MAX_EVAL_STEPS} steps)`);
+  }
+  if (evalDepth >= MAX_EVAL_DEPTH) {
+    throw new InterpreterError("expression nesting too deep");
+  }
+  evalDepth++;
+  try {
+    return evaluateNode(node, ctx);
+  } finally {
+    evalDepth--;
+  }
+}
+function evaluateNode(node, ctx) {
+  switch (node.type) {
+    case "number":
+    case "string":
+    case "boolean":
+      return node.value;
+    case "identifier":
+      return resolveIdentifier(node.name, ctx);
+    case "field_access":
+      return evaluateFieldAccess(node, ctx);
+    case "binary":
+      return evaluateBinary(node.op, node.left, node.right, ctx);
+    case "unary":
+      if (node.op === "NOT") return !toBool(evaluate(node.operand, ctx));
+      throw new InterpreterError(`Unknown unary operator: ${node.op}`);
+    case "call":
+      return evaluateCall(node.name, node.args, ctx);
+    case "pipe":
+      return evaluatePipe(node.value, node.filter, node.arg, ctx);
+    case "array":
+      return node.elements.map((el) => evaluate(el, ctx));
+  }
+}
+function evaluateFieldAccess(node, ctx) {
+  const obj = evaluate(node.object, ctx);
+  if (obj == null) return void 0;
+  if (typeof obj === "object") {
+    const field = node.field;
+    if (field === "__proto__" || field === "constructor" || field === "prototype") return void 0;
+    return Object.hasOwn(obj, field) ? obj[field] : void 0;
+  }
+  if (node.field === "length" && (typeof obj === "string" || Array.isArray(obj))) {
+    return obj.length;
+  }
+  return void 0;
+}
+function resolveIdentifier(name, ctx) {
+  return Object.hasOwn(ctx, name) ? ctx[name] : void 0;
+}
+function evaluateBinary(op, left, right, ctx) {
+  if (op === "AND") return toBool(evaluate(left, ctx)) && toBool(evaluate(right, ctx));
+  if (op === "OR") return toBool(evaluate(left, ctx)) || toBool(evaluate(right, ctx));
+  const lv = evaluate(left, ctx);
+  const rv = evaluate(right, ctx);
+  switch (op) {
+    case "<":
+      return toNum(lv) < toNum(rv);
+    case ">":
+      return toNum(lv) > toNum(rv);
+    case "<=":
+      return toNum(lv) <= toNum(rv);
+    case ">=":
+      return toNum(lv) >= toNum(rv);
+    case "==":
+      return looseEquals(lv, rv);
+    case "!=":
+      return !looseEquals(lv, rv);
+    // Arithmetic operators
+    case "+":
+      return toNum(lv) + toNum(rv);
+    case "-":
+      return toNum(lv) - toNum(rv);
+    case "*":
+      return toNum(lv) * toNum(rv);
+    case "/": {
+      const d = toNum(rv);
+      return d === 0 ? 0 : toNum(lv) / d;
+    }
+    default:
+      throw new InterpreterError(`Unknown operator: ${op}`);
+  }
+}
+function evaluateCall(name, argNodes, ctx) {
+  const handler = CALL_DISPATCH[name];
+  if (!handler) throw new InterpreterError(`Unknown function: ${name}`);
+  return handler(argNodes, ctx);
+}
+function evaluatePipe(valueNode, filter, argNode, ctx) {
+  const value = evaluate(valueNode, ctx);
+  const arg = argNode ? evaluate(argNode, ctx) : void 0;
+  switch (filter) {
+    case "truncate": {
+      const s = asStr(value);
+      const n = numOpt(arg, 80);
+      return s.length > n ? s.substring(0, n) + "..." : s;
+    }
+    case "lower":
+      return asStr(value).toLowerCase();
+    case "upper":
+      return asStr(value).toUpperCase();
+    case "trim":
+      return asStr(value).trim();
+    case "round":
+      return Math.round(toNum(value));
+    case "floor":
+      return Math.floor(toNum(value));
+    case "ceil":
+      return Math.ceil(toNum(value));
+    case "abs":
+      return Math.abs(toNum(value));
+    case "pct":
+      return `${(toNum(value) * 100).toFixed(numOpt(arg, 0))}%`;
+    case "fixed":
+      return toNum(value).toFixed(numOpt(arg, 2));
+    case "locale":
+      return toNum(value).toLocaleString();
+    default:
+      throw new InterpreterError(`Unknown pipe filter: ${filter}`);
+  }
+}
+function toNum(v) {
+  if (typeof v === "number") return v;
+  if (typeof v === "boolean") return v ? 1 : 0;
+  if (typeof v === "string") {
+    const n = Number.parseFloat(v);
+    return Number.isNaN(n) ? 0 : n;
+  }
+  if (v == null) return 0;
+  return 0;
+}
+function toBool(v) {
+  if (typeof v === "boolean") return v;
+  if (typeof v === "number") return v !== 0;
+  if (typeof v === "string") return v.length > 0;
+  if (v == null) return false;
+  if (Array.isArray(v)) return v.length > 0;
+  return true;
+}
+function looseEquals(a, b) {
+  if (a === b) return true;
+  if (a == null && b == null) return true;
+  if (typeof a === "number" && typeof b === "string") return a === Number.parseFloat(b);
+  if (typeof a === "string" && typeof b === "number") return Number.parseFloat(a) === b;
+  if (typeof a === "boolean" && typeof b === "number") return (a ? 1 : 0) === b;
+  if (typeof a === "number" && typeof b === "boolean") return a === (b ? 1 : 0);
+  return false;
+}
+var MODEL_TIERS = {
+  "claude-opus-4.7": 7.5,
+  "claude-opus-4.6-fast": 30,
+  "claude-opus-4.6": 3,
+  "claude-opus-4.5": 3,
+  "claude-haiku-4.5": 0.33,
+  "claude-sonnet-4.6": 1,
+  "claude-sonnet-4.5": 1,
+  "claude-sonnet-4": 1,
+  "claude-opus-41": 1,
+  "claude-opus-4": 1,
+  "claude-3.5-sonnet": 1,
+  "claude-3.7-sonnet": 1,
+  "claude-4": 1,
+  "claude-3-opus": 3,
+  "gpt-5.4-mini": 0.33,
+  "gpt-5.4-nano": 0.2,
+  "gpt-5.4": 1,
+  "gpt-5.3-codex": 1,
+  "gpt-5.2-codex": 1,
+  "gpt-5.2": 1,
+  "gpt-5.1-codex-max": 1,
+  "gpt-5.1-codex-mini": 0.33,
+  "gpt-5.1-codex": 1,
+  "gpt-5.1": 1,
+  "gpt-5.5": 3,
+  "gpt-5-mini": 0.33,
+  "o4-mini": 2,
+  "o3-mini": 1,
+  "o3": 3,
+  "o1-mini": 1,
+  "o1-preview": 2,
+  "o1": 2,
+  "gpt-4.1-nano": 0.2,
+  "gpt-4.1-mini": 0.5,
+  "gpt-4.1": 1,
+  "gpt-4-turbo": 1,
+  "gpt-4": 1,
+  "gemini-3.1-pro": 1,
+  "gemini-3-pro": 1,
+  "gemini-3-flash": 0.33,
+  "gemini-2.5-pro": 1,
+  "gemini-2.0-flash": 0.3,
+  "grok-code-fast-1": 0.25
+};
+function modelTierLookup(raw) {
+  const id = raw.replace(/^(openai\/|anthropic\/|google\/)/, "").replace(/-\d{4}-\d{2}-\d{2}$/, "").toLowerCase();
+  for (const [k, v] of Object.entries(MODEL_TIERS)) {
+    if (id.includes(k)) return v;
+  }
+  return 0;
+}
+function parseRegexFlags(pattern) {
+  const m = pattern.match(/^\(\?([gimsuy]+)\)/);
+  if (m) return { pattern: pattern.substring(m[0].length), flags: m[1] };
+  return { pattern, flags: "" };
+}
+var WORK_TYPE_PATTERNS = [
+  [/\b(bug|fix|error|issue|crash|broken|wrong|fail|debug)\b/i, "bug fix"],
+  [/\b(refactor|clean ?up|rename|restructure|reorganize|simplify)\b/i, "refactor"],
+  [/\b(test|spec|coverage|assert|expect|mock|stub)\b/i, "test"],
+  [/\b(doc|readme|comment|jsdoc|typedoc|explain)\b/i, "documentation"],
+  [/\b(deploy|ci|cd|pipeline|docker|kubernetes|helm|terraform|infra)\b/i, "devops"],
+  [/\b(style|css|layout|design|ui|ux|theme|color|font)\b/i, "styling"],
+  [/\b(config|setup|install|init|bootstrap|scaffold)\b/i, "configuration"],
+  [/\b(perf|optim|speed|cache|memory|benchmark)\b/i, "performance"],
+  [/\b(security|auth|permission|encrypt|token|oauth|cors)\b/i, "security"],
+  [/\b(migration?|upgrade|update|version|deprecat)\b/i, "migration"]
+];
+function classifyWorkText(text) {
+  const sample = text.length > 300 ? text.substring(0, 300) : text;
+  for (const [re, type] of WORK_TYPE_PATTERNS) {
+    if (re.test(sample)) return type;
+  }
+  return "feature";
+}
+function resolveField(row, field) {
+  const parts = field.split(".");
+  let current = row;
+  for (const part of parts) {
+    if (current == null) return void 0;
+    if (typeof current === "object" && !Array.isArray(current)) {
+      current = current[part];
+    } else if (Array.isArray(current) && part === "length") {
+      return current.length;
+    } else {
+      return void 0;
+    }
+  }
+  return current;
+}
+function groupTop(arr, fieldName) {
+  const counts = /* @__PURE__ */ new Map();
+  for (const item of arr) {
+    const val = typeof item === "object" && item ? asStr(resolveField(item, fieldName)) : "";
+    counts.set(val, (counts.get(val) || 0) + 1);
+  }
+  let topKey = "", topCount = 0;
+  for (const [k, c] of counts) {
+    if (c > topCount) {
+      topKey = k;
+      topCount = c;
+    }
+  }
+  return { key: topKey, count: topCount, share: arr.length > 0 ? topCount / arr.length : 0 };
+}
+function normalizeModelId(raw) {
+  return raw.replace(/^(openai\/|anthropic\/|google\/)/, "").replace(/-\d{4}-\d{2}-\d{2}$/, "").toLowerCase().trim() || "untracked";
+}
+function detectProfanity(text) {
+  return containsProfanity(text);
+}
+function computeSpeedAcceptPairs(sessions, minLoc, maxGap) {
+  let count = 0;
+  let totalLoc = 0;
+  let totalGap = 0;
+  for (const session of sessions) {
+    const reqs = session.requests;
+    if (!Array.isArray(reqs) || reqs.length < 2) continue;
+    for (let i = 0; i < reqs.length - 1; i++) {
+      const prev = reqs[i];
+      const next = reqs[i + 1];
+      const aiCode = prev.aiCode;
+      if (!Array.isArray(aiCode)) continue;
+      const aiLoc = aiCode.reduce((s, b) => s + toNum(b?.loc), 0);
+      if (aiLoc < minLoc) continue;
+      const prevEnd = toNum(prev.timestamp) + toNum(prev.totalElapsed);
+      const nextStart = toNum(next.timestamp);
+      if (prevEnd <= 0 || nextStart <= 0) continue;
+      const gap = nextStart - prevEnd;
+      if (gap >= 0 && gap <= maxGap) {
+        count++;
+        totalLoc += aiLoc;
+        totalGap += gap;
+      }
+    }
+  }
+  return {
+    count,
+    avgLoc: count > 0 ? Math.round(totalLoc / count) : 0,
+    avgGap: count > 0 ? Math.round(totalGap / count / 1e3) : 0
+  };
+}
+function computeFlowScoreStats(sessions, minTimedReqs, rapidMs) {
+  const dayScores = /* @__PURE__ */ new Map();
+  for (const session of sessions) {
+    const reqs = session.requests;
+    if (!Array.isArray(reqs)) continue;
+    const timed = reqs.filter(
+      (r) => toNum(r.timestamp) > 0 && toNum(r.totalElapsed) > 0
+    );
+    if (timed.length < minTimedReqs) continue;
+    timed.sort((a, b) => toNum(a.timestamp) - toNum(b.timestamp));
+    const gaps = [];
+    for (let i = 1; i < timed.length; i++) {
+      const prevEnd = toNum(timed[i - 1].timestamp) + toNum(timed[i - 1].totalElapsed);
+      const nextStart = toNum(timed[i].timestamp);
+      gaps.push(Math.max(0, nextStart - prevEnd));
+    }
+    if (gaps.length === 0) continue;
+    const sorted = [...gaps].sort((a, b) => a - b);
+    const median2 = sorted[Math.floor(sorted.length / 2)];
+    const rapidCount = gaps.filter((g) => g <= rapidMs).length;
+    const rapidRate = rapidCount / gaps.length;
+    const latencyScore = Math.max(0, 100 - median2 / 1e3);
+    const score = Math.round(rapidRate * 60 + Math.min(latencyScore, 40));
+    const day = new Date(toNum(timed[0].timestamp)).toISOString().substring(0, 10);
+    if (!dayScores.has(day)) dayScores.set(day, []);
+    dayScores.get(day).push(score);
+  }
+  const totalDays = dayScores.size;
+  if (totalDays === 0) return { fragmentedDays: 0, totalDays: 0, avgScore: 100, lowScoreRate: 0 };
+  let fragmentedDays = 0;
+  let totalScore = 0;
+  let scoreCount = 0;
+  for (const scores of dayScores.values()) {
+    const avg = scores.reduce((a, b) => a + b, 0) / scores.length;
+    totalScore += avg;
+    scoreCount++;
+    if (avg < 50) fragmentedDays++;
+  }
+  return {
+    fragmentedDays,
+    totalDays,
+    avgScore: scoreCount > 0 ? Math.round(totalScore / scoreCount) : 100,
+    lowScoreRate: totalDays > 0 ? fragmentedDays / totalDays : 0
+  };
+}
+function computeLangExploration(reqs) {
+  const IGNORE = /* @__PURE__ */ new Set(["text", "plaintext", "unknown", "json", "yaml", "toml", "xml", "csv", "ini", "env", "markdown", "md"]);
+  const weekLangs = /* @__PURE__ */ new Map();
+  for (const r of reqs) {
+    const ts = toNum(r.timestamp);
+    if (ts <= 0) continue;
+    const d = new Date(ts);
+    const week = `${d.getFullYear()}-W${String(Math.ceil((d.getDate() + new Date(d.getFullYear(), d.getMonth(), 1).getDay()) / 7)).padStart(2, "0")}`;
+    if (!weekLangs.has(week)) weekLangs.set(week, /* @__PURE__ */ new Set());
+    const set2 = weekLangs.get(week);
+    for (const field of ["aiCode", "userCode"]) {
+      const blocks = r[field];
+      if (!Array.isArray(blocks)) continue;
+      for (const b of blocks) {
+        const lang = asStr(b?.language).toLowerCase();
+        if (lang && !IGNORE.has(lang)) set2.add(lang);
+      }
+    }
+  }
+  const weeks = [...weekLangs.keys()].sort();
+  if (weeks.length === 0) return { weeksSinceNew: 0, totalLangs: 0, recentNew: 0, totalWeeks: 0 };
+  const seen = /* @__PURE__ */ new Set();
+  let lastNewWeek = 0;
+  for (let i = 0; i < weeks.length; i++) {
+    const langs = weekLangs.get(weeks[i]);
+    let isNew = false;
+    for (const l of langs) {
+      if (!seen.has(l)) {
+        seen.add(l);
+        isNew = true;
+      }
+    }
+    if (isNew) lastNewWeek = i;
+  }
+  const weeksSinceNew = weeks.length - 1 - lastNewWeek;
+  const recentNew = weeksSinceNew === 0 ? 1 : 0;
+  return { weeksSinceNew, totalLangs: seen.size, recentNew, totalWeeks: weeks.length };
+}
+function computeMdRatio(sessions, minLoc, docLangs) {
+  const docSet = new Set(docLangs.map((l) => l.toLowerCase()));
+  const workspace = /* @__PURE__ */ new Map();
+  for (const session of sessions) {
+    const ws = asStr(session.workspaceName) || asStr(session.workspaceId) || "unknown";
+    if (!workspace.has(ws)) workspace.set(ws, { md: 0, code: 0 });
+    const stats = workspace.get(ws);
+    const reqs = session.requests;
+    if (!Array.isArray(reqs)) continue;
+    for (const r of reqs) {
+      const aiCode = r.aiCode;
+      if (!Array.isArray(aiCode)) continue;
+      for (const b of aiCode) {
+        const lang = asStr(b.language).toLowerCase();
+        const loc = toNum(b.loc);
+        if (docSet.has(lang)) stats.md += loc;
+        else stats.code += loc;
+      }
+    }
+  }
+  let lowCount = 0;
+  let totalMd = 0;
+  let totalCode = 0;
+  const workspaces = [];
+  for (const [name, stats] of workspace.entries()) {
+    const total = stats.md + stats.code;
+    totalMd += stats.md;
+    totalCode += stats.code;
+    const ratio = total > 0 ? stats.md / total : 0;
+    const isLow = total >= minLoc && ratio < 0.05;
+    if (isLow) lowCount++;
+    workspaces.push({ name, codeLoc: stats.code, mdLoc: stats.md, ratio, isLow });
+  }
+  workspaces.sort((a, b) => a.isLow === b.isLow ? b.codeLoc - a.codeLoc : a.isLow ? -1 : 1);
+  return {
+    lowCount,
+    totalWorkspaces: workspace.size,
+    overallRatio: totalMd + totalCode > 0 ? totalMd / (totalMd + totalCode) : 0,
+    totalCodeLoc: totalCode,
+    totalMdLoc: totalMd,
+    workspaces
+  };
+}
+var VSCODE_HARNESSES = /* @__PURE__ */ new Set(["VS Code", "VS Code Insiders", "Local Agent", "Local Agent (Insiders)"]);
+function computeDevcontainerStats(sessions, reqs) {
+  const vscodeSessions = sessions.filter((s) => VSCODE_HARNESSES.has(asStr(s.harness)));
+  const sessionIsContained = /* @__PURE__ */ new Map();
+  for (const s of vscodeSessions) {
+    sessionIsContained.set(String(s.sessionId), s.hasDevcontainer === true);
+  }
+  const vscodeReqs = reqs.filter((r) => sessionIsContained.has(asStr(r.sessionId)));
+  let hostedTerminalReqs = 0;
+  let sandboxedTerminalReqs = 0;
+  for (const r of vscodeReqs) {
+    const confs = r.toolConfirmations;
+    if (!Array.isArray(confs) || !confs.some((tc) => tc.isTerminal)) continue;
+    if (sessionIsContained.get(asStr(r.sessionId)) === true) sandboxedTerminalReqs++;
+    else hostedTerminalReqs++;
+  }
+  const totalTerminalReqs = hostedTerminalReqs + sandboxedTerminalReqs;
+  return {
+    terminalReqs: hostedTerminalReqs,
+    vscodeReqs: vscodeReqs.length,
+    sandboxedTerminalReqs,
+    totalTerminalReqs,
+    terminalRate: vscodeReqs.length > 0 ? hostedTerminalReqs / vscodeReqs.length : 0,
+    vscodeSessionCount: vscodeSessions.length
+  };
+}
+function computeContextGaps(reqs) {
+  const gaps = [];
+  const total = reqs.length;
+  const hasSubAgents = reqs.some((r) => {
+    const name = asStr(r.agentName);
+    return name && name !== "copilot" && asStr(r.agentMode) === "agent";
+  });
+  if (!hasSubAgents) gaps.push("No sub-agent usage detected");
+  const hasSkills = reqs.some((r) => {
+    const skills = r.skillsUsed;
+    return Array.isArray(skills) && skills.length > 0;
+  });
+  if (!hasSkills) gaps.push("No skills used in any request");
+  const hasMcp = reqs.some((r) => {
+    const tools = r.toolsUsed;
+    return Array.isArray(tools) && tools.some((t) => String(t).startsWith("mcp_"));
+  });
+  if (!hasMcp) gaps.push("No MCP tool integration");
+  const fileRefCount = reqs.filter((r) => {
+    const refs = r.referencedFiles;
+    return Array.isArray(refs) && refs.length > 0;
+  }).length;
+  if (total > 0 && fileRefCount / total < 0.1) gaps.push("Low file reference rate (< 10%)");
+  const instrCount = reqs.filter((r) => {
+    const instr = r.customInstructions;
+    return Array.isArray(instr) && instr.length > 0;
+  }).length;
+  if (total > 0 && instrCount / total < 0.05) gaps.push("Low custom instructions usage (< 5%)");
+  return { gapCount: gaps.length, gaps, reqCount: total };
+}
+function computeYoloStats(reqs) {
+  let totalConf = 0;
+  let autoApproved = 0;
+  let withConf = 0;
+  for (const r of reqs) {
+    const confs = r.toolConfirmations;
+    if (!Array.isArray(confs) || confs.length === 0) continue;
+    withConf++;
+    for (const tc of confs) {
+      totalConf++;
+      const scope = asStr(tc.autoApproveScope);
+      if (scope === "session" || scope === "always") autoApproved++;
+    }
+  }
+  return {
+    autoApproved,
+    totalConfirmations: totalConf,
+    ratio: totalConf > 0 ? autoApproved / totalConf : 0,
+    withConfirmationsCount: withConf
+  };
+}
+function computeReasoningEffortStats(reqs, premiumLevel) {
+  const premiumSet = premiumLevel === "max" ? /* @__PURE__ */ new Set(["max"]) : /* @__PURE__ */ new Set(["high", "max"]);
+  let premiumCount = 0;
+  let totalKnown = 0;
+  const tierCounts = /* @__PURE__ */ new Map();
+  for (const r of reqs) {
+    const eff = r.reasoningEffort;
+    if (eff === void 0 || eff === null) continue;
+    const tier = asStr(eff).toLowerCase();
+    if (!["max", "high", "medium", "low"].includes(tier)) continue;
+    totalKnown++;
+    tierCounts.set(tier, (tierCounts.get(tier) ?? 0) + 1);
+    if (premiumSet.has(tier)) premiumCount++;
+  }
+  let topTier = "";
+  let topCount = -1;
+  for (const [t, c] of tierCounts.entries()) {
+    if (c > topCount) {
+      topTier = t;
+      topCount = c;
+    }
+  }
+  return {
+    premiumCount,
+    totalKnown,
+    total: reqs.length,
+    ratio: totalKnown > 0 ? premiumCount / totalKnown : 0,
+    topTier
+  };
+}
+function computeInstructionBloatStats(sessions, maxBytes) {
+  const perWorkspace = /* @__PURE__ */ new Map();
+  for (const s of sessions) {
+    const ws = asStr(s.workspaceName) || asStr(s.workspaceId);
+    const bytes = s.customInstructionsBytes;
+    if (typeof bytes !== "number" || !Number.isFinite(bytes)) continue;
+    const prior = perWorkspace.get(ws);
+    if (prior === void 0 || bytes > prior) perWorkspace.set(ws, bytes);
+  }
+  let bloated = 0;
+  let withInstructions = 0;
+  const sizes = [];
+  let topSize = 0;
+  for (const bytes of perWorkspace.values()) {
+    sizes.push(bytes);
+    if (bytes > 0) withInstructions++;
+    if (bytes > maxBytes) bloated++;
+    if (bytes > topSize) topSize = bytes;
+  }
+  sizes.sort((a, b) => a - b);
+  const p95 = sizes.length > 0 ? sizes[Math.min(sizes.length - 1, Math.floor(sizes.length * 0.95))] : 0;
+  return {
+    bloatedSessions: bloated,
+    withInstructionsCount: withInstructions,
+    totalSessions: perWorkspace.size,
+    maxBytes: topSize,
+    p95Bytes: p95
+  };
+}
+function computeExcessFileContextStats(reqs, minFiles) {
+  let outliers = 0;
+  let topFiles = 0;
+  const counts = [];
+  for (const r of reqs) {
+    const refs = r.referencedFiles;
+    const n = Array.isArray(refs) ? refs.length : 0;
+    counts.push(n);
+    if (n > topFiles) topFiles = n;
+    if (n >= minFiles) outliers++;
+  }
+  counts.sort((a, b) => a - b);
+  const p95 = counts.length > 0 ? counts[Math.min(counts.length - 1, Math.floor(counts.length * 0.95))] : 0;
+  return {
+    outlierCount: outliers,
+    totalReqs: reqs.length,
+    ratio: reqs.length > 0 ? outliers / reqs.length : 0,
+    p95Files: p95,
+    maxFiles: topFiles
+  };
+}
+function computeDuplicateGroups(reqs, minKeyLen, minCount) {
+  const map2 = /* @__PURE__ */ new Map();
+  for (const r of reqs) {
+    const msg = asStr(r.messageText);
+    const key = msg.substring(0, 100).toLowerCase().trim();
+    if (key.length >= minKeyLen) map2.set(key, (map2.get(key) || 0) + 1);
+  }
+  const dupes = [...map2.entries()].filter(([, c]) => c >= minCount);
+  const totalDupes = dupes.reduce((s, [, c]) => s + c, 0);
+  dupes.sort((a, b) => b[1] - a[1]);
+  return {
+    totalDupes,
+    distinctCount: dupes.length,
+    topKey: dupes.length > 0 ? dupes[0][0] : "",
+    topCount: dupes.length > 0 ? dupes[0][1] : 0
+  };
+}
+function computeProfanityMatches(reqs) {
+  let count = 0;
+  const flagged = [];
+  for (const r of reqs) {
+    const msg = asStr(r.messageText);
+    const found = extractProfaneWords(msg);
+    if (found.length > 0) {
+      count++;
+      if (flagged.length < 10) flagged.push(...found.slice(0, 3));
+    }
+  }
+  return { count, total: reqs.length, flaggedWords: [...new Set(flagged)] };
+}
+function computeAutoApproveStats(reqs) {
+  let withConf = 0, autoTotal = 0, termAuto = 0;
+  for (const r of reqs) {
+    const confs = r.toolConfirmations;
+    if (!Array.isArray(confs) || confs.length === 0) continue;
+    withConf++;
+    let hasAutoApprove = false, hasTerminalAutoApprove = false;
+    for (const tc of confs) {
+      const scope = asStr(tc.autoApproveScope);
+      if (scope === "session" || scope === "always") {
+        hasAutoApprove = true;
+        if (tc.isTerminal) hasTerminalAutoApprove = true;
+      }
+    }
+    if (hasAutoApprove) autoTotal++;
+    if (hasTerminalAutoApprove) termAuto++;
+  }
+  return { terminalAutoApproved: termAuto, autoApprovedTotal: autoTotal, withConfirmations: withConf };
+}
+function groupTopBySum(arr, groupField, sumField) {
+  const counts = /* @__PURE__ */ new Map();
+  let totalSum = 0;
+  for (const item of arr) {
+    if (typeof item !== "object" || !item) continue;
+    const row = item;
+    const key = asStr(resolveField(row, groupField));
+    const value = toNum(resolveField(row, sumField));
+    counts.set(key, (counts.get(key) || 0) + value);
+    totalSum += value;
+  }
+  let topKey = "", topSum = 0;
+  for (const [k, s] of counts) {
+    if (s > topSum) {
+      topKey = k;
+      topSum = s;
+    }
+  }
+  return { key: topKey, sum: topSum, share: totalSum > 0 ? topSum / totalSum : 0, count: counts.size };
+}
+function computeModelStats(reqs) {
+  const counts = /* @__PURE__ */ new Map();
+  for (const r of reqs) {
+    const m = normalizeModelId(asStr(r.modelId, "untracked"));
+    counts.set(m, (counts.get(m) || 0) + 1);
+  }
+  let topModel = "", topCount = 0;
+  for (const [k, c] of counts) {
+    if (c > topCount) {
+      topModel = k;
+      topCount = c;
+    }
+  }
+  return {
+    topModel,
+    topCount,
+    topShare: reqs.length > 0 ? topCount / reqs.length : 0,
+    modelCount: counts.size,
+    total: reqs.length
+  };
+}
+var CALL_DISPATCH = {
+  "length": (argNodes, ctx) => {
+    {
+      const v = evaluate(argNodes[0], ctx);
+      if (typeof v === "string" || Array.isArray(v)) return v.length;
+      return 0;
+    }
+  },
+  "contains": (argNodes, ctx) => {
+    const args = () => argNodes.map((a) => evaluate(a, ctx));
+    {
+      const [s, sub] = args();
+      return typeof s === "string" && typeof sub === "string" && s.includes(sub);
+    }
+  },
+  "startsWith": (argNodes, ctx) => {
+    const args = () => argNodes.map((a) => evaluate(a, ctx));
+    {
+      const [s, sub] = args();
+      return typeof s === "string" && typeof sub === "string" && s.startsWith(sub);
+    }
+  },
+  "endsWith": (argNodes, ctx) => {
+    const args = () => argNodes.map((a) => evaluate(a, ctx));
+    {
+      const [s, sub] = args();
+      return typeof s === "string" && typeof sub === "string" && s.endsWith(sub);
+    }
+  },
+  "matches": (argNodes, ctx) => {
+    const args = () => argNodes.map((a) => evaluate(a, ctx));
+    {
+      const [s, pattern] = args();
+      if (typeof s !== "string" || typeof pattern !== "string") return false;
+      const m = pattern.match(/^\/(.+)\/([gimsuy]*)$/);
+      if (m) return testSafe(compileSafe(m[1], m[2]), s);
+      const pf = parseRegexFlags(pattern);
+      return testSafe(compileSafe(pf.pattern, pf.flags), s);
+    }
+  },
+  "lower": (argNodes, ctx) => {
+    {
+      const v = evaluate(argNodes[0], ctx);
+      return typeof v === "string" ? v.toLowerCase() : "";
+    }
+  },
+  "upper": (argNodes, ctx) => {
+    {
+      const v = evaluate(argNodes[0], ctx);
+      return typeof v === "string" ? v.toUpperCase() : "";
+    }
+  },
+  "trim": (argNodes, ctx) => {
+    {
+      const v = evaluate(argNodes[0], ctx);
+      return typeof v === "string" ? v.trim() : "";
+    }
+  },
+  "substr": (argNodes, ctx) => {
+    const args = () => argNodes.map((a) => evaluate(a, ctx));
+    {
+      const [s, start, len] = args();
+      return typeof s === "string" ? s.substring(toNum(start), len != null ? toNum(start) + toNum(len) : void 0) : "";
+    }
+  },
+  "split": (argNodes, ctx) => {
+    const args = () => argNodes.map((a) => evaluate(a, ctx));
+    {
+      const [s, sep3] = args();
+      return typeof s === "string" ? s.split(asStr(sep3)) : [];
+    }
+  },
+  "join": (argNodes, ctx) => {
+    const args = () => argNodes.map((a) => evaluate(a, ctx));
+    {
+      const [arr, sep3] = args();
+      return Array.isArray(arr) ? arr.join(asStr(sep3, ",")) : "";
+    }
+  },
+  "truncate": (argNodes, ctx) => {
+    const args = () => argNodes.map((a) => evaluate(a, ctx));
+    {
+      const [s, n] = args();
+      if (typeof s !== "string") return "";
+      const max = toNum(n);
+      return s.length > max ? s.substring(0, max) + "..." : s;
+    }
+  },
+  "abs": (argNodes, ctx) => {
+    return Math.abs(toNum(evaluate(argNodes[0], ctx)));
+  },
+  "floor": (argNodes, ctx) => {
+    return Math.floor(toNum(evaluate(argNodes[0], ctx)));
+  },
+  "ceil": (argNodes, ctx) => {
+    return Math.ceil(toNum(evaluate(argNodes[0], ctx)));
+  },
+  "round": (argNodes, ctx) => {
+    return Math.round(toNum(evaluate(argNodes[0], ctx)));
+  },
+  "min": (argNodes, ctx) => {
+    const args = () => argNodes.map((a) => evaluate(a, ctx));
+    return Math.min(...args().map(toNum));
+  },
+  "max": (argNodes, ctx) => {
+    const args = () => argNodes.map((a) => evaluate(a, ctx));
+    return Math.max(...args().map(toNum));
+  },
+  "hour": (argNodes, ctx) => {
+    {
+      const ts = toNum(evaluate(argNodes[0], ctx));
+      return ts > 0 ? new Date(ts).getHours() : -1;
+    }
+  },
+  "dayOfWeek": (argNodes, ctx) => {
+    {
+      const ts = toNum(evaluate(argNodes[0], ctx));
+      return ts > 0 ? new Date(ts).getDay() : -1;
+    }
+  },
+  "dayOfMonth": (argNodes, ctx) => {
+    {
+      const ts = toNum(evaluate(argNodes[0], ctx));
+      return ts > 0 ? new Date(ts).getDate() : -1;
+    }
+  },
+  "month": (argNodes, ctx) => {
+    {
+      const ts = toNum(evaluate(argNodes[0], ctx));
+      return ts > 0 ? new Date(ts).getMonth() : -1;
+    }
+  },
+  "year": (argNodes, ctx) => {
+    {
+      const ts = toNum(evaluate(argNodes[0], ctx));
+      return ts > 0 ? new Date(ts).getFullYear() : -1;
+    }
+  },
+  "includes": (argNodes, ctx) => {
+    const args = () => argNodes.map((a) => evaluate(a, ctx));
+    {
+      const [arr, val] = args();
+      return Array.isArray(arr) && arr.includes(val);
+    }
+  },
+  "some": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr)) return false;
+      const fieldName = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
+      return arr.some((item) => {
+        if (typeof item === "object" && item) return !!item[fieldName];
+        return false;
+      });
+    }
+  },
+  "every": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr)) return false;
+      const fieldName = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
+      return arr.every((item) => {
+        if (typeof item === "object" && item) return !!item[fieldName];
+        return false;
+      });
+    }
+  },
+  "count": (argNodes, ctx) => {
+    {
+      const v = evaluate(argNodes[0], ctx);
+      return Array.isArray(v) ? v.length : 0;
+    }
+  },
+  "sum": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr)) return 0;
+      if (argNodes.length > 1) {
+        const field = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
+        return arr.reduce((s, item) => s + toNum(typeof item === "object" && item ? item[field] : 0), 0);
+      }
+      return arr.reduce((s, item) => s + toNum(item), 0);
+    }
+  },
+  "avg": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr) || arr.length === 0) return 0;
+      if (argNodes.length > 1) {
+        const field = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
+        const total = arr.reduce((s, item) => s + toNum(typeof item === "object" && item ? item[field] : 0), 0);
+        return total / arr.length;
+      }
+      return arr.reduce((s, item) => s + toNum(item), 0) / arr.length;
+    }
+  },
+  "unique": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr)) return 0;
+      if (argNodes.length > 1) {
+        const field = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
+        return new Set(arr.map((item) => typeof item === "object" && item ? item[field] : item)).size;
+      }
+      return new Set(arr).size;
+    }
+  },
+  "keys": (argNodes, ctx) => {
+    {
+      const v = evaluate(argNodes[0], ctx);
+      return typeof v === "object" && v && !Array.isArray(v) ? Object.keys(v) : [];
+    }
+  },
+  "values": (argNodes, ctx) => {
+    {
+      const v = evaluate(argNodes[0], ctx);
+      return typeof v === "object" && v && !Array.isArray(v) ? Object.values(v) : [];
+    }
+  },
+  "has": (argNodes, ctx) => {
+    const args = () => argNodes.map((a) => evaluate(a, ctx));
+    {
+      const [obj, key] = args();
+      return typeof obj === "object" && obj && !Array.isArray(obj) && asStr(key) in obj;
+    }
+  },
+  "coalesce": (argNodes, ctx) => {
+    {
+      for (const arg of argNodes) {
+        const v = evaluate(arg, ctx);
+        if (v != null) return v;
+      }
+      return null;
+    }
+  },
+  "iif": (argNodes, ctx) => {
+    {
+      const cond = toBool(evaluate(argNodes[0], ctx));
+      return cond ? evaluate(argNodes[1], ctx) : argNodes[2] ? evaluate(argNodes[2], ctx) : null;
+    }
+  },
+  "str": (argNodes, ctx) => {
+    {
+      const v = evaluate(argNodes[0], ctx);
+      return asStr(v);
+    }
+  },
+  "num": (argNodes, ctx) => {
+    {
+      const v = evaluate(argNodes[0], ctx);
+      return toNum(v);
+    }
+  },
+  "matchesAny": (argNodes, ctx) => {
+    const args = () => argNodes.map((a) => evaluate(a, ctx));
+    {
+      const [text, patterns] = args();
+      if (typeof text !== "string" || !Array.isArray(patterns)) return false;
+      return patterns.some((p) => {
+        const pf = parseRegexFlags(asStr(p));
+        return testSafe(compileSafe(pf.pattern, pf.flags), text);
+      });
+    }
+  },
+  "capsLetterRatio": (argNodes, ctx) => {
+    {
+      const text = asStr(evaluate(argNodes[0], ctx));
+      let letters = 0, upper = 0;
+      for (let i = 0, len = Math.min(text.length, 2e3); i < len; i++) {
+        const c = text.charCodeAt(i);
+        if (c >= 65 && c <= 90) {
+          letters++;
+          upper++;
+        } else if (c >= 97 && c <= 122) {
+          letters++;
+        }
+      }
+      return letters > 0 ? upper / letters : 0;
+    }
+  },
+  "capsWordRatio": (argNodes, ctx) => {
+    {
+      const text = asStr(evaluate(argNodes[0], ctx));
+      const minLen = argNodes.length > 1 ? toNum(evaluate(argNodes[1], ctx)) : 3;
+      let wordLen = 0, wordCount = 0, capsWordCount = 0;
+      let allUpper = true, hasLetter = false;
+      const scanLen = Math.min(text.length, 2e3);
+      for (let i = 0; i <= scanLen; i++) {
+        const c = i < scanLen ? text.charCodeAt(i) : 32;
+        if (c === 32 || c === 9 || c === 10 || c === 13) {
+          if (wordLen >= minLen) {
+            wordCount++;
+            if (allUpper && hasLetter) capsWordCount++;
+          }
+          wordLen = 0;
+          allUpper = true;
+          hasLetter = false;
+        } else {
+          wordLen++;
+          if (c >= 65 && c <= 90) hasLetter = true;
+          else if (c >= 97 && c <= 122) allUpper = false;
+        }
+      }
+      return wordCount > 0 ? capsWordCount / wordCount : 0;
+    }
+  },
+  "sumLoc": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr)) return 0;
+      return arr.reduce((s, b) => s + toNum(b?.loc), 0);
+    }
+  },
+  "sumLocFor": (argNodes, ctx) => {
+    const args = () => argNodes.map((a) => evaluate(a, ctx));
+    {
+      const [arr, langs] = args();
+      if (!Array.isArray(arr) || !Array.isArray(langs)) return 0;
+      const langSet = new Set(langs.map((l) => asStr(l).toLowerCase()));
+      return arr.filter((b) => langSet.has(asStr(b.language).toLowerCase())).reduce((s, b) => s + toNum(b.loc), 0);
+    }
+  },
+  "modelTier": (argNodes, ctx) => {
+    {
+      const id = asStr(evaluate(argNodes[0], ctx));
+      return modelTierLookup(id);
+    }
+  },
+  "classifyWork": (argNodes, ctx) => {
+    {
+      const text = asStr(evaluate(argNodes[0], ctx));
+      return classifyWorkText(text);
+    }
+  },
+  "first": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      return Array.isArray(arr) && arr.length > 0 ? arr[0] : null;
+    }
+  },
+  "at": (argNodes, ctx) => {
+    const args = () => argNodes.map((a) => evaluate(a, ctx));
+    {
+      const [arr, idx] = args();
+      return Array.isArray(arr) ? arr[toNum(idx)] ?? null : null;
+    }
+  },
+  "substring": (argNodes, ctx) => {
+    const args = () => argNodes.map((a) => evaluate(a, ctx));
+    {
+      const [s, start, end] = args();
+      return typeof s === "string" ? s.substring(toNum(start), end != null ? toNum(end) : void 0) : "";
+    }
+  },
+  "lineCount": (argNodes, ctx) => {
+    {
+      const s = asStr(evaluate(argNodes[0], ctx));
+      return s.split("\n").filter((l) => l.trim().length > 0).length;
+    }
+  },
+  "isStructured": (argNodes, ctx) => {
+    {
+      const raw = evaluate(argNodes[0], ctx);
+      const s = typeof raw === "object" && raw && !Array.isArray(raw) ? asStr(raw.messageText) : asStr(raw);
+      return /^[-*]\s/m.test(s) || // bullets
+      /^\d+[.)]\s/m.test(s) || // numbered lists
+      /^#+\s/m.test(s) || // markdown headings
+      /\b(requirements?|spec|acceptance criteria|user stor(y|ies)|given|when|then|should|must)\b/i.test(s) || s.split("\n").filter((l) => l.trim().length > 0).length >= 4;
+    }
+  },
+  "hasProfanity": (argNodes, ctx) => {
+    {
+      const raw = asStr(evaluate(argNodes[0], ctx));
+      return detectProfanity(raw);
+    }
+  },
+  "normalizeModel": (argNodes, ctx) => {
+    {
+      const raw = asStr(evaluate(argNodes[0], ctx));
+      return normalizeModelId(raw);
+    }
+  },
+  "anyMatch": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      const pattern = asStr(evaluate(argNodes[1], ctx));
+      if (!Array.isArray(arr)) return 0;
+      const pf = parseRegexFlags(pattern);
+      const re = compileSafe(pf.pattern, pf.flags);
+      if (!re) return 0;
+      return arr.some((item) => testSafe(re, asStr(item))) ? 1 : 0;
+    }
+  },
+  "flatSumField": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr)) return 0;
+      const arrayField = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
+      const sumFieldName = argNodes[2]?.type === "identifier" ? argNodes[2].name : asStr(evaluate(argNodes[2], ctx));
+      let total = 0;
+      for (const item of arr) {
+        const sub = resolveField(item, arrayField);
+        if (Array.isArray(sub)) {
+          for (const elem of sub) {
+            total += toNum(resolveField(elem, sumFieldName));
+          }
+        }
+      }
+      return total;
+    }
+  },
+  "slice": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr)) return [];
+      const start = toNum(evaluate(argNodes[1], ctx));
+      const end = argNodes.length > 2 ? toNum(evaluate(argNodes[2], ctx)) : void 0;
+      return arr.slice(start, end);
+    }
+  },
+  "anyWhere": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr)) return 0;
+      const fieldName = asStr(evaluate(argNodes[1], ctx));
+      const op = argNodes.length >= 4 ? asStr(evaluate(argNodes[2], ctx)) : "==";
+      const value = argNodes.length >= 4 ? evaluate(argNodes[3], ctx) : evaluate(argNodes[2], ctx);
+      return arr.some((item) => {
+        const row = typeof item === "object" && item ? item : { ".": item };
+        const fv = fieldName === "." ? item : resolveField(row, fieldName);
+        switch (op) {
+          case "==":
+            return looseEquals(fv, value);
+          case "!=":
+            return !looseEquals(fv, value);
+          case ">":
+            return toNum(fv) > toNum(value);
+          case ">=":
+            return toNum(fv) >= toNum(value);
+          case "<":
+            return toNum(fv) < toNum(value);
+          case "<=":
+            return toNum(fv) <= toNum(value);
+          case "matches": {
+            const pf = parseRegexFlags(asStr(value));
+            return testSafe(compileSafe(pf.pattern, pf.flags), asStr(fv));
+          }
+          default:
+            return looseEquals(fv, value);
+        }
+      }) ? 1 : 0;
+    }
+  },
+  "sumAiLoc": (argNodes, ctx) => {
+    {
+      const reqs = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(reqs)) return 0;
+      let total = 0;
+      for (const r of reqs) {
+        const blocks = r?.aiCode;
+        if (Array.isArray(blocks)) {
+          for (const b of blocks) total += toNum(b?.loc);
+        }
+      }
+      return total;
+    }
+  },
+  "workTypeCount": (argNodes, ctx) => {
+    {
+      const reqs = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(reqs)) return 0;
+      const types = /* @__PURE__ */ new Set();
+      for (const r of reqs) {
+        const msg = asStr(r?.messageText);
+        const wt = r?.workType;
+        types.add(typeof wt === "string" && wt ? wt : classifyWorkText(msg));
+      }
+      return types.size;
+    }
+  },
+  "hasReviewFollowup": (argNodes, ctx) => {
+    {
+      const reqs = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(reqs) || reqs.length < 2) return false;
+      const REVIEW_RE2 = /\b(change|fix|modify|update|refactor|wrong|instead|actually|revert|redo|try again)\b/i;
+      for (let i = 1; i < reqs.length; i++) {
+        const r = reqs[i];
+        const msg = asStr(r?.messageText);
+        const edits = r?.editedFiles;
+        if (REVIEW_RE2.test(msg) || Array.isArray(edits) && edits.length > 0) return true;
+      }
+      return false;
+    }
+  },
+  "groupTopKey": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr) || arr.length === 0) return "";
+      const fieldName = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
+      return groupTop(arr, fieldName).key;
+    }
+  },
+  "groupTopCount": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr) || arr.length === 0) return 0;
+      const fieldName = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
+      return groupTop(arr, fieldName).count;
+    }
+  },
+  "groupTopShare": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr) || arr.length === 0) return 0;
+      const fieldName = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
+      return groupTop(arr, fieldName).share;
+    }
+  },
+  "countWhere": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr)) return 0;
+      const fieldName = asStr(evaluate(argNodes[1], ctx));
+      const op = asStr(evaluate(argNodes[2], ctx));
+      const value = evaluate(argNodes[3], ctx);
+      return arr.filter((item) => {
+        const fv = resolveField(item, fieldName);
+        switch (op) {
+          case ">":
+            return toNum(fv) > toNum(value);
+          case ">=":
+            return toNum(fv) >= toNum(value);
+          case "<":
+            return toNum(fv) < toNum(value);
+          case "<=":
+            return toNum(fv) <= toNum(value);
+          case "==":
+            return looseEquals(fv, value);
+          case "!=":
+            return !looseEquals(fv, value);
+          case "matches": {
+            const pf = parseRegexFlags(asStr(value));
+            return testSafe(compileSafe(pf.pattern, pf.flags), asStr(fv));
+          }
+          default:
+            return toBool(fv);
+        }
+      }).length;
+    }
+  },
+  "sumField": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr)) return 0;
+      const fieldName = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
+      return arr.reduce((s, item) => s + toNum(resolveField(item, fieldName)), 0);
+    }
+  },
+  "avgField": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr) || arr.length === 0) return 0;
+      const fieldName = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
+      const total = arr.reduce((s, item) => s + toNum(resolveField(item, fieldName)), 0);
+      return total / arr.length;
+    }
+  },
+  "flatCount": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr)) return 0;
+      const fieldName = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
+      return arr.reduce((s, item) => {
+        const sub = resolveField(item, fieldName);
+        return s + (Array.isArray(sub) ? sub.length : 0);
+      }, 0);
+    }
+  },
+  "flatUnique": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr)) return 0;
+      const fieldName = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
+      const seen = /* @__PURE__ */ new Set();
+      for (const item of arr) {
+        const sub = resolveField(item, fieldName);
+        if (Array.isArray(sub)) {
+          for (const v of sub) {
+            if (v !== null && v !== void 0) seen.add(asStr(v));
+          }
+        }
+      }
+      return seen.size;
+    }
+  },
+  "flatSomeWhere": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr)) return 0;
+      const fieldName = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
+      const subField = asStr(evaluate(argNodes[2], ctx));
+      const target = evaluate(argNodes[3], ctx);
+      const op = argNodes.length >= 5 ? asStr(evaluate(argNodes[4], ctx)) : "==";
+      const checkElem = (elem) => {
+        const fv = subField === "." ? elem : resolveField(elem, subField);
+        switch (op) {
+          case "==":
+            return looseEquals(fv, target);
+          case "!=":
+            return !looseEquals(fv, target);
+          case "startsWith":
+            return asStr(fv).startsWith(asStr(target));
+          case "contains":
+            return asStr(fv).includes(asStr(target));
+          case "matches": {
+            const pf = parseRegexFlags(asStr(target));
+            return testSafe(compileSafe(pf.pattern, pf.flags), asStr(fv));
+          }
+          default:
+            return looseEquals(fv, target);
+        }
+      };
+      return arr.some((item) => {
+        const sub = resolveField(item, fieldName);
+        if (!Array.isArray(sub)) return false;
+        return sub.some(checkElem);
+      }) ? 1 : 0;
+    }
+  },
+  "adjacentPairCount": (argNodes, ctx) => {
+    {
+      const sessions = evaluate(argNodes[0], ctx);
+      const minLoc = toNum(evaluate(argNodes[1], ctx));
+      const maxGap = toNum(evaluate(argNodes[2], ctx));
+      if (!Array.isArray(sessions)) return { count: 0, avgLoc: 0, avgGap: 0 };
+      return computeSpeedAcceptPairs(sessions, minLoc, maxGap);
+    }
+  },
+  "flowScoreStats": (argNodes, ctx) => {
+    {
+      const sessions = evaluate(argNodes[0], ctx);
+      const minTimed = argNodes.length > 1 ? toNum(evaluate(argNodes[1], ctx)) : 3;
+      const rapidMs = argNodes.length > 2 ? toNum(evaluate(argNodes[2], ctx)) : 3e4;
+      if (!Array.isArray(sessions)) return { fragmentedDays: 0, totalDays: 0, avgScore: 100 };
+      return computeFlowScoreStats(sessions, minTimed, rapidMs);
+    }
+  },
+  "langExplorationWeeks": (argNodes, ctx) => {
+    {
+      const reqs = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(reqs)) return { weeksSinceNew: 0, totalLangs: 0, recentNew: 0 };
+      return computeLangExploration(reqs);
+    }
+  },
+  "mdRatioByWorkspace": (argNodes, ctx) => {
+    {
+      const sessions = evaluate(argNodes[0], ctx);
+      const minLoc = argNodes.length > 1 ? toNum(evaluate(argNodes[1], ctx)) : 100;
+      const docLangs = argNodes.length > 2 ? evaluate(argNodes[2], ctx) : ["markdown", "md"];
+      if (!Array.isArray(sessions)) return { lowCount: 0, totalWorkspaces: 0, overallRatio: 0 };
+      return computeMdRatio(
+        sessions,
+        minLoc,
+        Array.isArray(docLangs) ? docLangs.map(String) : ["markdown", "md"]
+      );
+    }
+  },
+  "devcontainerStats": (argNodes, ctx) => {
+    {
+      const sessions = evaluate(argNodes[0], ctx);
+      const reqs = evaluate(argNodes[1], ctx);
+      if (!Array.isArray(sessions) || !Array.isArray(reqs)) return { terminalReqs: 0, vscodeReqs: 0, sandboxedTerminalReqs: 0, totalTerminalReqs: 0, terminalRate: 0 };
+      return computeDevcontainerStats(sessions, reqs);
+    }
+  },
+  "contextGapCount": (argNodes, ctx) => {
+    {
+      const reqs = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(reqs)) return { gapCount: 0, gaps: [], reqCount: 0 };
+      return computeContextGaps(reqs);
+    }
+  },
+  "yoloStats": (argNodes, ctx) => {
+    {
+      const reqs = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(reqs)) return { autoApproved: 0, totalConfirmations: 0, ratio: 0 };
+      return computeYoloStats(reqs);
+    }
+  },
+  "reasoningEffortStats": (argNodes, ctx) => {
+    {
+      const reqs = evaluate(argNodes[0], ctx);
+      const premiumLevel = argNodes.length > 1 ? asStr(evaluate(argNodes[1], ctx), "high").toLowerCase() : "high";
+      if (!Array.isArray(reqs)) return { premiumCount: 0, totalKnown: 0, total: 0, ratio: 0, topTier: "" };
+      return computeReasoningEffortStats(reqs, premiumLevel);
+    }
+  },
+  "instructionBloatStats": (argNodes, ctx) => {
+    {
+      const sessions = evaluate(argNodes[0], ctx);
+      const maxBytes = argNodes.length > 1 ? toNum(evaluate(argNodes[1], ctx)) : 4e3;
+      if (!Array.isArray(sessions)) return { bloatedSessions: 0, withInstructionsCount: 0, totalSessions: 0, maxBytes: 0, p95Bytes: 0 };
+      return computeInstructionBloatStats(sessions, maxBytes);
+    }
+  },
+  "excessFileContextStats": (argNodes, ctx) => {
+    {
+      const reqs = evaluate(argNodes[0], ctx);
+      const minFiles = argNodes.length > 1 ? toNum(evaluate(argNodes[1], ctx)) : 30;
+      if (!Array.isArray(reqs)) return { outlierCount: 0, totalReqs: 0, ratio: 0, p95Files: 0, maxFiles: 0 };
+      return computeExcessFileContextStats(reqs, minFiles);
+    }
+  },
+  "hasSkillByPattern": (argNodes, ctx) => {
+    {
+      const reqs = evaluate(argNodes[0], ctx);
+      const pattern = asStr(evaluate(argNodes[1], ctx));
+      if (!Array.isArray(reqs) || !pattern) return 0;
+      const pf = parseRegexFlags(pattern);
+      const re = compileSafe(pf.pattern, pf.flags);
+      if (!re) return 0;
+      for (const r of reqs) {
+        const skills = r.skillsUsed;
+        if (Array.isArray(skills)) {
+          for (const s of skills) {
+            if (testSafe(re, asStr(s))) return 1;
+          }
+        }
+      }
+      return 0;
+    }
+  },
+  "duplicateGroups": (argNodes, ctx) => {
+    {
+      const reqs = evaluate(argNodes[0], ctx);
+      const minKeyLen = argNodes.length > 1 ? toNum(evaluate(argNodes[1], ctx)) : 10;
+      const minCount = argNodes.length > 2 ? toNum(evaluate(argNodes[2], ctx)) : 3;
+      if (!Array.isArray(reqs)) return { totalDupes: 0, distinctCount: 0, topKey: "", topCount: 0 };
+      return computeDuplicateGroups(reqs, minKeyLen, minCount);
+    }
+  },
+  "profanityMatches": (argNodes, ctx) => {
+    {
+      const reqs = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(reqs)) return { count: 0, total: 0, flaggedWords: [] };
+      return computeProfanityMatches(reqs);
+    }
+  },
+  "hasConstraint": (argNodes, ctx) => {
+    {
+      const text = asStr(evaluate(argNodes[0], ctx));
+      const sample = text.length > 500 ? text.substring(0, 500) : text;
+      return /\b(do not|don't|dont|must not|mustn't|never|without|avoid|only|strictly|limit to|at most|at least|no more than|require|restrict|exclude|ensure|must|shall|should not|shouldn't)\b/i.test(sample);
+    }
+  },
+  "someWhere": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr)) return false;
+      const fieldName = asStr(evaluate(argNodes[1], ctx));
+      const op = argNodes.length >= 4 ? asStr(evaluate(argNodes[2], ctx)) : "==";
+      const value = argNodes.length >= 4 ? evaluate(argNodes[3], ctx) : evaluate(argNodes[2], ctx);
+      return arr.some((item) => {
+        if (typeof item !== "object" || !item) return false;
+        const fv = resolveField(item, fieldName);
+        switch (op) {
+          case "==":
+            return looseEquals(fv, value);
+          case "!=":
+            return !looseEquals(fv, value);
+          case ">":
+            return toNum(fv) > toNum(value);
+          case ">=":
+            return toNum(fv) >= toNum(value);
+          case "<":
+            return toNum(fv) < toNum(value);
+          case "<=":
+            return toNum(fv) <= toNum(value);
+          case "matches": {
+            const pf = parseRegexFlags(asStr(value));
+            return testSafe(compileSafe(pf.pattern, pf.flags), asStr(fv));
+          }
+          default:
+            return looseEquals(fv, value);
+        }
+      }) ? 1 : 0;
+    }
+  },
+  "isSpecDriven": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr) || arr.length === 0) return 0;
+      const first = arr[0];
+      const refs = first.referencedFiles;
+      if (Array.isArray(refs) && refs.some((f) => /\.(md|txt|spec|prd|design|plan|rfc|adoc)$/i.test(asStr(f)))) return 1;
+      const msg = asStr(first.messageText);
+      if (/\b(spec|requirements?|acceptance criteria|design doc|PRD|RFC|plan file|constraint|must|should|ensure)\b/i.test(msg)) return 1;
+      if (/^[-*]\s/m.test(msg) && msg.split("\n").filter((l) => l.trim()).length >= 3) return 1;
+      if (/^\d+[.)]\s/m.test(msg) && msg.split("\n").filter((l) => l.trim()).length >= 3) return 1;
+      if (/^#+\s/m.test(msg)) return 1;
+      const mode = asStr(first.agentMode);
+      const slash = asStr(first.slashCommand);
+      if (mode.includes("plan") || slash === "plan") return 1;
+      return 0;
+    }
+  },
+  "hasPlanUsage": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr)) return 0;
+      return arr.some((r) => {
+        const mode = asStr(r.agentMode);
+        const slash = asStr(r.slashCommand);
+        if (mode.includes("plan") || slash === "plan") return true;
+        const msg = asStr(r.messageText).toLowerCase();
+        return msg.startsWith("plan") && toNum(r.messageLength) > 15;
+      }) ? 1 : 0;
+    }
+  },
+  "autoApproveStats": (argNodes, ctx) => {
+    {
+      const reqs = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(reqs)) return { terminalAutoApproved: 0, autoApprovedTotal: 0, withConfirmations: 0 };
+      return computeAutoApproveStats(reqs);
+    }
+  },
+  "groupTopBySum": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr) || arr.length === 0) return { key: "", sum: 0, share: 0 };
+      const groupField = asStr(evaluate(argNodes[1], ctx));
+      const sumField = asStr(evaluate(argNodes[2], ctx));
+      return groupTopBySum(arr, groupField, sumField);
+    }
+  },
+  "uniqueCount": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr)) return 0;
+      const fieldName = asStr(evaluate(argNodes[1], ctx));
+      const vals = new Set(arr.map(
+        (item) => typeof item === "object" && item ? asStr(resolveField(item, fieldName)) : ""
+      ));
+      return vals.size;
+    }
+  },
+  "modelStats": (argNodes, ctx) => {
+    {
+      const reqs = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(reqs)) return { topModel: "", topCount: 0, topShare: 0, modelCount: 0, total: 0 };
+      return computeModelStats(reqs);
+    }
+  },
+  "hasPlanning": (argNodes, ctx) => {
+    {
+      const arr = evaluate(argNodes[0], ctx);
+      if (!Array.isArray(arr)) return 0;
+      return arr.some((r) => {
+        const mode = asStr(r.agentMode);
+        const slash = asStr(r.slashCommand);
+        if (mode.includes("plan") || slash === "plan") return true;
+        const msg = asStr(r.messageText).substring(0, 300);
+        return /\b(plan|architect|design|outline|approach|strategy|scope|breakdown|roadmap|RFC|spec|proposal)\b/i.test(msg);
+      }) ? 1 : 0;
+    }
+  }
+};
+
+// core/dsl/index.ts
+function evaluateExpression(expr, ctx) {
+  const trimmed = expr.trim();
+  if (!trimmed) return null;
+  try {
+    const tokens = lex(trimmed);
+    const ast = parse(tokens);
+    return evaluate(ast, ctx);
+  } catch {
+    return null;
+  }
+}
+function compileFilter(expr) {
+  const trimmed = expr.trim();
+  if (!trimmed) return () => true;
+  const tokens = lex(trimmed);
+  const ast = parse(tokens);
+  return (row) => {
+    try {
+      return !!evaluate(ast, row);
+    } catch {
+      return false;
+    }
+  };
+}
+function compileTrigger(expr) {
+  const trimmed = expr.trim();
+  if (!trimmed) return () => false;
+  const tokens = lex(trimmed);
+  const ast = parse(tokens);
+  return (emission) => {
+    try {
+      const ctx = {
+        count: emission.count,
+        total: emission.total,
+        ratio: emission.ratio,
+        ...emission.extra,
+        extra: emission.extra
+      };
+      return !!evaluate(ast, ctx);
+    } catch {
+      return false;
+    }
+  };
+}
+function evaluateTemplate(template, row) {
+  return template.replaceAll(/\{\{(.+?)\}\}/g, (_match, rawExpr) => {
+    try {
+      const pipeIdx = rawExpr.indexOf("|");
+      let expr = rawExpr.trim();
+      let filterName = "";
+      let filterArg = "";
+      if (pipeIdx >= 0) {
+        expr = rawExpr.substring(0, pipeIdx).trim();
+        const filterPart = rawExpr.substring(pipeIdx + 1).trim();
+        const colonIdx = filterPart.indexOf(":");
+        if (colonIdx >= 0) {
+          filterName = filterPart.substring(0, colonIdx).trim();
+          filterArg = filterPart.substring(colonIdx + 1).trim();
+        } else {
+          filterName = filterPart;
+        }
+      }
+      const tokens = lex(expr);
+      const ast = parse(tokens);
+      let result = evaluate(ast, row);
+      if (result == null) return "";
+      if (filterName === "truncate" && typeof result === "string") {
+        const maxLen = Number.parseInt(filterArg, 10) || 80;
+        if (result.length > maxLen) {
+          result = result.substring(0, maxLen) + "...";
+        }
+      } else if (filterName === "clip" && typeof result === "string") {
+        const maxLen = Number.parseInt(filterArg, 10) || 80;
+        result = result.substring(0, maxLen) + "...";
+      }
+      return String(result);
+    } catch {
+      return `{{${rawExpr}}}`;
+    }
+  });
+}
+
+// core/metric-engine.ts
+function stringValue(value) {
+  if (typeof value === "string") return value;
+  if (typeof value === "number" || typeof value === "boolean" || typeof value === "bigint") {
+    return `${value}`;
+  }
+  return "";
+}
+function numericValue(value) {
+  if (typeof value === "number" && !Number.isNaN(value)) return value;
+  if (typeof value === "string") {
+    const parsed = Number.parseInt(value, 10);
+    return Number.isNaN(parsed) ? null : parsed;
+  }
+  return null;
+}
+function stringListValue(value) {
+  if (Array.isArray(value)) return value.map((item) => stringValue(item)).filter(Boolean);
+  const single = stringValue(value);
+  return single ? single.split(/[,\s]+/).filter(Boolean) : [];
+}
+function parseMetric(markdown) {
+  const fmMatch = markdown.match(/^---\s*\n([\s\S]*?)\n---\s*\n/);
+  if (!fmMatch) return null;
+  const fm2 = parseYamlLike(fmMatch[1]);
+  const id = stringValue(fm2.id);
+  const name = stringValue(fm2.name);
+  if (!id || !name) return null;
+  const body = markdown.substring(fmMatch[0].length);
+  const filterExpr = extractSection(body, "Filter") || "";
+  const aggregationExpr = extractSection(body, "Metric") || "ratio";
+  const exampleTemplate = extractSection(body, "Examples") || "";
+  return {
+    id,
+    name,
+    scope: fm2.scope === "sessions" ? "sessions" : "requests",
+    version: numericValue(fm2.version) || 1,
+    tags: stringListValue(fm2.tags),
+    filterExpr,
+    aggregationExpr,
+    exampleTemplate,
+    rawSource: markdown,
+    source: "built-in",
+    sourceFilePath: ""
+  };
+}
+var METRIC_STORE = /* @__PURE__ */ new Map();
+function registerMetric(metric) {
+  METRIC_STORE.set(metric.id, metric);
+}
+function extractSection(body, heading) {
+  const re = new RegExp(`^#\\s+${heading}\\s*$`, "mi");
+  const match = re.exec(body);
+  if (!match) return null;
+  const start = match.index + match[0].length;
+  const nextHeading = body.indexOf("\n#", start);
+  const section = nextHeading >= 0 ? body.substring(start, nextHeading) : body.substring(start);
+  return section.trim() || null;
+}
+function parseYamlLike(text) {
+  const result = {};
+  const lines = text.split("\n");
+  let currentKey = "";
+  let indent = 0;
+  const arrayBuffer = [];
+  for (const line of lines) {
+    const trimmed = line.trim();
+    if (!trimmed || trimmed.startsWith("#")) continue;
+    if (trimmed.startsWith("- ") && currentKey && indent > 0) {
+      arrayBuffer.push(trimmed.substring(2).trim());
+      continue;
+    }
+    if (arrayBuffer.length > 0 && currentKey) {
+      result[currentKey] = arrayBuffer.slice();
+      arrayBuffer.length = 0;
+    }
+    const colonIdx = trimmed.indexOf(":");
+    if (colonIdx < 0) continue;
+    const key = trimmed.substring(0, colonIdx).trim();
+    const val = trimmed.substring(colonIdx + 1).trim();
+    currentKey = key;
+    indent = line.length - line.trimStart().length;
+    if (!val) continue;
+    if (val.startsWith("[") && val.endsWith("]")) {
+      result[key] = val.slice(1, -1).split(",").map((s) => {
+        const t = s.trim();
+        const n = Number.parseFloat(t);
+        return !Number.isNaN(n) && /^[\d.-]+$/.test(t) ? n : t;
+      });
+    } else if (val === "true" || val === "false") {
+      result[key] = val === "true";
+    } else {
+      const num = Number.parseFloat(val);
+      result[key] = !Number.isNaN(num) && /^[\d.-]+$/.test(val) ? num : val;
+    }
+  }
+  if (arrayBuffer.length > 0 && currentKey) {
+    result[currentKey] = arrayBuffer.slice();
+  }
+  return result;
+}
+
+// core/rule-loader.ts
+var defaultTrustGate;
+function setDefaultTrustGate(gate) {
+  defaultTrustGate = gate;
+}
+function resolveGate(explicit) {
+  return explicit ?? defaultTrustGate;
+}
+var workspaceTrustProvider = () => true;
+function isWorkspaceTrusted() {
+  return workspaceTrustProvider();
+}
+var MAX_FILES_PER_DIR = 200;
+function capFiles(files, dir, label) {
+  if (files.length <= MAX_FILES_PER_DIR) return files;
+  warnCore(label, `${dir} contains ${files.length} files; loading only the first ${MAX_FILES_PER_DIR}`);
+  return files.slice(0, MAX_FILES_PER_DIR);
+}
+var RULES_DIR_NAME = ".ai-engineer-coach/rules";
+function getPersonalRulesDir() {
+  return path2.join(os.homedir(), RULES_DIR_NAME);
+}
+var builtinRegistered = false;
+function registerAllBuiltinRules() {
+  if (builtinRegistered) return;
+  builtinRegistered = true;
+  const rulesDir = path2.join(__dirname, "rules");
+  let files;
+  try {
+    files = fs.readdirSync(rulesDir).filter((f) => f.endsWith(".md"));
+  } catch {
+    const srcRulesDir = path2.join(__dirname, "..", "src", "core", "rules");
+    try {
+      files = fs.readdirSync(srcRulesDir).filter((f) => f.endsWith(".md"));
+      for (const file2 of files) {
+        const id = file2.replace(/\.md$/, "");
+        const source = fs.readFileSync(path2.join(srcRulesDir, file2), "utf-8");
+        registerBuiltinRuleSource(id, source);
+      }
+      return;
+    } catch {
+      warnCore("RuleLoader", "Could not find rules directory");
+      return;
+    }
+  }
+  for (const file2 of files) {
+    const id = file2.replace(/\.md$/, "");
+    const source = fs.readFileSync(path2.join(rulesDir, file2), "utf-8");
+    registerBuiltinRuleSource(id, source);
+  }
+}
+function loadPersonalRules2(trustGate) {
+  clearLayerRules("personal");
+  const dir = getPersonalRulesDir();
+  return loadRulesFromDir(
+    dir,
+    (id, source, filePath) => registerPersonalRuleSource(id, source, filePath),
+    resolveGate(trustGate),
+    "personal"
+  );
+}
+function loadRulesFromDir(dir, register, trustGate, layer = "personal") {
+  let files;
+  try {
+    files = fs.readdirSync(dir).filter((f) => f.endsWith(".md"));
+  } catch {
+    return 0;
+  }
+  if (layer === "project" && !isWorkspaceTrusted()) {
+    warnCore("RuleLoader", "Workspace is not trusted; skipping project rules");
+    return 0;
+  }
+  files = capFiles(files, dir, "RuleLoader");
+  let count = 0;
+  for (const file2 of files) {
+    const filePath = path2.join(dir, file2);
+    try {
+      const id = file2.replace(/\.md$/, "");
+      const source = fs.readFileSync(filePath, "utf-8");
+      if (trustGate && !trustGate.isAllowed(filePath, source)) {
+        trustGate.onBlocked({ filePath, layer, kind: "rule", hash: hashContent(source), content: source });
+        continue;
+      }
+      register(id, source, filePath);
+      count++;
+    } catch {
+      warnCore("RuleLoader", `Failed to read ${filePath}`);
+    }
+  }
+  return count;
+}
+var builtinMetricsRegistered = false;
+function registerAllBuiltinMetrics() {
+  if (builtinMetricsRegistered) return 0;
+  builtinMetricsRegistered = true;
+  const dirs = [
+    path2.join(__dirname, "metrics"),
+    path2.join(__dirname, "..", "src", "core", "metrics")
+  ];
+  for (const dir of dirs) {
+    const count = loadMetricsFromDir(dir, "built-in");
+    if (count > 0) return count;
+  }
+  return 0;
+}
+function loadMetricsFromDir(dir, source, trustGate, layer) {
+  let files;
+  try {
+    files = fs.readdirSync(dir).filter((f) => f.endsWith(".metric.md"));
+  } catch {
+    return 0;
+  }
+  if (layer === "project" && !isWorkspaceTrusted()) {
+    warnCore("MetricLoader", "Workspace is not trusted; skipping project metrics");
+    return 0;
+  }
+  files = capFiles(files, dir, "MetricLoader");
+  let count = 0;
+  for (const file2 of files) {
+    const filePath = path2.join(dir, file2);
+    try {
+      const markdown = fs.readFileSync(filePath, "utf-8");
+      if (trustGate && layer && !trustGate.isAllowed(filePath, markdown)) {
+        trustGate.onBlocked({ filePath, layer, kind: "metric", hash: hashContent(markdown), content: markdown });
+        continue;
+      }
+      const metric = parseMetric(markdown);
+      if (metric) {
+        metric.source = source;
+        metric.sourceFilePath = filePath;
+        registerMetric(metric);
+        count++;
+      }
+    } catch {
+      warnCore("MetricLoader", `Failed to read ${filePath}`);
+    }
+  }
+  return count;
+}
+
+// mcp/trust.ts
+var TRUST_FILE = () => path3.join(os2.homedir(), ".ai-engineer-coach", "trust.json");
+var FileMemento = class {
+  data = null;
+  load() {
+    if (this.data) return this.data;
+    try {
+      this.data = JSON.parse(fs2.readFileSync(TRUST_FILE(), "utf-8"));
+    } catch {
+      this.data = {};
+    }
+    return this.data;
+  }
+  get(key, defaultValue) {
+    const value = this.load()[key];
+    return value === void 0 ? defaultValue : value;
+  }
+  update(key, value) {
+    const data = this.load();
+    data[key] = value;
+    const file2 = TRUST_FILE();
+    fs2.mkdirSync(path3.dirname(file2), { recursive: true, mode: 448 });
+    fs2.writeFileSync(file2, JSON.stringify(data, null, 2), { encoding: "utf-8", mode: 384 });
+    return Promise.resolve();
+  }
+};
+var store;
+function getStore() {
+  if (!store) store = new FileMemento();
+  return store;
+}
+function installTrustGate() {
+  setDefaultTrustGate(createTrustGate(getStore()));
+}
+var PREVIEW_CHARS = 600;
+function refreshPersonalLayer() {
+  clearLayerRules("personal");
+  clearPending();
+  return loadPersonalRules2();
+}
+function trustStatus() {
+  const active = refreshPersonalLayer();
+  return {
+    personalRulesDir: getPersonalRulesDir(),
+    activePersonalRules: active,
+    approved: Object.entries(listApproved(getStore())).map(([p, entry]) => ({
+      path: p,
+      sha256: entry.hash,
+      approvedAt: new Date(entry.approvedAt).toISOString()
+    })),
+    pending: getPending().map((e) => ({
+      path: e.filePath,
+      layer: e.layer,
+      kind: e.kind,
+      sha256: e.hash,
+      preview: e.content.slice(0, PREVIEW_CHARS)
+    }))
+  };
+}
+async function trustApprove(filePath, sha256) {
+  if (!filePath || !sha256) {
+    throw new Error('approve requires both "path" and "sha256" (copy them from a coach_trust status call).');
+  }
+  refreshPersonalLayer();
+  const key = canonicalApprovalKey(filePath);
+  const entry = getPending().find((e) => canonicalApprovalKey(e.filePath) === key);
+  if (!entry) {
+    throw new Error(`No pending file at ${filePath}. Run coach_trust with action "status" to list pending files.`);
+  }
+  if (entry.hash.toLowerCase() !== sha256.trim().toLowerCase()) {
+    throw new Error(
+      `sha256 mismatch for ${filePath}: the file's current hash is ${entry.hash}. Re-run status, have the user review the current content, and approve that hash.`
+    );
+  }
+  await approve(getStore(), entry.filePath, entry.content);
+  return trustStatus();
+}
+async function trustRevoke(filePath) {
+  if (!filePath) throw new Error('revoke requires "path".');
+  await revoke(getStore(), filePath);
+  return trustStatus();
+}
+
+// mcp/trust-init.ts
+installTrustGate();
 
 // node_modules/zod/v4/core/index.js
 var core_exports2 = {};
@@ -8268,7 +11464,7 @@ __export(core_exports2, {
   isValidJWT: () => isValidJWT,
   locales: () => locales_exports,
   meta: () => meta,
-  parse: () => parse,
+  parse: () => parse2,
   parseAsync: () => parseAsync,
   prettifyError: () => prettifyError,
   process: () => process2,
@@ -8531,10 +11727,10 @@ function mergeDefs(...defs) {
 function cloneDef(schema) {
   return mergeDefs(schema._zod.def);
 }
-function getElementAtPath(obj, path15) {
-  if (!path15)
+function getElementAtPath(obj, path18) {
+  if (!path18)
     return obj;
-  return path15.reduce((acc, key) => acc?.[key], obj);
+  return path18.reduce((acc, key) => acc?.[key], obj);
 }
 function promiseAllObject(promisesObj) {
   const keys = Object.keys(promisesObj);
@@ -8943,11 +12139,11 @@ function explicitlyAborted(x, startIndex = 0) {
   }
   return false;
 }
-function prefixIssues(path15, issues) {
+function prefixIssues(path18, issues) {
   return issues.map((iss) => {
     var _a3;
     (_a3 = iss).path ?? (_a3.path = []);
-    iss.path.unshift(path15);
+    iss.path.unshift(path18);
     return iss;
   });
 }
@@ -9094,16 +12290,16 @@ function flattenError(error51, mapper = (issue2) => issue2.message) {
 }
 function formatError(error51, mapper = (issue2) => issue2.message) {
   const fieldErrors = { _errors: [] };
-  const processError = (error52, path15 = []) => {
+  const processError = (error52, path18 = []) => {
     for (const issue2 of error52.issues) {
       if (issue2.code === "invalid_union" && issue2.errors.length) {
-        issue2.errors.map((issues) => processError({ issues }, [...path15, ...issue2.path]));
+        issue2.errors.map((issues) => processError({ issues }, [...path18, ...issue2.path]));
       } else if (issue2.code === "invalid_key") {
-        processError({ issues: issue2.issues }, [...path15, ...issue2.path]);
+        processError({ issues: issue2.issues }, [...path18, ...issue2.path]);
       } else if (issue2.code === "invalid_element") {
-        processError({ issues: issue2.issues }, [...path15, ...issue2.path]);
+        processError({ issues: issue2.issues }, [...path18, ...issue2.path]);
       } else {
-        const fullpath = [...path15, ...issue2.path];
+        const fullpath = [...path18, ...issue2.path];
         if (fullpath.length === 0) {
           fieldErrors._errors.push(mapper(issue2));
         } else {
@@ -9130,17 +12326,17 @@ function formatError(error51, mapper = (issue2) => issue2.message) {
 }
 function treeifyError(error51, mapper = (issue2) => issue2.message) {
   const result = { errors: [] };
-  const processError = (error52, path15 = []) => {
+  const processError = (error52, path18 = []) => {
     var _a3, _b;
     for (const issue2 of error52.issues) {
       if (issue2.code === "invalid_union" && issue2.errors.length) {
-        issue2.errors.map((issues) => processError({ issues }, [...path15, ...issue2.path]));
+        issue2.errors.map((issues) => processError({ issues }, [...path18, ...issue2.path]));
       } else if (issue2.code === "invalid_key") {
-        processError({ issues: issue2.issues }, [...path15, ...issue2.path]);
+        processError({ issues: issue2.issues }, [...path18, ...issue2.path]);
       } else if (issue2.code === "invalid_element") {
-        processError({ issues: issue2.issues }, [...path15, ...issue2.path]);
+        processError({ issues: issue2.issues }, [...path18, ...issue2.path]);
       } else {
-        const fullpath = [...path15, ...issue2.path];
+        const fullpath = [...path18, ...issue2.path];
         if (fullpath.length === 0) {
           result.errors.push(mapper(issue2));
           continue;
@@ -9172,8 +12368,8 @@ function treeifyError(error51, mapper = (issue2) => issue2.message) {
 }
 function toDotPath(_path) {
   const segs = [];
-  const path15 = _path.map((seg) => typeof seg === "object" ? seg.key : seg);
-  for (const seg of path15) {
+  const path18 = _path.map((seg) => typeof seg === "object" ? seg.key : seg);
+  for (const seg of path18) {
     if (typeof seg === "number")
       segs.push(`[${seg}]`);
     else if (typeof seg === "symbol")
@@ -9213,7 +12409,7 @@ var _parse = (_Err) => (schema, value, _ctx, _params) => {
   }
   return result.value;
 };
-var parse = /* @__PURE__ */ _parse($ZodRealError);
+var parse2 = /* @__PURE__ */ _parse($ZodRealError);
 var _parseAsync = (_Err) => async (schema, value, _ctx, params) => {
   const ctx = _ctx ? { ..._ctx, async: true } : { async: true };
   let result = schema._zod.run({ value, issues: [] }, ctx);
@@ -9379,8 +12575,8 @@ function emoji() {
 }
 var ipv4 = /^(?:(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9][0-9]|[0-9])\.){3}(?:25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9][0-9]|[0-9])$/;
 var ipv6 = /^(([0-9a-fA-F]{1,4}:){7}[0-9a-fA-F]{1,4}|([0-9a-fA-F]{1,4}:){1,7}:|([0-9a-fA-F]{1,4}:){1,6}:[0-9a-fA-F]{1,4}|([0-9a-fA-F]{1,4}:){1,5}(:[0-9a-fA-F]{1,4}){1,2}|([0-9a-fA-F]{1,4}:){1,4}(:[0-9a-fA-F]{1,4}){1,3}|([0-9a-fA-F]{1,4}:){1,3}(:[0-9a-fA-F]{1,4}){1,4}|([0-9a-fA-F]{1,4}:){1,2}(:[0-9a-fA-F]{1,4}){1,5}|[0-9a-fA-F]{1,4}:((:[0-9a-fA-F]{1,4}){1,6})|:((:[0-9a-fA-F]{1,4}){1,7}|:))$/;
-var mac = (delimiter2) => {
-  const escapedDelim = escapeRegex(delimiter2 ?? ":");
+var mac = (delimiter3) => {
+  const escapedDelim = escapeRegex(delimiter3 ?? ":");
   return new RegExp(`^(?:[0-9A-F]{2}${escapedDelim}){5}[0-9A-F]{2}$|^(?:[0-9a-f]{2}${escapedDelim}){5}[0-9a-f]{2}$`);
 };
 var cidrv4 = /^((25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9][0-9]|[0-9])\.){3}(25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9][0-9]|[0-9])\/([0-9]|[1-2][0-9]|3[0-2])$/;
@@ -12005,10 +15201,10 @@ var $ZodFunction = /* @__PURE__ */ $constructor("$ZodFunction", (inst, def) => {
       throw new Error("implement() must be called with a function");
     }
     return function(...args) {
-      const parsedArgs = inst._def.input ? parse(inst._def.input, args) : args;
+      const parsedArgs = inst._def.input ? parse2(inst._def.input, args) : args;
       const result = Reflect.apply(func, this, parsedArgs);
       if (inst._def.output) {
-        return parse(inst._def.output, result);
+        return parse2(inst._def.output, result);
       }
       return result;
     };
@@ -20401,7 +23597,7 @@ __export(external_exports, {
   object: () => object2,
   optional: () => optional,
   overwrite: () => _overwrite,
-  parse: () => parse2,
+  parse: () => parse3,
   parseAsync: () => parseAsync2,
   partialRecord: () => partialRecord,
   pipe: () => pipe,
@@ -20748,7 +23944,7 @@ var ZodRealError = /* @__PURE__ */ $constructor("ZodError", initializer2, {
 });
 
 // node_modules/zod/v4/classic/parse.js
-var parse2 = /* @__PURE__ */ _parse(ZodRealError);
+var parse3 = /* @__PURE__ */ _parse(ZodRealError);
 var parseAsync2 = /* @__PURE__ */ _parseAsync(ZodRealError);
 var safeParse3 = /* @__PURE__ */ _safeParse(ZodRealError);
 var safeParseAsync2 = /* @__PURE__ */ _safeParseAsync(ZodRealError);
@@ -20811,7 +24007,7 @@ var ZodType = /* @__PURE__ */ $constructor("ZodType", (inst, def) => {
   inst.def = def;
   inst.type = def.type;
   Object.defineProperty(inst, "_def", { value: def });
-  inst.parse = (data, params) => parse2(inst, data, params, { callee: inst.parse });
+  inst.parse = (data, params) => parse3(inst, data, params, { callee: inst.parse });
   inst.safeParse = (data, params) => safeParse3(inst, data, params);
   inst.parseAsync = async (data, params) => parseAsync2(inst, data, params, { callee: inst.parseAsync });
   inst.safeParseAsync = async (data, params) => safeParseAsync2(inst, data, params);
@@ -22171,13 +25367,13 @@ function resolveRef(ref, ctx) {
   if (!ref.startsWith("#")) {
     throw new Error("External $ref is not supported, only local refs (#/...) are allowed");
   }
-  const path15 = ref.slice(1).split("/").filter(Boolean);
-  if (path15.length === 0) {
+  const path18 = ref.slice(1).split("/").filter(Boolean);
+  if (path18.length === 0) {
     return ctx.rootSchema;
   }
   const defsKey = ctx.version === "draft-2020-12" ? "$defs" : "definitions";
-  if (path15[0] === defsKey) {
-    const key = path15[1];
+  if (path18[0] === defsKey) {
+    const key = path18[1];
     if (!key || !ctx.defs[key]) {
       throw new Error(`Reference not found: ${ref}`);
     }
@@ -24633,7 +27829,7 @@ var Protocol = class {
           return;
         }
         const pollInterval = task2.pollInterval ?? this._options?.defaultTaskPollInterval ?? 1e3;
-        await new Promise((resolve3) => setTimeout(resolve3, pollInterval));
+        await new Promise((resolve5) => setTimeout(resolve5, pollInterval));
         options?.signal?.throwIfAborted();
       }
     } catch (error51) {
@@ -24650,7 +27846,7 @@ var Protocol = class {
    */
   request(request, resultSchema, options) {
     const { relatedRequestId, resumptionToken, onresumptiontoken, task, relatedTask } = options ?? {};
-    return new Promise((resolve3, reject) => {
+    return new Promise((resolve5, reject) => {
       const earlyReject = (error51) => {
         reject(error51);
       };
@@ -24728,7 +27924,7 @@ var Protocol = class {
           if (!parseResult.success) {
             reject(parseResult.error);
           } else {
-            resolve3(parseResult.data);
+            resolve5(parseResult.data);
           }
         } catch (error51) {
           reject(error51);
@@ -24989,12 +28185,12 @@ var Protocol = class {
       }
     } catch {
     }
-    return new Promise((resolve3, reject) => {
+    return new Promise((resolve5, reject) => {
       if (signal.aborted) {
         reject(new McpError(ErrorCode.InvalidRequest, "Request cancelled"));
         return;
       }
-      const timeoutId = setTimeout(resolve3, interval);
+      const timeoutId = setTimeout(resolve5, interval);
       signal.addEventListener("abort", () => {
         clearTimeout(timeoutId);
         reject(new McpError(ErrorCode.InvalidRequest, "Request cancelled"));
@@ -25089,7 +28285,7 @@ function mergeCapabilities(base, additional) {
 
 // node_modules/@modelcontextprotocol/sdk/dist/esm/validation/ajv-provider.js
 var import_ajv = __toESM(require_ajv(), 1);
-var import_ajv_formats = __toESM(require_dist(), 1);
+var import_ajv_formats = __toESM(require_dist3(), 1);
 function createDefaultAjvInstance() {
   const ajv = new import_ajv.default({
     strict: false,
@@ -25469,16 +28665,7 @@ var Server = class extends Protocol {
     if (!methodSchema) {
       throw new Error("Schema is missing a method literal");
     }
-    let methodValue;
-    if (isZ4Schema(methodSchema)) {
-      const v4Schema = methodSchema;
-      const v4Def = v4Schema._zod?.def;
-      methodValue = v4Def?.value ?? v4Schema.value;
-    } else {
-      const v3Schema = methodSchema;
-      const legacyDef = v3Schema._def;
-      methodValue = legacyDef?.value ?? v3Schema.value;
-    }
+    const methodValue = getLiteralValue(methodSchema);
     if (typeof methodValue !== "string") {
       throw new Error("Schema method literal must be a string");
     }
@@ -25787,8 +28974,17 @@ var Server = class extends Protocol {
 import process3 from "node:process";
 
 // node_modules/@modelcontextprotocol/sdk/dist/esm/shared/stdio.js
+var STDIO_DEFAULT_MAX_BUFFER_SIZE = 10 * 1024 * 1024;
 var ReadBuffer = class {
+  constructor(options) {
+    this._maxBufferSize = options?.maxBufferSize ?? STDIO_DEFAULT_MAX_BUFFER_SIZE;
+  }
   append(chunk) {
+    const newSize = (this._buffer?.length ?? 0) + chunk.length;
+    if (newSize > this._maxBufferSize) {
+      this.clear();
+      throw new Error(`ReadBuffer exceeded maximum size of ${this._maxBufferSize} bytes`);
+    }
     this._buffer = this._buffer ? Buffer.concat([this._buffer, chunk]) : chunk;
   }
   readMessage() {
@@ -25816,18 +29012,24 @@ function serializeMessage(message) {
 
 // node_modules/@modelcontextprotocol/sdk/dist/esm/server/stdio.js
 var StdioServerTransport = class {
-  constructor(_stdin = process3.stdin, _stdout = process3.stdout) {
+  constructor(_stdin = process3.stdin, _stdout = process3.stdout, options) {
     this._stdin = _stdin;
     this._stdout = _stdout;
-    this._readBuffer = new ReadBuffer();
     this._started = false;
     this._ondata = (chunk) => {
-      this._readBuffer.append(chunk);
-      this.processReadBuffer();
+      try {
+        this._readBuffer.append(chunk);
+        this.processReadBuffer();
+      } catch (error51) {
+        this.onerror?.(error51);
+        this.close().catch(() => {
+        });
+      }
     };
     this._onerror = (error51) => {
       this.onerror?.(error51);
     };
+    this._readBuffer = new ReadBuffer({ maxBufferSize: options?.maxBufferSize });
   }
   /**
    * Starts listening for messages on stdin.
@@ -25864,613 +29066,425 @@ var StdioServerTransport = class {
     this.onclose?.();
   }
   send(message) {
-    return new Promise((resolve3) => {
+    return new Promise((resolve5) => {
       const json2 = serializeMessage(message);
       if (this._stdout.write(json2)) {
-        resolve3();
+        resolve5();
       } else {
-        this._stdout.once("drain", resolve3);
+        this._stdout.once("drain", resolve5);
       }
     });
   }
 };
 
 // core/redact-secrets.ts
+var LB = "(?<![A-Za-z0-9])";
+var SECRET_WORD = "(?:api[_-]?key|access[_-]?key|secret|token|password|passwd|passphrase|credentials?)";
+var SECRET_IDENT = `[A-Za-z0-9_.-]{0,40}${SECRET_WORD}[A-Za-z0-9_.-]{0,40}`;
+var PLACEHOLDER_VALUES = /* @__PURE__ */ new Set([
+  "null",
+  "nil",
+  "none",
+  "true",
+  "false",
+  "undefined",
+  "empty",
+  "unset",
+  "n/a",
+  "na",
+  "redacted",
+  "changeme",
+  "xxx",
+  "xxxx",
+  "todo",
+  "tbd",
+  "example",
+  "test",
+  "dummy",
+  "your_api_key",
+  "your-api-key",
+  "yourkeyhere",
+  "string",
+  "value",
+  "secret"
+]);
+function isPlaceholder(value) {
+  const v = value.trim().toLowerCase();
+  if (v.length === 0) return true;
+  if (PLACEHOLDER_VALUES.has(v)) return true;
+  if (/^[<${{[]|^%[sd]$|^\*+$|^\.+$|^-+$/.test(v)) return true;
+  if (/^(?:x+|0+|1+)$/.test(v)) return true;
+  if (/^\d+(?:\.\d+)?$/.test(v)) return true;
+  return false;
+}
 var PRIVATE_KEY_BLOCK = /-----BEGIN [A-Z0-9 ]*PRIVATE KEY( BLOCK)?-----[\s\S]*?(?:-----END [A-Z0-9 ]*PRIVATE KEY( BLOCK)?-----|$)/g;
-var GITHUB_TOKEN = /\b(?:gh[pousr]|github_pat)_[A-Za-z0-9_]{20,255}\b/g;
-var AWS_ACCESS_KEY_ID = /\b(?:AKIA|ASIA|ABIA|ACCA)[0-9A-Z]{16}\b/g;
-var SLACK_TOKEN = /\bxox[baprs]-[A-Za-z0-9-]{10,250}\b/g;
-var SLACK_APP_TOKEN = /\bxapp-[0-9]-[A-Za-z0-9-]{10,250}\b/g;
-var GOOGLE_API_KEY = /\bAIza[0-9A-Za-z_-]{35}\b/g;
-var NPM_TOKEN = /\bnpm_[A-Za-z0-9]{36}\b/g;
-var GITLAB_PAT = /\bglpat-[A-Za-z0-9_-]{20,80}\b/g;
-var SK_API_KEY = /\bsk-[A-Za-z0-9_-]{20,250}\b/g;
-var STRIPE_KEY = /\b[srp]k_(?:live|test)_[0-9A-Za-z]{10,255}\b/g;
-var CONNECTION_STRING_CREDS = /\b([a-z][a-z0-9+.-]*:\/\/)[^\s:@/]+:[^\s@/]+@/gi;
-var QUOTED_SECRET_ASSIGNMENT = /\b(api[_-]?key|access[_-]?key|secret|token|password|passwd|credentials?)(["']?\s*[:=]\s*)(["'])((?:(?!\3).){4,512})\3/gi;
+var GITHUB_TOKEN = /\b(?:gh[pousr]|github_pat)_[A-Za-z0-9_]{8,255}\b/g;
+var AWS_ACCESS_KEY_ID = /\b(?:AKIA|ASIA|ABIA|ACCA)[0-9A-Z]{8,16}\b/g;
+var SLACK_TOKEN = /\bxox[baprs]-[A-Za-z0-9-]{6,250}\b/g;
+var SLACK_APP_TOKEN = /\bxapp-[0-9]-[A-Za-z0-9-]{6,250}\b/g;
+var GOOGLE_API_KEY = /\bAIza[0-9A-Za-z_-]{10,35}\b/g;
+var GOOGLE_OAUTH_REFRESH = /\b1\/\/0[A-Za-z0-9_-]{20,}/g;
+var NPM_TOKEN = /\bnpm_[A-Za-z0-9]{8,36}\b/g;
+var GITLAB_PAT = /\bglpat-[A-Za-z0-9_-]{8,80}\b/g;
+var SK_API_KEY = /\bsk-[A-Za-z0-9_-]{10,250}\b/g;
+var STRIPE_KEY = /\b[srp]k_(?:live|test)_[0-9A-Za-z]{6,255}\b/g;
+var STRIPE_WEBHOOK_SECRET = /\bwhsec_[A-Za-z0-9]{8,}\b/g;
+var HUGGINGFACE_TOKEN = /\bhf_[A-Za-z0-9]{10,40}\b/g;
+var TWILIO_SID = /\b(?:AC|SK)[0-9a-f]{32}\b/g;
+var SENDGRID_KEY = /\bSG\.[A-Za-z0-9_-]{16,32}\.[A-Za-z0-9_-]{16,64}\b/g;
+var TELEGRAM_BOT_TOKEN = /\b\d{8,12}:AA[A-Za-z0-9_-]{30,40}\b/g;
+var DISCORD_BOT_TOKEN = /\b[MNO][A-Za-z0-9_-]{22,27}\.[A-Za-z0-9_-]{6}\.[A-Za-z0-9_-]{27,40}\b/g;
+var DATABRICKS_TOKEN = /\bdapi[0-9a-f]{32}\b/g;
+var SHOPIFY_TOKEN = /\bshp(?:at|ca|pa|ss)_[0-9a-fA-F]{32,64}\b/g;
+var SQUARE_TOKEN = /\b(?:sq0atp|sq0csp)-[A-Za-z0-9_-]{20,60}\b/g;
+var DOPPLER_TOKEN = /\bdp\.(?:st|pt|ct|sa|scim)\.(?:[a-z0-9_-]{1,20}\.)?[A-Za-z0-9_-]{20,50}\b/g;
+var AZURE_CLIENT_SECRET = /\b[A-Za-z0-9_~.-]{3}\d[A-Za-z]~[A-Za-z0-9_~.-]{31,40}\b/g;
 var JWT = /\beyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}\b/g;
 var AUTH_HEADER = /\b(Bearer|Basic)\s+[A-Za-z0-9._~+/=-]{16,512}/gi;
-var KEY_VALUE_ASSIGNMENT = /\b(api[_-]?key|access[_-]?key|secret|token|password|passwd|credentials?)(["']?\s*[:=]\s*)(["']?)[^\s"'`;,]{8,512}\3/gi;
+var CONNECTION_STRING_CREDS = /\b([a-z][a-z0-9+.-]*:\/\/)[^\s:@/]+:[^\s@/]+@/gi;
+var QUOTED_SECRET_ASSIGNMENT = new RegExp(
+  `${LB}(${SECRET_IDENT})(["']?\\s*[:=]\\s*)(["'])((?:(?!\\3).){3,512})\\3`,
+  "gi"
+);
+var KEY_VALUE_ASSIGNMENT = new RegExp(
+  `${LB}(${SECRET_IDENT})(["']?\\s*[:=]\\s*)(["']?)([^\\s"'\`;,&)}\\]]{3,512})\\3`,
+  "gi"
+);
+var US_SSN = /\b(?!000|666|9\d\d)\d{3}-(?!00)\d{2}-(?!0000)\d{4}\b/g;
+var CARD_CANDIDATE = /\b\d[\d -]{11,21}\d\b/g;
+function passesLuhn(digits) {
+  let sum = 0;
+  let double = false;
+  for (let i = digits.length - 1; i >= 0; i--) {
+    let d = digits.charCodeAt(i) - 48;
+    if (double) {
+      d *= 2;
+      if (d > 9) d -= 9;
+    }
+    sum += d;
+    double = !double;
+  }
+  return sum % 10 === 0;
+}
 function redactSecrets(text) {
   if (!text) return text;
-  return text.replaceAll(PRIVATE_KEY_BLOCK, "[REDACTED:private-key]").replaceAll(GITHUB_TOKEN, "[REDACTED:github-token]").replaceAll(AWS_ACCESS_KEY_ID, "[REDACTED:aws-key-id]").replaceAll(SLACK_TOKEN, "[REDACTED:slack-token]").replaceAll(SLACK_APP_TOKEN, "[REDACTED:slack-token]").replaceAll(GOOGLE_API_KEY, "[REDACTED:google-api-key]").replaceAll(NPM_TOKEN, "[REDACTED:npm-token]").replaceAll(GITLAB_PAT, "[REDACTED:gitlab-token]").replaceAll(STRIPE_KEY, "[REDACTED:stripe-key]").replaceAll(SK_API_KEY, "[REDACTED:api-key]").replaceAll(JWT, "[REDACTED:jwt]").replaceAll(CONNECTION_STRING_CREDS, "$1[REDACTED]@").replaceAll(AUTH_HEADER, "$1 [REDACTED]").replaceAll(QUOTED_SECRET_ASSIGNMENT, "$1$2$3[REDACTED]$3").replaceAll(KEY_VALUE_ASSIGNMENT, "$1$2$3[REDACTED]$3");
+  return text.replaceAll(PRIVATE_KEY_BLOCK, "[REDACTED:private-key]").replaceAll(GITHUB_TOKEN, "[REDACTED:github-token]").replaceAll(AWS_ACCESS_KEY_ID, "[REDACTED:aws-key-id]").replaceAll(SLACK_TOKEN, "[REDACTED:slack-token]").replaceAll(SLACK_APP_TOKEN, "[REDACTED:slack-token]").replaceAll(GOOGLE_API_KEY, "[REDACTED:google-api-key]").replaceAll(GOOGLE_OAUTH_REFRESH, "[REDACTED:google-oauth-token]").replaceAll(NPM_TOKEN, "[REDACTED:npm-token]").replaceAll(GITLAB_PAT, "[REDACTED:gitlab-token]").replaceAll(STRIPE_KEY, "[REDACTED:stripe-key]").replaceAll(STRIPE_WEBHOOK_SECRET, "[REDACTED:stripe-webhook-secret]").replaceAll(SK_API_KEY, "[REDACTED:api-key]").replaceAll(HUGGINGFACE_TOKEN, "[REDACTED:huggingface-token]").replaceAll(TWILIO_SID, "[REDACTED:twilio-sid]").replaceAll(SENDGRID_KEY, "[REDACTED:sendgrid-key]").replaceAll(TELEGRAM_BOT_TOKEN, "[REDACTED:telegram-token]").replaceAll(DISCORD_BOT_TOKEN, "[REDACTED:discord-token]").replaceAll(DATABRICKS_TOKEN, "[REDACTED:databricks-token]").replaceAll(SHOPIFY_TOKEN, "[REDACTED:shopify-token]").replaceAll(SQUARE_TOKEN, "[REDACTED:square-token]").replaceAll(DOPPLER_TOKEN, "[REDACTED:doppler-token]").replaceAll(AZURE_CLIENT_SECRET, "[REDACTED:azure-client-secret]").replaceAll(JWT, "[REDACTED:jwt]").replaceAll(CONNECTION_STRING_CREDS, "$1[REDACTED]@").replaceAll(AUTH_HEADER, "$1 [REDACTED]").replaceAll(QUOTED_SECRET_ASSIGNMENT, (m, ident, sep3, quote, value) => isPlaceholder(value) ? m : `${ident}${sep3}${quote}[REDACTED]${quote}`).replaceAll(KEY_VALUE_ASSIGNMENT, (m, ident, sep3, quote, value) => isPlaceholder(value) ? m : `${ident}${sep3}${quote}[REDACTED]${quote}`).replaceAll(US_SSN, "[REDACTED:ssn]").replaceAll(CARD_CANDIDATE, (m) => {
+    const digits = m.replace(/\D/g, "");
+    if (digits.length < 13 || digits.length > 19) return m;
+    return passesLuhn(digits) ? "[REDACTED:card-number]" : m;
+  });
 }
 
-// core/formatters.ts
-function pct(n, d) {
-  return d === 0 ? 0 : Math.round(n / d * 1e3) / 10;
-}
-function trend(values) {
-  if (values.length < 2) return "stable";
-  const half = Math.floor(values.length / 2);
-  const first = values.slice(0, half).reduce((a, b) => a + b, 0) / half;
-  const second = values.slice(half).reduce((a, b) => a + b, 0) / (values.length - half);
-  const delta = second - first;
-  if (first === 0 && second === 0) return "stable";
-  const pctChange = first === 0 ? second > 0 ? 100 : 0 : delta / first * 100;
-  if (pctChange > 10) return "increasing";
-  if (pctChange < -10) return "decreasing";
-  return "stable";
-}
-function topN(arr, n) {
-  return arr.slice(0, n);
-}
-function sparkline(values, maxLen = 14) {
-  const chars = "\u2581\u2582\u2583\u2584\u2585\u2586\u2587\u2588";
-  const v = values.length > maxLen ? values.slice(-maxLen) : values;
-  if (v.length === 0) return "";
-  const max = Math.max(...v);
-  if (max === 0) return chars[0].repeat(v.length);
-  return v.map((n) => chars[Math.min(Math.floor(n / max * 7), 7)]).join("");
-}
-function formatSummary(analyzer, f) {
-  const stats = analyzer.getStats(f);
-  const recs = analyzer.getRecommendations(f);
-  const ap = analyzer.getAntiPatterns(f);
-  const critical = recs.filter((r) => r.status === "critical");
-  const needsImprovement = recs.filter((r) => r.status === "needs-improvement");
-  const good = recs.filter((r) => r.status === "good");
-  return {
-    overview: {
-      totalSessions: stats.totalSessions,
-      totalRequests: stats.totalRequests,
-      totalWorkspaces: stats.totalWorkspaces
-    },
-    recommendations: {
-      summary: `${good.length} good, ${needsImprovement.length} need improvement, ${critical.length} critical`,
-      critical: critical.map((r) => ({ check: r.name, score: r.score, finding: r.finding, recommendation: r.recommendation })),
-      needsImprovement: needsImprovement.map((r) => ({ check: r.name, score: r.score, finding: r.finding, recommendation: r.recommendation }))
-    },
-    antiPatterns: {
-      totalOccurrences: ap.totalOccurrences,
-      count: ap.patterns.length,
-      topByOccurrence: topN(
-        [...ap.patterns].sort((a, b) => b.occurrences - a.occurrences),
-        5
-      ).map((p) => ({ name: p.name, severity: p.severity, occurrences: p.occurrences, group: p.group, suggestion: p.suggestion })),
-      groupScores: ap.groupScores.map((g) => ({ group: g.group, score: g.score, topIssue: g.topIssue }))
-    }
-  };
-}
-function formatActivity(analyzer, f) {
-  const daily = analyzer.getDailyActivity(f);
-  const cal = analyzer.getCalendarActivity(f);
-  const totalRequests = daily.values.reduce((a, b) => a + b, 0);
-  const totalLoc = daily.loc.reduce((a, b) => a + b, 0);
-  const totalSessions = daily.sessions.reduce((a, b) => a + b, 0);
-  const activeDays = daily.values.filter((v) => v > 0).length;
-  return {
-    summary: {
-      totalRequests,
-      totalLoc,
-      totalSessions,
-      activeDays,
-      totalDays: daily.labels.length,
-      avgRequestsPerActiveDay: activeDays > 0 ? Math.round(totalRequests / activeDays) : 0
-    },
-    activityTrend: trend(daily.values),
-    sparkline: sparkline(daily.values),
-    harnessBreakdown: daily.byHarness.map((h) => ({
-      harness: h.harness,
-      totalRequests: h.requests.reduce((a, b) => a + b, 0),
-      totalSessions: h.sessions.reduce((a, b) => a + b, 0),
-      totalLoc: h.loc.reduce((a, b) => a + b, 0)
-    })),
-    recentDays: topN(
-      [...cal.days].sort((a, b) => b.date.localeCompare(a.date)),
-      7
-    ).map((d) => ({ date: d.date, requests: d.requests, focusScore: d.focusScore }))
-  };
-}
-function formatCredits(analyzer, f) {
-  const credits = analyzer.getAiCredits(f);
-  const coverage = analyzer.getTokenCoverage(f);
-  const sortedModels = Object.entries(credits.costByModel).sort(([, a], [, b]) => b.credits - a.credits);
-  return {
-    summary: {
-      totalCredits: Math.round(credits.totalCredits * 100) / 100,
-      totalRequests: credits.totalRequests,
-      countedRequests: credits.countedRequests,
-      avgCreditsPerRequest: Math.round(credits.avgCreditsPerRequest * 100) / 100,
-      avgCreditsPerDay: Math.round(credits.avgCreditsPerDay * 100) / 100,
-      missingPct: credits.missingPct
-    },
-    topModels: topN(sortedModels, 5).map(([model, data]) => ({
-      model,
-      credits: Math.round(data.credits * 100) / 100,
-      requests: data.requests,
-      inputTokens: data.inputTokens,
-      outputTokens: data.outputTokens
-    })),
-    creditTrend: trend(credits.daily.credits),
-    sparkline: sparkline(credits.daily.credits),
-    tokenCoverage: {
-      totalSessions: coverage.totalSessions,
-      totalRequests: coverage.totalRequests,
-      countedRequests: coverage.countedRequests,
-      missingPct: coverage.missingPct,
-      byHarness: coverage.byHarness.map((h) => ({
-        harness: h.harness,
-        requests: h.requests,
-        countedRequests: h.countedRequests,
-        missingPct: h.missingPct,
-        source: h.source
-      }))
-    },
-    topCostlyRequests: topN(credits.topRequests, 5).map((r) => ({
-      model: r.model,
-      credits: Math.round(r.credits * 100) / 100,
-      inputTokens: r.inputTokens,
-      outputTokens: r.outputTokens,
-      preview: r.preview.slice(0, 120),
-      workspace: r.workspace
-    }))
-  };
-}
-function formatCodeProduction(analyzer, f) {
-  const prod = analyzer.getCodeProduction(f);
-  return {
-    summary: {
-      totalAiLoc: prod.summary.totalAiLoc,
-      totalUserLoc: prod.summary.totalUserLoc,
-      totalLoc: prod.summary.totalLoc,
-      aiRatio: Math.round(prod.summary.aiRatio * 1e3) / 10,
-      locCost2010: prod.summary.locCost2010
-    },
-    topLanguages: prod.byLanguage.labels.map((lang, i) => ({
-      language: lang,
-      aiLoc: prod.byLanguage.aiLoc[i],
-      userLoc: prod.byLanguage.userLoc[i]
-    })).sort((a, b) => b.aiLoc + b.userLoc - (a.aiLoc + a.userLoc)).slice(0, 10),
-    productionTrend: trend(prod.dailyTimeline.aiLoc),
-    sparkline: sparkline(prod.dailyTimeline.aiLoc),
-    topWorkspaces: prod.byWorkspace.labels.map((ws, i) => ({
-      workspace: ws,
-      aiLoc: prod.byWorkspace.aiLoc[i],
-      userLoc: prod.byWorkspace.userLoc[i]
-    })).sort((a, b) => b.aiLoc + b.userLoc - (a.aiLoc + a.userLoc)).slice(0, 5)
-  };
-}
-function formatFlow(analyzer, f) {
-  const flow = analyzer.getFlowState(f);
-  const heatmap = analyzer.getHeatmap(f);
-  const bestHours = flow.hourlyFlow.map((score, hour) => ({ hour, score })).sort((a, b) => b.score - a.score).filter((h) => h.score > 0).slice(0, 5);
-  const hourlyTotals = Array.from(
-    { length: 24 },
-    (_, h) => heatmap.heatmap.reduce((sum, dayRow) => sum + (dayRow[h] ?? 0), 0)
-  );
-  const peakActivityHours = hourlyTotals.map((total, hour) => ({ hour, total })).sort((a, b) => b.total - a.total).filter((h) => h.total > 0).slice(0, 5);
-  return {
-    summary: {
-      overallFlowScore: flow.overallFlowScore,
-      avgFollowUpSec: Math.round(flow.avgFollowUpSec),
-      avgBlockMin: Math.round(flow.avgBlockMin),
-      deepFlowDays: flow.deepFlowDays,
-      totalDays: flow.totalDays,
-      deepFlowRate: pct(flow.deepFlowDays, flow.totalDays)
-    },
-    bestHoursForDeepWork: bestHours.map((h) => ({
-      hour: `${h.hour}:00`,
-      flowScore: Math.round(h.score)
-    })),
-    peakActivityHours: peakActivityHours.map((h) => ({
-      hour: `${h.hour}:00`,
-      totalRequests: h.total
-    })),
-    flowTrend: trend(flow.weeklyTrend.scores),
-    sparkline: sparkline(flow.weeklyTrend.scores),
-    suggestions: flow.suggestions,
-    recentDays: topN(
-      [...flow.days].sort((a, b) => b.date.localeCompare(a.date)),
-      7
-    ).map((d) => ({
-      date: d.date,
-      flowScore: Math.round(d.avgFlowScore),
-      flowLabel: d.flowLabel,
-      longestBlockMin: d.longestBlockMin,
-      totalHours: Math.round(d.totalHours * 10) / 10
-    }))
-  };
-}
-function formatPatterns(analyzer, f) {
-  const ap = analyzer.getAntiPatterns(f);
-  const recs = analyzer.getRecommendations(f);
-  return {
-    antiPatterns: {
-      total: ap.patterns.length,
-      totalOccurrences: ap.totalOccurrences,
-      bySeverity: {
-        high: ap.patterns.filter((p) => p.severity === "high").length,
-        medium: ap.patterns.filter((p) => p.severity === "medium").length,
-        low: ap.patterns.filter((p) => p.severity === "low").length
-      },
-      patterns: [...ap.patterns].sort((a, b) => {
-        const sev = { high: 3, medium: 2, low: 1 };
-        return sev[b.severity] - sev[a.severity] || b.occurrences - a.occurrences;
-      }).map((p) => ({
-        name: p.name,
-        severity: p.severity,
-        group: p.group,
-        occurrences: p.occurrences,
-        description: p.description,
-        suggestion: p.suggestion,
-        trend: trend(p.weeklyHist.counts)
-      }))
-    },
-    recommendations: recs.map((r) => ({
-      check: r.name,
-      category: r.category,
-      score: r.score,
-      status: r.status,
-      finding: r.finding,
-      recommendation: r.recommendation
-    })),
-    groupScores: ap.groupScores.map((g) => ({
-      group: g.group,
-      score: g.score,
-      weekOverWeekChange: g.wowPct,
-      topIssue: g.topIssue,
-      improvements: g.improvements
-    }))
-  };
-}
-function formatInsights(analyzer, f) {
-  const insights = analyzer.getInsights(f);
-  return {
-    learningVelocity: {
-      totalLanguages: insights.learningVelocity.totalLanguagesEncountered,
-      newLanguagesLearned: insights.learningVelocity.totalNewLanguagesLearned,
-      topLanguages: topN(insights.learningVelocity.topLanguages, 10).map((l) => ({
-        language: l.language,
-        firstSeen: l.firstSeen,
-        weekCount: l.weekCount
-      })),
-      trend: trend(insights.learningVelocity.velocityTrend.newLanguages)
-    },
-    intentClassification: {
-      distribution: insights.intentClassification.distribution,
-      avgRequestsByIntent: insights.intentClassification.avgRequestsByIntent
-    },
-    specDriven: {
-      totalSessions: insights.specDriven.totalSessions,
-      specDrivenRate: Math.round(insights.specDriven.specDrivenRate * 1e3) / 10,
-      trend: trend(insights.specDriven.weeklyTrend.specDriven)
-    },
-    productionReview: {
-      totalAiLoc: insights.productionReview.totalAiLoc,
-      estimatedReviewedLoc: insights.productionReview.estimatedReviewedLoc,
-      reviewRatio: Math.round(insights.productionReview.reviewRatio * 1e3) / 10
-    },
-    promptMaturity: {
-      overallGrade: insights.promptMaturity.overallGrade,
-      score: insights.promptMaturity.score,
-      dimensions: insights.promptMaturity.dimensions,
-      trend: trend(insights.promptMaturity.weeklyTrend.scores),
-      weakestPrompts: topN(
-        insights.promptMaturity.samplePrompts.filter((p) => p.grade === "D" || p.grade === "F"),
-        3
-      ).map((p) => ({
-        grade: p.grade,
-        issues: p.issues,
-        promptPreview: p.text.slice(0, 150)
-      }))
-    },
-    sustainablePace: {
-      burnoutRisk: insights.sustainablePace.burnoutRisk,
-      alerts: insights.sustainablePace.alerts,
-      currentStreak: insights.sustainablePace.currentStreak,
-      weekendTrending: insights.sustainablePace.weekendTrending,
-      lateNightTrending: insights.sustainablePace.lateNightTrending
-    }
-  };
-}
-function formatWellbeing(analyzer, f) {
-  const wlb = analyzer.getWorkLifeBalance(f);
-  const insights = analyzer.getInsights(f);
-  if (!wlb) {
-    return { status: "no-data", message: "Not enough data to assess work-life balance." };
+// mcp/skillmap-bridge.ts
+import { execFile, execFileSync } from "node:child_process";
+import * as fs3 from "node:fs";
+import * as path4 from "node:path";
+import * as os3 from "node:os";
+var EXEC_OPTS = {
+  timeout: 6e4,
+  killSignal: "SIGKILL",
+  maxBuffer: 50 * 1024 * 1024,
+  encoding: "utf-8"
+};
+var INSTALL_GUIDANCE = "The harness map is powered by the skill-map CLI, which is not installed. Install it with `npm i -g @skill-map/cli`, then run `sm init` once inside the project you want mapped. Everything else in Coach works without it.";
+function isExecutableFile(p) {
+  try {
+    fs3.accessSync(p, fs3.constants.X_OK);
+    return fs3.statSync(p).isFile();
+  } catch {
+    return false;
   }
-  return {
-    workLifeBalance: {
-      score: wlb.score,
-      weekendRatio: Math.round(wlb.weekendRatio * 1e3) / 10,
-      timeDistribution: wlb.timeDistribution,
-      avgStartHour: Math.round(wlb.avgStartHour * 10) / 10,
-      avgEndHour: Math.round(wlb.avgEndHour * 10) / 10,
-      avgSpanHours: Math.round(wlb.avgSpanHours * 10) / 10,
-      maxStreak: wlb.maxStreak,
-      maxBreak: wlb.maxBreak,
-      activeDays: wlb.activeDays
-    },
-    sustainablePace: {
-      burnoutRisk: insights.sustainablePace.burnoutRisk,
-      alerts: insights.sustainablePace.alerts,
-      currentStreak: insights.sustainablePace.currentStreak,
-      weekendTrending: insights.sustainablePace.weekendTrending,
-      lateNightTrending: insights.sustainablePace.lateNightTrending
+}
+function findOnPath() {
+  const exts = process.platform === "win32" ? [".cmd", ".exe", ""] : [""];
+  for (const dir of (process.env.PATH ?? "").split(path4.delimiter)) {
+    if (!dir) continue;
+    for (const ext of exts) {
+      const candidate = path4.join(dir, `sm${ext}`);
+      if (isExecutableFile(candidate)) return candidate;
     }
-  };
+  }
+  return null;
 }
-function formatWorkflows(analyzer, f) {
-  const wf = analyzer.getWorkflowOptimization(f);
-  return {
-    summary: {
-      totalClusters: wf.clusters.length,
-      totalRepetitions: wf.totalRepetitions,
-      estimatedTimeSavedMins: wf.estimatedTimeSavedMins
-    },
-    topClusters: topN(
-      [...wf.clusters].sort((a, b) => b.occurrences - a.occurrences),
-      10
-    ).map((c) => ({
-      label: c.label,
-      canonicalPrompt: c.canonicalPrompt.slice(0, 120),
-      occurrences: c.occurrences,
-      sessions: c.sessions,
-      workspaces: c.workspaces.length,
-      harnesses: c.harnesses,
-      cancelRate: Math.round(c.cancelRate * 1e3) / 10,
-      skillDraft: c.skillDraft.slice(0, 200)
-    })),
-    topWorkspaces: topN(wf.topWorkspaces, 5)
-  };
+var resolvedBinary;
+function resolveSmBinary(workspaceRoot) {
+  if (resolvedBinary !== void 0) return resolvedBinary;
+  const candidates = [];
+  if (process.env.SKILL_MAP_BIN) candidates.push(process.env.SKILL_MAP_BIN);
+  if (workspaceRoot) candidates.push(path4.join(workspaceRoot, "node_modules", ".bin", "sm"));
+  const onPath = findOnPath();
+  if (onPath) candidates.push(onPath);
+  resolvedBinary = candidates.find(isExecutableFile) ?? null;
+  return resolvedBinary;
 }
-function formatHarnessComparison(analyzer, f) {
-  const comp = analyzer.getHarnessComparison(f);
-  return {
-    harnesses: comp.harnesses.map((h) => ({
-      harness: h.harness,
-      sessions: h.sessions,
-      requests: h.requests,
-      avgRequestsPerSession: Math.round(h.avgRequestsPerSession * 10) / 10,
-      totalAiLoc: h.totalAiLoc,
-      avgResponseLength: Math.round(h.avgResponseLength),
-      topModels: topN(h.topModels, 3).map((m) => `${m.name} (${m.count})`),
-      topTools: topN(h.topTools, 3).map((t) => `${t.name} (${t.count})`),
-      cancelRate: Math.round(h.cancelRate * 1e3) / 10,
-      activeDays: h.activeDays,
-      firstSeen: h.firstSeen,
-      lastSeen: h.lastSeen
-    }))
-  };
+function assertWorkspaceRoot(workspaceRoot) {
+  const resolved = path4.resolve(workspaceRoot);
+  if (!fs3.existsSync(resolved) || !fs3.statSync(resolved).isDirectory()) {
+    throw new Error(`workspaceRoot is not a directory: ${workspaceRoot}`);
+  }
+  return resolved;
 }
-function formatSessions(analyzer, params, f) {
-  if (params.sessionId) {
-    const session = analyzer.getSessionDetail(params.sessionId);
-    if (!session) return { error: "Session not found" };
+function smExec(binary, args, cwd) {
+  return new Promise((resolve5, reject) => {
+    execFile(binary, args, { ...EXEC_OPTS, cwd }, (err, stdout, stderr) => {
+      if (err) {
+        reject(new Error(`sm ${args.join(" ")} failed: ${(stderr || err.message).slice(0, 500)}`));
+      } else {
+        resolve5(stdout);
+      }
+    });
+  });
+}
+function parseJson(raw, what) {
+  try {
+    return JSON.parse(raw);
+  } catch {
+    throw new Error(`sm returned unparseable JSON for ${what} (first 200 chars): ${raw.slice(0, 200)}`);
+  }
+}
+function hasSkillMapDir(workspaceRoot) {
+  return fs3.existsSync(path4.join(path4.resolve(workspaceRoot), ".skill-map"));
+}
+function smStatus(workspaceRoot) {
+  const root = assertWorkspaceRoot(workspaceRoot);
+  const binary = resolveSmBinary(root);
+  if (!binary) return { state: "no-binary", guidance: INSTALL_GUIDANCE };
+  if (!hasSkillMapDir(root)) {
     return {
-      sessionId: session.sessionId,
-      workspaceName: session.workspaceName,
-      harness: session.harness,
-      creationDate: session.creationDate,
-      lastMessageDate: session.lastMessageDate,
-      requestCount: session.requests.length,
-      requests: session.requests.slice(0, 30).map((r) => ({
-        timestamp: r.timestamp,
-        prompt: r.messageText?.slice(0, 200) ?? "",
-        responsePreview: r.responseText?.slice(0, 200) ?? "",
-        model: r.modelId,
-        toolsUsed: r.toolsUsed,
-        agentName: r.agentName,
-        workType: r.workType
-      })),
-      truncated: session.requests.length > 30
+      state: "not-initialized",
+      binary,
+      guidance: `${root} has no .skill-map/ directory. Run \`sm init\` in that project once (bootstraps the map and performs the first scan); Coach reads it from then on.`
     };
   }
-  const page = params.page ?? 1;
-  const pageSize = Math.min(params.pageSize ?? 20, 50);
-  const list = analyzer.getSessions(page, pageSize, f, params.search);
+  let version2 = "unknown";
+  try {
+    version2 = execFileSync(binary, ["--version"], { ...EXEC_OPTS, timeout: 1e4, cwd: os3.tmpdir() }).trim();
+  } catch {
+  }
+  return { state: "ready", binary, version: version2 };
+}
+async function readMap(workspaceRoot, refresh = false) {
+  const root = assertWorkspaceRoot(workspaceRoot);
+  const status = smStatus(root);
+  if (status.state !== "ready") throw new Error(status.guidance);
+  if (refresh) {
+    const raw = await smExec(status.binary, ["scan", "--json"], root);
+    return parseJson(raw, "scan");
+  }
+  const [nodesRaw, issuesRaw] = await Promise.all([
+    smExec(status.binary, ["list", "--json"], root),
+    smExec(status.binary, ["check", "--json"], root)
+  ]);
   return {
-    total: list.total,
-    page: list.page,
-    pageSize: list.pageSize,
-    sessions: list.sessions.map((s) => ({
-      sessionId: s.sessionId,
-      workspaceName: s.workspaceName,
-      creationDate: s.creationDate,
-      lastMessageDate: s.lastMessageDate,
-      requestCount: s.requestCount,
-      firstMessage: s.firstMessage?.slice(0, 120) ?? ""
-    }))
+    nodes: parseJson(nodesRaw, "list"),
+    issues: parseJson(issuesRaw, "check")
   };
 }
-function formatContextHealth(analyzer, f) {
-  const ctx = analyzer.getContextManagement(f);
-  const cfg = analyzer.getConfigHealth(f);
+async function readIssues(workspaceRoot) {
+  const root = assertWorkspaceRoot(workspaceRoot);
+  const status = smStatus(root);
+  if (status.state !== "ready") throw new Error(status.guidance);
+  return parseJson(await smExec(status.binary, ["check", "--json"], root), "check");
+}
+async function readMermaid(workspaceRoot) {
+  const root = assertWorkspaceRoot(workspaceRoot);
+  const status = smStatus(root);
+  if (status.state !== "ready") throw new Error(status.guidance);
+  return smExec(status.binary, ["graph", "--format", "mermaid"], root);
+}
+
+// mcp/skillmap-analytics.ts
+function keyOf(kind, name) {
+  return `${kind}:${name.toLowerCase()}`;
+}
+var COMMAND_TAG_RE = /<command-name>\s*\/?([A-Za-z0-9][\w:-]*)\s*<\/command-name>/g;
+var LEADING_SLASH_RE = /^\s*\/([A-Za-z][\w:-]*)/;
+function commandsInText(text) {
+  if (!text) return [];
+  const found = /* @__PURE__ */ new Set();
+  for (const m of text.matchAll(COMMAND_TAG_RE)) found.add(m[1]);
+  if (found.size === 0) {
+    const lead = LEADING_SLASH_RE.exec(text);
+    if (lead) found.add(lead[1]);
+  }
+  return Array.from(found);
+}
+function buildUsageIndex(sessions, filter = {}) {
+  const index = /* @__PURE__ */ new Map();
+  const sessionsSeen = /* @__PURE__ */ new Map();
+  const bump = (kind, rawName, s, ts) => {
+    const name = rawName.trim();
+    if (!name) return;
+    const key = keyOf(kind, name);
+    let entry = index.get(key);
+    if (!entry) {
+      entry = { name, kind, invocations: 0, sessionCount: 0, lastUsedMs: null, harnesses: [], workspaces: [] };
+      index.set(key, entry);
+      sessionsSeen.set(key, /* @__PURE__ */ new Set());
+    }
+    entry.invocations++;
+    if (ts !== null && (entry.lastUsedMs === null || ts > entry.lastUsedMs)) entry.lastUsedMs = ts;
+    if (!entry.harnesses.includes(s.harness)) entry.harnesses.push(s.harness);
+    if (s.workspaceName && !entry.workspaces.includes(s.workspaceName)) entry.workspaces.push(s.workspaceName);
+    const seen = sessionsSeen.get(key);
+    if (!seen.has(s.sessionId)) {
+      seen.add(s.sessionId);
+      entry.sessionCount++;
+    }
+  };
+  for (const s of sessions) {
+    if (filter.workspaceId && s.workspaceId !== filter.workspaceId && s.workspaceName !== filter.workspaceId) continue;
+    for (const r of s.requests) {
+      const ts = r.timestamp;
+      if (filter.fromMs !== void 0 && (ts === null || ts < filter.fromMs)) continue;
+      if (filter.toMs !== void 0 && (ts === null || ts > filter.toMs)) continue;
+      for (const skill of r.skillsUsed) bump("skill", skill, s, ts);
+      if (r.slashCommand) {
+        bump("command", r.slashCommand, s, ts);
+      } else {
+        for (const cmd of commandsInText(r.messageText ?? "")) bump("command", cmd, s, ts);
+      }
+    }
+  }
+  return index;
+}
+function nodeNames(node) {
+  const names = /* @__PURE__ */ new Set();
+  const base = node.path.split("/").pop() ?? "";
+  if (base.toLowerCase() === "skill.md") {
+    const dir = node.path.split("/").slice(-2, -1)[0];
+    if (dir) names.add(dir.toLowerCase());
+  } else {
+    names.add(base.replace(/\.md$/i, "").toLowerCase());
+  }
+  if (node.title) names.add(node.title.toLowerCase());
+  const fmName = node.frontmatter?.name;
+  if (typeof fmName === "string" && fmName) names.add(fmName.toLowerCase());
+  return Array.from(names);
+}
+var INVOCABLE_KINDS = /* @__PURE__ */ new Set(["skill", "command"]);
+function computeSkillRoi(nodes, usage) {
+  const invocable = nodes.filter((n) => INVOCABLE_KINDS.has(n.kind));
+  const tokensOf = (n) => n.tokens?.total ?? 0;
+  const sortedTokens = invocable.map(tokensOf).sort((a, b) => a - b);
+  const q3 = sortedTokens.length > 0 ? sortedTokens[Math.floor(sortedTokens.length * 0.75)] : Infinity;
+  const rows = [];
+  const matchedKeys = /* @__PURE__ */ new Set();
+  let activeTokens = 0;
+  let dormantTokens = 0;
+  for (const node of invocable) {
+    const kind = node.kind === "skill" ? "skill" : "command";
+    let entry;
+    for (const name of nodeNames(node)) {
+      entry = usage.get(keyOf(kind, name));
+      if (entry) {
+        matchedKeys.add(keyOf(kind, name));
+        break;
+      }
+    }
+    const tokens = tokensOf(node);
+    if (entry) {
+      activeTokens += tokens;
+      rows.push({
+        name: entry.name,
+        kind: node.kind,
+        path: node.path,
+        tokens,
+        invocations: entry.invocations,
+        sessionCount: entry.sessionCount,
+        lastUsed: entry.lastUsedMs ? new Date(entry.lastUsedMs).toISOString().slice(0, 10) : null,
+        verdict: "active",
+        note: `Used in ${entry.sessionCount} session(s); earns its ${tokens} tokens.`
+      });
+    } else {
+      dormantTokens += tokens;
+      const heavy = tokens >= q3 && tokens > 0;
+      rows.push({
+        name: nodeNames(node)[0] ?? node.path,
+        kind: node.kind,
+        path: node.path,
+        tokens,
+        invocations: 0,
+        sessionCount: 0,
+        lastUsed: null,
+        verdict: heavy ? "dead-weight" : "dormant",
+        note: heavy ? `Never invoked in the analyzed window AND in the top token quartile -- deleting reclaims ${tokens} tokens per load.` : "Never invoked in the analyzed window."
+      });
+    }
+  }
+  let unmappedUsageCount = 0;
+  for (const [key, entry] of usage) {
+    if (matchedKeys.has(key)) continue;
+    unmappedUsageCount++;
+    rows.push({
+      name: entry.name,
+      kind: entry.kind,
+      path: null,
+      tokens: 0,
+      invocations: entry.invocations,
+      sessionCount: entry.sessionCount,
+      lastUsed: entry.lastUsedMs ? new Date(entry.lastUsedMs).toISOString().slice(0, 10) : null,
+      verdict: "unmapped-usage",
+      note: "Invoked in sessions but absent from the map -- renamed, deleted, or defined in another project."
+    });
+  }
+  const severity = { "dead-weight": 0, "unmapped-usage": 1, dormant: 2, active: 3 };
+  rows.sort((a, b) => severity[a.verdict] - severity[b.verdict] || b.tokens - a.tokens);
   return {
-    contextManagement: {
-      overallScore: ctx.overallScore,
-      estimatedContextWindow: ctx.estimatedContextWindow,
-      totalCompactions: ctx.totalCompactions,
-      fullCompactions: ctx.fullCompactions,
-      simpleCompactions: ctx.simpleCompactions,
-      sessionsWithTokenData: ctx.sessionsWithTokenData,
-      totalSessions: ctx.totalSessions,
-      tips: ctx.tips,
-      workspaces: topN(
-        [...ctx.workspaces].sort((a, b) => a.score - b.score),
-        5
-      ).map((w) => ({
-        workspace: w.workspaceName,
-        score: w.score,
-        verdict: w.verdict,
-        avgUtilization: Math.round(w.avgUtilization),
-        peakUtilization: Math.round(w.peakUtilization),
-        compactions: w.compactionCount
-      }))
-    },
-    configHealth: {
-      overallScore: cfg.overallScore,
-      suggestions: cfg.suggestions,
-      agenticReadiness: {
-        score: cfg.agenticReadiness.score,
-        missingSignals: cfg.agenticReadiness.signals.filter((s) => !s.present).map((s) => ({ label: s.label, detail: s.detail }))
-      },
-      workspaceSummary: topN(
-        [...cfg.workspaces].sort((a, b) => a.instructionQualityScore - b.instructionQualityScore),
-        5
-      ).map((w) => ({
-        workspace: w.workspaceName,
-        hasInstructions: w.hasInstructions,
-        hasPrompts: w.hasPrompts,
-        hasAgents: w.hasAgents,
-        qualityScore: w.instructionQualityScore,
-        staleContext: w.staleContext,
-        suggestions: w.suggestions.slice(0, 3)
-      }))
+    rows,
+    totals: {
+      mappedNodes: invocable.length,
+      mappedTokens: invocable.reduce((sum, n) => sum + tokensOf(n), 0),
+      activeTokens,
+      dormantTokens,
+      unmappedUsageCount
     }
   };
 }
-
-// mcp/tool-defs.ts
-var DEFAULT_WINDOW_DAYS = 90;
-var FILTER_PROPS = {
-  fromDate: { type: "string", description: "ISO date (YYYY-MM-DD) for range start" },
-  toDate: { type: "string", description: "ISO date (YYYY-MM-DD) for range end" },
-  workspaceId: { type: "string", description: "Filter to a workspace ID" },
-  harness: { type: "string", description: 'Filter to an AI tool (e.g. "Claude", "Codex", "OpenCode", "VS Code")' }
-};
-var FILTER_SCHEMA = { type: "object", properties: { ...FILTER_PROPS } };
-function isoDay(d) {
-  return d.toISOString().slice(0, 10);
-}
-function parseFilter(input, now = /* @__PURE__ */ new Date()) {
-  const f = {};
-  if (typeof input.fromDate === "string") f.fromDate = input.fromDate;
-  if (typeof input.toDate === "string") f.toDate = input.toDate;
-  if (typeof input.workspaceId === "string") f.workspaceId = input.workspaceId;
-  if (typeof input.harness === "string") f.harness = input.harness;
-  if (!f.fromDate && !f.toDate) {
-    const from = new Date(now);
-    from.setUTCDate(from.getUTCDate() - DEFAULT_WINDOW_DAYS);
-    f.fromDate = isoDay(from);
+function computeHarnessHealth(nodes, issues, roi) {
+  const nodeCount = Math.max(nodes.length, 1);
+  const errorCount = issues.filter((i) => i.severity === "error").length;
+  const warnCount = issues.filter((i) => i.severity !== "error").length;
+  const issueLoad = (errorCount * 3 + warnCount) / nodeCount;
+  const mapHygiene = Math.round(Math.max(0, 100 - issueLoad * 100));
+  const { mappedTokens, activeTokens, mappedNodes } = roi.totals;
+  const usageEfficiency = mappedTokens > 0 ? Math.round(activeTokens / mappedTokens * 100) : 50;
+  const activeNodes = roi.rows.filter((r) => r.verdict === "active").length;
+  const adoption = mappedNodes > 0 ? Math.round(activeNodes / mappedNodes * 100) : 50;
+  const score = Math.round(mapHygiene * 0.4 + usageEfficiency * 0.4 + adoption * 0.2);
+  const grade = score >= 90 ? "A" : score >= 75 ? "B" : score >= 60 ? "C" : score >= 40 ? "D" : "F";
+  const topActions = [];
+  const deadWeight = roi.rows.filter((r) => r.verdict === "dead-weight");
+  if (deadWeight.length > 0) {
+    topActions.push(
+      `Delete or archive ${deadWeight.length} dead-weight file(s) (${deadWeight.map((r) => r.name).slice(0, 3).join(", ")}${deadWeight.length > 3 ? ", ..." : ""}) to reclaim ${deadWeight.reduce((s, r) => s + r.tokens, 0)} tokens per load.`
+    );
   }
-  return f;
-}
-var RUNNERS = {
-  coach_summary: {
-    def: { name: "coach_summary", description: "High-level summary of AI coding usage: session counts, recommendations, and top anti-patterns. Start here.", inputSchema: FILTER_SCHEMA },
-    run: (a, i) => formatSummary(a, parseFilter(i))
-  },
-  coach_activity: {
-    def: { name: "coach_activity", description: "Daily activity: requests, lines of code, sessions, and per-harness breakdown.", inputSchema: FILTER_SCHEMA },
-    run: (a, i) => formatActivity(a, parseFilter(i))
-  },
-  coach_credits: {
-    def: { name: "coach_credits", description: "AI credit usage with per-model breakdown, daily trend, and most expensive requests.", inputSchema: FILTER_SCHEMA },
-    run: (a, i) => formatCredits(a, parseFilter(i))
-  },
-  coach_codeProduction: {
-    def: { name: "coach_codeProduction", description: "Code production: AI vs user LOC, language breakdown, workspace distribution.", inputSchema: FILTER_SCHEMA },
-    run: (a, i) => formatCodeProduction(a, parseFilter(i))
-  },
-  coach_flow: {
-    def: { name: "coach_flow", description: "Flow state: deep-work scores, best hours, follow-up latency, session continuity.", inputSchema: FILTER_SCHEMA },
-    run: (a, i) => formatFlow(a, parseFilter(i))
-  },
-  coach_patterns: {
-    def: { name: "coach_patterns", description: "Detected anti-patterns and practice recommendations with severity and trends.", inputSchema: FILTER_SCHEMA },
-    run: (a, i) => formatPatterns(a, parseFilter(i))
-  },
-  coach_insights: {
-    def: { name: "coach_insights", description: "Advanced insights: learning velocity, intent classification, prompt maturity, sustainable pace.", inputSchema: FILTER_SCHEMA },
-    run: (a, i) => formatInsights(a, parseFilter(i))
-  },
-  coach_wellbeing: {
-    def: { name: "coach_wellbeing", description: "Work-life balance score, time distribution, weekend ratio, and burnout risk.", inputSchema: FILTER_SCHEMA },
-    run: (a, i) => formatWellbeing(a, parseFilter(i))
-  },
-  coach_workflows: {
-    def: { name: "coach_workflows", description: "Repeated workflow clusters that could be automated, with draft skill suggestions.", inputSchema: FILTER_SCHEMA },
-    run: (a, i) => formatWorkflows(a, parseFilter(i))
-  },
-  coach_harnessComparison: {
-    def: { name: "coach_harnessComparison", description: "Compare AI coding tools side-by-side: sessions, requests, LOC, models, cancel rates.", inputSchema: FILTER_SCHEMA },
-    run: (a, i) => formatHarnessComparison(a, parseFilter(i))
-  },
-  coach_sessions: {
-    def: {
-      name: "coach_sessions",
-      description: "Browse or search individual coding sessions. Use sessionId for detail, or page/search to browse.",
-      inputSchema: {
-        type: "object",
-        properties: {
-          sessionId: { type: "string", description: "Detail for a specific session" },
-          page: { type: "number", description: "Page number (1-based)" },
-          pageSize: { type: "number", description: "Sessions per page (max 50)" },
-          search: { type: "string", description: "Search workspace or message content" },
-          ...FILTER_PROPS
-        }
-      }
+  if (errorCount > 0) {
+    topActions.push(`Fix ${errorCount} map error(s): ${issues.filter((i) => i.severity === "error").map((i) => i.analyzerId).slice(0, 3).join(", ")}.`);
+  }
+  const unmapped = roi.rows.filter((r) => r.verdict === "unmapped-usage");
+  if (unmapped.length > 0) {
+    topActions.push(`Reconcile ${unmapped.length} unmapped invocation(s) (${unmapped.map((r) => r.name).slice(0, 3).join(", ")}) -- sessions call things the map no longer has.`);
+  }
+  if (topActions.length === 0) topActions.push("Map is clean and actively used -- no action needed.");
+  return {
+    score,
+    grade,
+    breakdown: {
+      mapHygiene: { score: mapHygiene, detail: `${errorCount} error(s), ${warnCount} warning(s) across ${nodes.length} node(s).` },
+      usageEfficiency: { score: usageEfficiency, detail: `${activeTokens} of ${mappedTokens} invocable tokens are in active use.` },
+      adoption: { score: adoption, detail: `${activeNodes} of ${mappedNodes} invocable node(s) invoked in the analyzed window.` }
     },
-    run: (a, i) => formatSessions(
-      a,
-      {
-        sessionId: typeof i.sessionId === "string" ? i.sessionId : void 0,
-        page: typeof i.page === "number" ? i.page : void 0,
-        pageSize: typeof i.pageSize === "number" ? i.pageSize : void 0,
-        search: typeof i.search === "string" ? i.search : void 0
-      },
-      parseFilter(i)
-    )
-  },
-  coach_contextHealth: {
-    def: { name: "coach_contextHealth", description: "Context management health: compaction, config scores, agentic readiness, instruction quality.", inputSchema: FILTER_SCHEMA },
-    run: (a, i) => formatContextHealth(a, parseFilter(i))
-  }
-};
-var TOOL_DEFS = Object.values(RUNNERS).map((r) => r.def);
-function runTool(analyzer, name, input) {
-  const entry = RUNNERS[name];
-  if (!entry) throw new Error(`Unknown tool: ${name}`);
-  const data = entry.run(analyzer, input ?? {});
-  return redactSecrets(JSON.stringify(data, null, 2));
+    topActions: topActions.slice(0, 3)
+  };
 }
 
 // mcp/analyzer-cache.ts
-import * as path14 from "node:path";
+import * as path17 from "node:path";
 
 // core/analyzer.ts
-import * as path4 from "path";
-
-// core/types/analytics-types.ts
-var WORK_TYPES = ["feature", "bug fix", "refactor", "code review", "docs", "test", "style", "config", "other"];
-var SKU_BUDGETS = {
-  "pro": 300,
-  "pro-plus": 1500,
-  "business": 300,
-  "enterprise": 1e3
-};
-var PRACTICE_GROUPS = {
-  "prompt-quality": "Prompt Quality",
-  "session-hygiene": "Session Hygiene",
-  "code-review": "Code Review",
-  "tool-mastery": "Tool Mastery",
-  "context-management": "Context Management"
-};
-
-// core/types/insights-types.ts
-var SESSION_INTENTS = ["Planning", "Implementation", "Debugging", "Review", "Exploration"];
+import * as path7 from "path";
 
 // core/constants.ts
 var MODEL_MULTIPLIERS = {
@@ -28638,3011 +31652,6 @@ function computeWeeklyScores(reqs) {
   };
 }
 
-// core/rule-parser.ts
-function parseNestedValue(line, nestedObj) {
-  const colonIdx = line.indexOf(":");
-  const k = line.substring(0, colonIdx).trim();
-  const v = line.substring(colonIdx + 1).trim();
-  if (v.startsWith("[") && v.endsWith("]")) {
-    nestedObj[k] = v.slice(1, -1).split(",").map((s) => s.trim().replaceAll(/^['"]|['"]$/g, ""));
-    return;
-  }
-  const num = Number.parseFloat(v);
-  if (!Number.isNaN(num) && String(num) === v) {
-    nestedObj[k] = num;
-    return;
-  }
-  nestedObj[k] = v.replaceAll(/^['"]|['"]$/g, "");
-}
-function parseTopLevelValue(value) {
-  if (value.startsWith("[") && value.endsWith("]")) {
-    return value.slice(1, -1).split(",").map((s) => s.trim().replaceAll(/^['"]|['"]$/g, ""));
-  }
-  if (value === "true") return true;
-  if (value === "false") return false;
-  const num = Number.parseFloat(value);
-  if (!Number.isNaN(num) && String(num) === value) return num;
-  return value.replaceAll(/^['"]|['"]$/g, "");
-}
-function parseFrontmatter(raw) {
-  const match = raw.match(/^---\s*\n([\s\S]*?)\n---\s*\n([\s\S]*)$/);
-  if (!match) return null;
-  const yamlBlock = match[1];
-  const body = match[2];
-  const fm2 = {};
-  let currentKey = "";
-  let inNestedBlock = false;
-  const nestedObj = {};
-  for (const line of yamlBlock.split("\n")) {
-    const trimmed = line.trim();
-    if (!trimmed || trimmed.startsWith("#")) continue;
-    if (inNestedBlock) {
-      if (/^\s{2,}/.test(line) && line.includes(":")) {
-        parseNestedValue(line, nestedObj);
-        continue;
-      }
-      fm2[currentKey] = { ...nestedObj };
-      inNestedBlock = false;
-    }
-    const kvMatch = trimmed.match(/^(\w[\w-]*):\s*(.*)$/);
-    if (!kvMatch) continue;
-    const [, key, rawValue] = kvMatch;
-    const value = rawValue.trim();
-    if (value === "" || value === "|") {
-      currentKey = key;
-      inNestedBlock = true;
-      for (const k of Object.keys(nestedObj)) delete nestedObj[k];
-      continue;
-    }
-    fm2[key] = parseTopLevelValue(value);
-  }
-  if (inNestedBlock) {
-    fm2[currentKey] = { ...nestedObj };
-  }
-  return { frontmatter: fm2, body };
-}
-function parseSection(body, heading) {
-  const regex = new RegExp(`^#+\\s+${heading}\\s*\\n([\\s\\S]*?)(?=^#+\\s|(?![\\s\\S]))`, "mi");
-  const match = body.match(regex);
-  return match ? match[1].trim() : "";
-}
-function parseDetectionLogic(body) {
-  const logicBlock = body.match(/```detect\s*\n([\s\S]*?)```/);
-  if (!logicBlock) return [];
-  const lines = logicBlock[1].split("\n").filter((l) => l.trim());
-  const conditions = [];
-  for (const line of lines) {
-    const trimmed = line.trim();
-    if (trimmed.startsWith("filter:")) {
-      conditions.push(parseFilterLine(trimmed.slice(7).trim()));
-    } else if (trimmed.startsWith("check:")) {
-      conditions.push(parseCheckLine(trimmed.slice(6).trim()));
-    } else if (trimmed.startsWith("aggregate:")) {
-      conditions.push(parseAggregateLine(trimmed.slice(10).trim()));
-    } else if (trimmed.startsWith("group-by:")) {
-      conditions.push({ type: "group-by", field: trimmed.slice(9).trim() });
-    } else if (trimmed.startsWith("match:")) {
-      const pattern = trimmed.slice(6).trim();
-      conditions.push({ type: "regex-match", pattern, flags: "i" });
-    } else if (trimmed.startsWith("custom:")) {
-      conditions.push({ type: "custom", field: trimmed.slice(7).trim() });
-    }
-  }
-  return conditions;
-}
-function parseFilterLine(expr) {
-  const parts = expr.split(/\s+AND\s+/i);
-  if (parts.length > 1) {
-    return {
-      type: "filter-requests",
-      logic: "and",
-      conditions: parts.map((p) => parseSingleCondition(p.trim()))
-    };
-  }
-  const orParts = expr.split(/\s+OR\s+/i);
-  if (orParts.length > 1) {
-    return {
-      type: "filter-requests",
-      logic: "or",
-      conditions: orParts.map((p) => parseSingleCondition(p.trim()))
-    };
-  }
-  return parseSingleCondition(expr);
-}
-function parseCheckLine(expr) {
-  const parts = expr.split(/\s+AND\s+/i);
-  const conditions = parts.map((p) => {
-    const trimmed = p.trim();
-    if (trimmed.startsWith("ratio")) {
-      const match = trimmed.match(/ratio\s*(>|<|>=|<=)\s*(.+)/);
-      if (match) {
-        return {
-          type: "ratio-check",
-          op: parseOp(match[1]),
-          threshold: parseValue(match[2])
-        };
-      }
-    }
-    if (trimmed.startsWith("count")) {
-      const match = trimmed.match(/count\s*(>|<|>=|<=)\s*(.+)/);
-      if (match) {
-        return {
-          type: "count-check",
-          op: parseOp(match[1]),
-          value: parseValue(match[2])
-        };
-      }
-    }
-    return parseSingleCondition(trimmed);
-  });
-  if (conditions.length === 1) return conditions[0];
-  return { type: "filter-requests", logic: "and", conditions };
-}
-function parseSingleCondition(expr) {
-  const match = expr.match(/^(\S+)\s*(<=|>=|!=|<|>|==|=|includes|not-includes|matches|not-matches)\s*(.+)$/);
-  if (!match) return { type: "field-check", field: expr };
-  const [, field, rawOp, rawVal] = match;
-  return {
-    type: "field-check",
-    field,
-    op: parseOp(rawOp),
-    value: parseValue(rawVal)
-  };
-}
-function parseOp(op) {
-  switch (op) {
-    case "<":
-      return "lt";
-    case ">":
-      return "gt";
-    case "<=":
-      return "lte";
-    case ">=":
-      return "gte";
-    case "==":
-    case "=":
-      return "eq";
-    case "!=":
-      return "ne";
-    default:
-      return op;
-  }
-}
-function parseValue(val) {
-  const trimmed = val.trim();
-  if (trimmed === "true") return true;
-  if (trimmed === "false") return false;
-  const num = Number.parseFloat(trimmed);
-  if (!Number.isNaN(num) && /^[\d.]+$/.test(trimmed)) return num;
-  return trimmed;
-}
-function parseAggregateLine(expr) {
-  const match = expr.match(/^(\w+)\((\S+)\)\s*(>|<|>=|<=)\s*(.+)$/);
-  if (match) {
-    return {
-      type: "aggregate",
-      aggregation: match[1],
-      field: match[2],
-      op: parseOp(match[3]),
-      value: parseValue(match[4])
-    };
-  }
-  return { type: "aggregate", field: expr };
-}
-function extractRuleMaps(fm2) {
-  const rawThresholds = fm2.thresholds;
-  const thresholds = {};
-  if (rawThresholds) {
-    for (const [k, v] of Object.entries(rawThresholds)) {
-      if (typeof v === "number") thresholds[k] = v;
-    }
-  }
-  const patterns = {};
-  const rawPatterns = fm2.patterns;
-  if (rawPatterns) {
-    for (const [k, v] of Object.entries(rawPatterns)) {
-      if (Array.isArray(v)) patterns[k] = v;
-      else if (typeof v === "string") patterns[k] = [v];
-    }
-  }
-  const fileTypes = {};
-  const rawFileTypes = fm2.fileTypes;
-  if (rawFileTypes) {
-    for (const [k, v] of Object.entries(rawFileTypes)) {
-      if (Array.isArray(v)) fileTypes[k] = v;
-      else if (typeof v === "string") fileTypes[k] = [v];
-    }
-  }
-  return { thresholds, patterns, fileTypes };
-}
-var VALID_GROUPS = new Set(Object.keys(PRACTICE_GROUPS));
-var VALID_SEVERITIES = /* @__PURE__ */ new Set(["high", "medium", "low"]);
-var VALID_SCOPES = /* @__PURE__ */ new Set(["requests", "sessions", "both"]);
-function parseRule(markdown) {
-  const parsed = parseFrontmatter(markdown);
-  if (!parsed) return null;
-  const { frontmatter: fm2, body } = parsed;
-  if (!fm2.id || !fm2.name || !fm2.group || !fm2.severity) return null;
-  if (!VALID_GROUPS.has(fm2.group)) return null;
-  if (!VALID_SEVERITIES.has(fm2.severity)) return null;
-  const scope = fm2.scope || "requests";
-  if (!VALID_SCOPES.has(scope)) return null;
-  const description = parseSection(body, "Description");
-  const descriptionTemplate = parseSection(body, "When Triggered");
-  const suggestionTemplate = parseSection(body, "How to Improve");
-  const exampleTemplate = parseSection(body, "Examples");
-  const conditions = parseDetectionLogic(body);
-  const tests = parseTestFixtures(body);
-  const { thresholds, patterns, fileTypes } = extractRuleMaps(fm2);
-  return {
-    id: fm2.id,
-    name: fm2.name,
-    group: fm2.group,
-    severity: fm2.severity,
-    requiresIdeContext: fm2.requiresIdeContext ?? false,
-    scope,
-    description: description || `Detects ${fm2.name.toLowerCase()} patterns.`,
-    descriptionTemplate: descriptionTemplate || "{{count}} occurrences detected.",
-    suggestionTemplate: suggestionTemplate || "Review your practices.",
-    exampleTemplate: exampleTemplate || "",
-    maxExamples: 3,
-    conditions,
-    thresholds,
-    patterns,
-    fileTypes,
-    extendsRule: fm2.extends ? String(fm2.extends) : void 0,
-    tests,
-    source: "built-in",
-    sourceFilePath: "",
-    version: fm2.version || 1,
-    tags: fm2.tags || [],
-    rawSource: markdown
-  };
-}
-function parseTestFixtures(body) {
-  const block = body.match(/```test\s*\n([\s\S]*?)```/);
-  if (!block) return [];
-  const tests = [];
-  for (const line of block[1].split("\n")) {
-    const trimmed = line.trim();
-    if (!trimmed) continue;
-    const arrowIdx = trimmed.lastIndexOf("->");
-    if (arrowIdx < 0) continue;
-    const jsonPart = trimmed.substring(0, arrowIdx).trim();
-    const expectPart = trimmed.substring(arrowIdx + 2).trim().toLowerCase();
-    if (expectPart !== "triggered" && expectPart !== "clean") continue;
-    try {
-      const strict = jsonPart.replaceAll(/(\w+)\s*:/g, '"$1":').replaceAll("'", '"');
-      const input = JSON.parse(strict);
-      tests.push({ input, expect: expectPart });
-    } catch {
-    }
-  }
-  return tests;
-}
-function fillTemplate(template, vars) {
-  return template.replaceAll(/\{\{(\w+(?:\.\w+)*)\}\}/g, (_match, path15) => {
-    const parts = path15.split(".");
-    let val = vars;
-    for (const p of parts) {
-      if (val && typeof val === "object") val = val[p];
-      else return "";
-    }
-    if (typeof val === "number") {
-      if (Number.isInteger(val)) return String(val);
-      return val.toFixed(1);
-    }
-    if (val == null) return "";
-    if (typeof val === "string") return val;
-    if (typeof val === "boolean") return String(val);
-    if (Array.isArray(val)) return val.join(", ");
-    return JSON.stringify(val);
-  });
-}
-
-// core/log.ts
-var recentEntries = [];
-var MAX_RECENT_ENTRIES = 200;
-function detailToString(detail) {
-  if (detail === void 0 || detail === null) return void 0;
-  if (detail instanceof Error) return detail.message;
-  if (typeof detail === "string") return detail;
-  if (typeof detail === "number" || typeof detail === "boolean" || typeof detail === "bigint") {
-    return `${detail}`;
-  }
-  try {
-    return JSON.stringify(detail);
-  } catch {
-    return Object.prototype.toString.call(detail);
-  }
-}
-function emit(level, scope, message, detail) {
-  const entry = {
-    timestamp: Date.now(),
-    level,
-    scope,
-    message,
-    detail: detailToString(detail)
-  };
-  recentEntries.push(entry);
-  if (recentEntries.length > MAX_RECENT_ENTRIES) recentEntries.shift();
-  const prefix = `[${scope}] ${message}`;
-  const suffix = entry.detail ? `: ${entry.detail}` : "";
-  if (level === "debug") console.debug(prefix + suffix);
-  else if (level === "info") console.info(prefix + suffix);
-  else if (level === "warn") console.warn(prefix + suffix);
-  else console.error(prefix + suffix);
-}
-function debugCore(scope, message, detail) {
-  emit("debug", scope, message, detail);
-}
-function infoCore(scope, message, detail) {
-  emit("info", scope, message, detail);
-}
-function warnCore(scope, message, detail) {
-  emit("warn", scope, message, detail);
-}
-function errorCore(scope, message, detail) {
-  emit("error", scope, message, detail);
-}
-
-// core/rule-engine.ts
-var BUILTIN_RULE_SOURCES = {};
-var PERSONAL_RULE_SOURCES = {};
-var PROJECT_RULE_SOURCES = {};
-var builtinRules = null;
-var personalRules = null;
-var projectRules = null;
-var inMemoryOverrides = [];
-function registerBuiltinRuleSource(id, source) {
-  BUILTIN_RULE_SOURCES[id] = source;
-}
-function registerPersonalRuleSource(id, source, filePath) {
-  PERSONAL_RULE_SOURCES[id] = { source, filePath };
-  personalRules = null;
-}
-function clearLayerRules(layer) {
-  if (layer === "personal") {
-    for (const k of Object.keys(PERSONAL_RULE_SOURCES)) delete PERSONAL_RULE_SOURCES[k];
-    personalRules = null;
-  } else {
-    for (const k of Object.keys(PROJECT_RULE_SOURCES)) delete PROJECT_RULE_SOURCES[k];
-    projectRules = null;
-  }
-}
-function loadBuiltinRules() {
-  if (builtinRules) return builtinRules;
-  builtinRules = [];
-  for (const [id, source] of Object.entries(BUILTIN_RULE_SOURCES)) {
-    const rule = parseRule(source);
-    if (rule) {
-      rule.source = "built-in";
-      rule.sourceFilePath = "";
-      builtinRules.push(rule);
-    } else {
-      warnCore("RuleEngine", `Failed to parse built-in rule: ${id}`);
-    }
-  }
-  return builtinRules;
-}
-function loadPersonalRules() {
-  if (personalRules) return personalRules;
-  personalRules = [];
-  for (const [id, { source, filePath }] of Object.entries(PERSONAL_RULE_SOURCES)) {
-    const rule = parseRule(source);
-    if (rule) {
-      rule.source = "personal";
-      rule.sourceFilePath = filePath;
-      personalRules.push(rule);
-    } else {
-      warnCore("RuleEngine", `Failed to parse personal rule: ${id}`);
-    }
-  }
-  return personalRules;
-}
-function loadProjectRules() {
-  if (projectRules) return projectRules;
-  projectRules = [];
-  for (const [id, { source, filePath }] of Object.entries(PROJECT_RULE_SOURCES)) {
-    const rule = parseRule(source);
-    if (rule) {
-      rule.source = "project";
-      rule.sourceFilePath = filePath;
-      projectRules.push(rule);
-    } else {
-      warnCore("RuleEngine", `Failed to parse project rule: ${id}`);
-    }
-  }
-  return projectRules;
-}
-function getAllRules() {
-  const builtin = loadBuiltinRules();
-  const personal = loadPersonalRules();
-  const project = loadProjectRules();
-  const merged = /* @__PURE__ */ new Map();
-  for (const r of builtin) merged.set(r.id, r);
-  for (const r of personal) merged.set(r.id, r);
-  for (const r of project) merged.set(r.id, r);
-  for (const r of inMemoryOverrides) merged.set(r.id, r);
-  return [...merged.values()];
-}
-
-// core/rule-loader.ts
-import * as fs from "fs";
-import * as path from "path";
-import * as os from "os";
-
-// core/dsl/types.ts
-var TokenType = /* @__PURE__ */ ((TokenType2) => {
-  TokenType2[TokenType2["NUMBER"] = 0] = "NUMBER";
-  TokenType2[TokenType2["STRING"] = 1] = "STRING";
-  TokenType2[TokenType2["BOOLEAN"] = 2] = "BOOLEAN";
-  TokenType2[TokenType2["IDENTIFIER"] = 3] = "IDENTIFIER";
-  TokenType2[TokenType2["LT"] = 4] = "LT";
-  TokenType2[TokenType2["GT"] = 5] = "GT";
-  TokenType2[TokenType2["LTE"] = 6] = "LTE";
-  TokenType2[TokenType2["GTE"] = 7] = "GTE";
-  TokenType2[TokenType2["EQ"] = 8] = "EQ";
-  TokenType2[TokenType2["NEQ"] = 9] = "NEQ";
-  TokenType2[TokenType2["AND"] = 10] = "AND";
-  TokenType2[TokenType2["OR"] = 11] = "OR";
-  TokenType2[TokenType2["NOT"] = 12] = "NOT";
-  TokenType2[TokenType2["PLUS"] = 13] = "PLUS";
-  TokenType2[TokenType2["MINUS"] = 14] = "MINUS";
-  TokenType2[TokenType2["STAR"] = 15] = "STAR";
-  TokenType2[TokenType2["SLASH"] = 16] = "SLASH";
-  TokenType2[TokenType2["LPAREN"] = 17] = "LPAREN";
-  TokenType2[TokenType2["RPAREN"] = 18] = "RPAREN";
-  TokenType2[TokenType2["LBRACKET"] = 19] = "LBRACKET";
-  TokenType2[TokenType2["RBRACKET"] = 20] = "RBRACKET";
-  TokenType2[TokenType2["DOT"] = 21] = "DOT";
-  TokenType2[TokenType2["COMMA"] = 22] = "COMMA";
-  TokenType2[TokenType2["PIPE"] = 23] = "PIPE";
-  TokenType2[TokenType2["COLON"] = 24] = "COLON";
-  TokenType2[TokenType2["EOF"] = 25] = "EOF";
-  return TokenType2;
-})(TokenType || {});
-
-// core/dsl/lexer.ts
-var KEYWORDS = {
-  and: 10 /* AND */,
-  or: 11 /* OR */,
-  not: 12 /* NOT */,
-  true: 2 /* BOOLEAN */,
-  false: 2 /* BOOLEAN */,
-  AND: 10 /* AND */,
-  OR: 11 /* OR */,
-  NOT: 12 /* NOT */,
-  TRUE: 2 /* BOOLEAN */,
-  FALSE: 2 /* BOOLEAN */
-};
-var TWO_CHAR_TOKENS = {
-  "<=": 6 /* LTE */,
-  ">=": 7 /* GTE */,
-  "==": 8 /* EQ */,
-  "!=": 9 /* NEQ */
-};
-var SINGLE_CHAR_TOKENS = {
-  "<": 4 /* LT */,
-  ">": 5 /* GT */,
-  "(": 17 /* LPAREN */,
-  ")": 18 /* RPAREN */,
-  "[": 19 /* LBRACKET */,
-  "]": 20 /* RBRACKET */,
-  ".": 21 /* DOT */,
-  ",": 22 /* COMMA */,
-  "|": 23 /* PIPE */,
-  ":": 24 /* COLON */,
-  "+": 13 /* PLUS */,
-  "*": 15 /* STAR */
-};
-var REGEX_FLAG_RE = /[gimsuy]/;
-var LexerError = class extends Error {
-  constructor(message, pos) {
-    super(`Lexer error at position ${pos}: ${message}`);
-    this.pos = pos;
-  }
-  pos;
-};
-function lex(input) {
-  const tokens = [];
-  let index = 0;
-  while (index < input.length) {
-    index = skipWhitespace(input, index);
-    if (index >= input.length) break;
-    const prevToken = tokens[tokens.length - 1];
-    const token = readTwoCharToken(input, index) ?? readSingleCharToken(input, index) ?? readSlashToken(input, index, prevToken) ?? readMinusToken(input, index, prevToken) ?? readNumberToken(input, index) ?? readQuotedStringToken(input, index) ?? readIdentifierToken(input, index);
-    if (!token) {
-      throw new LexerError(`Unexpected character '${input[index]}'`, index);
-    }
-    tokens.push(token.token);
-    index = token.nextIndex;
-  }
-  tokens.push({ type: 25 /* EOF */, value: "", pos: input.length });
-  return tokens;
-}
-function skipWhitespace(input, start) {
-  let index = start;
-  while (index < input.length && isWhitespace(input[index])) index++;
-  return index;
-}
-function isWhitespace(char) {
-  return char === " " || char === "	" || char === "\r" || char === "\n";
-}
-function createToken(type, value, pos, nextIndex) {
-  return { token: { type, value, pos }, nextIndex };
-}
-function readTwoCharToken(input, index) {
-  const type = TWO_CHAR_TOKENS[input.slice(index, index + 2)];
-  return type === void 0 ? null : createToken(type, input.slice(index, index + 2), index, index + 2);
-}
-function readSingleCharToken(input, index) {
-  const char = input[index];
-  const type = SINGLE_CHAR_TOKENS[char];
-  return type === void 0 ? null : createToken(type, char, index, index + 1);
-}
-function isDivisionContext(token) {
-  return token?.type === 0 /* NUMBER */ || token?.type === 3 /* IDENTIFIER */ || token?.type === 18 /* RPAREN */ || token?.type === 20 /* RBRACKET */;
-}
-function readSlashToken(input, index, prevToken) {
-  if (input[index] !== "/") return null;
-  if (isDivisionContext(prevToken)) {
-    return createToken(16 /* SLASH */, "/", index, index + 1);
-  }
-  return readRegexToken(input, index);
-}
-function isUnaryMinusContext(token) {
-  return token === void 0 || token.type === 17 /* LPAREN */ || token.type === 22 /* COMMA */ || token.type === 4 /* LT */ || token.type === 5 /* GT */ || token.type === 6 /* LTE */ || token.type === 7 /* GTE */ || token.type === 8 /* EQ */ || token.type === 9 /* NEQ */ || token.type === 10 /* AND */ || token.type === 11 /* OR */ || token.type === 12 /* NOT */ || token.type === 13 /* PLUS */ || token.type === 14 /* MINUS */ || token.type === 15 /* STAR */ || token.type === 16 /* SLASH */;
-}
-function readMinusToken(input, index, prevToken) {
-  if (input[index] !== "-") return null;
-  if (isUnaryMinusContext(prevToken) && isDigit(input[index + 1] ?? "")) {
-    return readNumberToken(input, index, true);
-  }
-  return createToken(14 /* MINUS */, "-", index, index + 1);
-}
-function readNumberToken(input, index, allowLeadingMinus = false) {
-  const firstChar = input[index];
-  if (!isDigit(firstChar) && !(allowLeadingMinus && firstChar === "-")) return null;
-  let nextIndex = index + 1;
-  while (nextIndex < input.length && (isDigit(input[nextIndex]) || input[nextIndex] === ".")) {
-    nextIndex++;
-  }
-  return createToken(0 /* NUMBER */, input.slice(index, nextIndex), index, nextIndex);
-}
-function readQuotedStringToken(input, index) {
-  const quote = input[index];
-  if (quote !== '"' && quote !== "'") return null;
-  let nextIndex = index + 1;
-  let value = "";
-  while (nextIndex < input.length && input[nextIndex] !== quote) {
-    if (input[nextIndex] === "\\" && nextIndex + 1 < input.length) nextIndex++;
-    value += input[nextIndex];
-    nextIndex++;
-  }
-  if (nextIndex < input.length) nextIndex++;
-  return createToken(1 /* STRING */, value, index, nextIndex);
-}
-function readRegexToken(input, index) {
-  let nextIndex = index + 1;
-  let pattern = "";
-  while (nextIndex < input.length && input[nextIndex] !== "/") {
-    if (input[nextIndex] === "\\" && nextIndex + 1 < input.length) {
-      pattern += input[nextIndex];
-      nextIndex++;
-    }
-    pattern += input[nextIndex];
-    nextIndex++;
-  }
-  if (nextIndex < input.length) nextIndex++;
-  const flagsStart = nextIndex;
-  while (nextIndex < input.length && REGEX_FLAG_RE.test(input[nextIndex])) nextIndex++;
-  const flags = input.slice(flagsStart, nextIndex);
-  return createToken(1 /* STRING */, `/${pattern}/${flags}`, index, nextIndex);
-}
-function readIdentifierToken(input, index) {
-  if (!isIdentStart(input[index])) return null;
-  let nextIndex = index + 1;
-  while (nextIndex < input.length && isIdentPart(input[nextIndex])) nextIndex++;
-  const value = input.slice(index, nextIndex);
-  return createToken(KEYWORDS[value] ?? 3 /* IDENTIFIER */, value, index, nextIndex);
-}
-function isDigit(c) {
-  return c >= "0" && c <= "9";
-}
-function isIdentStart(c) {
-  return c >= "a" && c <= "z" || c >= "A" && c <= "Z" || c === "_";
-}
-function isIdentPart(c) {
-  return isIdentStart(c) || isDigit(c);
-}
-
-// core/dsl/parser.ts
-var ParseError = class extends Error {
-  constructor(message, pos) {
-    super(`Parse error at position ${pos}: ${message}`);
-    this.pos = pos;
-  }
-  pos;
-};
-var MAX_PARSE_DEPTH = 64;
-function parse3(tokens) {
-  let pos = 0;
-  let depth = 0;
-  function peek() {
-    return tokens[pos];
-  }
-  function advance() {
-    return tokens[pos++];
-  }
-  function expect(type) {
-    const t = peek();
-    if (t.type !== type) {
-      throw new ParseError(`Expected ${TokenType[type]}, got ${TokenType[t.type]} '${t.value}'`, t.pos);
-    }
-    return advance();
-  }
-  function enter() {
-    depth++;
-    if (depth > MAX_PARSE_DEPTH) {
-      throw new ParseError(`Expression too deeply nested (max depth ${MAX_PARSE_DEPTH})`, peek().pos);
-    }
-  }
-  function exit() {
-    depth--;
-  }
-  function parseExpr() {
-    return parseOr();
-  }
-  function parseOr() {
-    enter();
-    try {
-      let left = parseAnd();
-      while (peek().type === 11 /* OR */) {
-        advance();
-        const right = parseAnd();
-        left = { type: "binary", op: "OR", left, right };
-      }
-      return left;
-    } finally {
-      exit();
-    }
-  }
-  function parseAnd() {
-    enter();
-    try {
-      let left = parseNot();
-      while (peek().type === 10 /* AND */) {
-        advance();
-        const right = parseNot();
-        left = { type: "binary", op: "AND", left, right };
-      }
-      return left;
-    } finally {
-      exit();
-    }
-  }
-  function parseNot() {
-    enter();
-    try {
-      if (peek().type === 12 /* NOT */) {
-        advance();
-        const operand = parseNot();
-        return { type: "unary", op: "NOT", operand };
-      }
-      return parseComparison();
-    } finally {
-      exit();
-    }
-  }
-  function parseComparison() {
-    enter();
-    try {
-      const left = parseAddition();
-      const t = peek();
-      if (t.type === 4 /* LT */ || t.type === 5 /* GT */ || t.type === 6 /* LTE */ || t.type === 7 /* GTE */ || t.type === 8 /* EQ */ || t.type === 9 /* NEQ */) {
-        const op = advance().value;
-        const right = parseAddition();
-        return { type: "binary", op, left, right };
-      }
-      return left;
-    } finally {
-      exit();
-    }
-  }
-  function parseAddition() {
-    enter();
-    try {
-      let left = parseMultiplication();
-      while (peek().type === 13 /* PLUS */ || peek().type === 14 /* MINUS */) {
-        const op = advance().value;
-        const right = parseMultiplication();
-        left = { type: "binary", op, left, right };
-      }
-      return left;
-    } finally {
-      exit();
-    }
-  }
-  function parseMultiplication() {
-    enter();
-    try {
-      let left = parsePipe();
-      while (peek().type === 15 /* STAR */ || peek().type === 16 /* SLASH */) {
-        const op = advance().value;
-        const right = parsePipe();
-        left = { type: "binary", op, left, right };
-      }
-      return left;
-    } finally {
-      exit();
-    }
-  }
-  function parsePipe() {
-    enter();
-    try {
-      let left = parsePrimary();
-      while (peek().type === 23 /* PIPE */) {
-        advance();
-        const filterName = expect(3 /* IDENTIFIER */).value;
-        let arg;
-        if (peek().type === 24 /* COLON */) {
-          advance();
-          arg = parsePrimary();
-        }
-        left = { type: "pipe", value: left, filter: filterName, arg };
-      }
-      return left;
-    } finally {
-      exit();
-    }
-  }
-  function parsePrimary() {
-    enter();
-    try {
-      const t = peek();
-      if (t.type === 0 /* NUMBER */) {
-        advance();
-        return { type: "number", value: Number.parseFloat(t.value) };
-      }
-      if (t.type === 1 /* STRING */) {
-        advance();
-        return { type: "string", value: t.value };
-      }
-      if (t.type === 2 /* BOOLEAN */) {
-        advance();
-        return { type: "boolean", value: t.value.toLowerCase() === "true" };
-      }
-      if (t.type === 19 /* LBRACKET */) {
-        advance();
-        const elements = [];
-        if (peek().type !== 20 /* RBRACKET */) {
-          elements.push(parseExpr());
-          while (peek().type === 22 /* COMMA */) {
-            advance();
-            elements.push(parseExpr());
-          }
-        }
-        expect(20 /* RBRACKET */);
-        return { type: "array", elements };
-      }
-      if (t.type === 17 /* LPAREN */) {
-        advance();
-        const inner = parseExpr();
-        expect(18 /* RPAREN */);
-        return inner;
-      }
-      if (t.type === 3 /* IDENTIFIER */) {
-        return parseCallOrField();
-      }
-      throw new ParseError(`Unexpected token '${t.value}'`, t.pos);
-    } finally {
-      exit();
-    }
-  }
-  function parseCallOrField() {
-    const name = advance().value;
-    if (peek().type === 17 /* LPAREN */) {
-      advance();
-      const args = [];
-      if (peek().type !== 18 /* RPAREN */) {
-        args.push(parseExpr());
-        while (peek().type === 22 /* COMMA */) {
-          advance();
-          args.push(parseExpr());
-        }
-      }
-      expect(18 /* RPAREN */);
-      let result = { type: "call", name, args };
-      while (peek().type === 21 /* DOT */) {
-        advance();
-        const field = expect(3 /* IDENTIFIER */).value;
-        result = { type: "field_access", object: result, field };
-      }
-      return result;
-    }
-    let node = { type: "identifier", name };
-    while (peek().type === 21 /* DOT */) {
-      advance();
-      const field = expect(3 /* IDENTIFIER */).value;
-      node = { type: "field_access", object: node, field };
-    }
-    return node;
-  }
-  const ast = parseExpr();
-  if (peek().type !== 25 /* EOF */) {
-    throw new ParseError(`Unexpected trailing token '${peek().value}'`, peek().pos);
-  }
-  return ast;
-}
-
-// core/profanity.ts
-var import_leo_profanity = __toESM(require_src(), 1);
-function stripCode(text) {
-  return text.replaceAll(/```[\s\S]*?```/g, "").replaceAll(/`[^`]+`/g, "");
-}
-function containsProfanity(text) {
-  if (!text) return false;
-  return import_leo_profanity.default.check(stripCode(text));
-}
-function extractProfaneWords(text) {
-  if (!text) return [];
-  const cleaned = stripCode(text);
-  const found = import_leo_profanity.default.badWordsUsed(cleaned);
-  const seen = /* @__PURE__ */ new Set();
-  const out = [];
-  for (const raw of found) {
-    const w = raw.toLowerCase();
-    if (!seen.has(w)) {
-      seen.add(w);
-      out.push(w);
-    }
-  }
-  return out;
-}
-
-// core/dsl/safe-regex.ts
-var MAX_PATTERN_LEN = 1e3;
-var MAX_TEST_INPUT_LEN = 1e5;
-var CACHE_MAX = 256;
-var regexCache = /* @__PURE__ */ new Map();
-var rejectedPatterns = /* @__PURE__ */ new Set();
-function compileSafe(pattern, flags = "") {
-  const key = `${pattern}::${flags}`;
-  const cached3 = regexCache.get(key);
-  if (cached3) return cached3;
-  if (rejectedPatterns.has(key)) return null;
-  if (typeof pattern !== "string" || pattern.length > MAX_PATTERN_LEN) {
-    rejectedPatterns.add(key);
-    warnCore("SafeRegex", `Pattern rejected (length > ${MAX_PATTERN_LEN}): ${pattern.slice(0, 40)}...`);
-    return null;
-  }
-  if (!isLikelySafe(pattern)) {
-    rejectedPatterns.add(key);
-    warnCore("SafeRegex", `Pattern rejected (potential catastrophic backtracking): ${pattern}`);
-    return null;
-  }
-  let re;
-  try {
-    re = new RegExp(pattern, flags);
-  } catch (err) {
-    rejectedPatterns.add(key);
-    warnCore("SafeRegex", `Invalid regex '${pattern}' flags='${flags}': ${err.message}`);
-    return null;
-  }
-  if (regexCache.size >= CACHE_MAX) {
-    const firstKey = regexCache.keys().next().value;
-    if (firstKey !== void 0) regexCache.delete(firstKey);
-  }
-  regexCache.set(key, re);
-  return re;
-}
-function testSafe(re, input) {
-  if (!re) return false;
-  const s = input.length > MAX_TEST_INPUT_LEN ? input.slice(0, MAX_TEST_INPUT_LEN) : input;
-  try {
-    re.lastIndex = 0;
-    return re.test(s);
-  } catch {
-    return false;
-  }
-}
-function skipEscapedChar(pattern, index) {
-  return pattern[index] === "\\" ? index + 1 : index;
-}
-function skipCharacterClass(pattern, index) {
-  let nextIndex = index + 1;
-  while (nextIndex < pattern.length && pattern[nextIndex] !== "]") {
-    if (pattern[nextIndex] === "\\") nextIndex++;
-    nextIndex++;
-  }
-  return nextIndex;
-}
-function hasUnboundedQuantifierAt(pattern, index) {
-  const char = pattern[index];
-  return char === "+" || char === "*" || char === "{" && /^\{\d+,\d*\}/.test(pattern.slice(index));
-}
-function closeGroup(pattern, index, groupStack, starHeight, maxStarHeight) {
-  const group = groupStack.pop();
-  if (!hasUnboundedQuantifierAt(pattern, index + 1)) {
-    return { safe: true, starHeight, maxStarHeight };
-  }
-  const nextStarHeight = starHeight + 1;
-  const nextMaxStarHeight = Math.max(maxStarHeight, nextStarHeight);
-  if (group?.hasInnerUnbounded) return { safe: false, starHeight: nextStarHeight, maxStarHeight: nextMaxStarHeight };
-  const body = pattern.slice(group ? group.start + 1 : 0, index);
-  if (hasOverlappingAlternation(body)) {
-    return { safe: false, starHeight: nextStarHeight, maxStarHeight: nextMaxStarHeight };
-  }
-  if (isNullableBody(body)) {
-    return { safe: false, starHeight: nextStarHeight, maxStarHeight: nextMaxStarHeight };
-  }
-  return { safe: true, starHeight: nextStarHeight, maxStarHeight: nextMaxStarHeight };
-}
-function markInnerUnbounded(groupStack) {
-  const top = groupStack[groupStack.length - 1];
-  if (top) top.hasInnerUnbounded = true;
-}
-function isLikelySafe(pattern) {
-  let starHeight = 0;
-  let maxStarHeight = 0;
-  const groupStack = [];
-  for (let i = 0; i < pattern.length; i++) {
-    const ch = pattern[i];
-    if (ch === "\\") {
-      i = skipEscapedChar(pattern, i);
-      continue;
-    }
-    if (ch === "[") {
-      i = skipCharacterClass(pattern, i);
-      continue;
-    }
-    if (ch === "(") {
-      groupStack.push({ start: i, hasInnerUnbounded: false });
-      continue;
-    }
-    if (ch === ")") {
-      const result = closeGroup(pattern, i, groupStack, starHeight, maxStarHeight);
-      if (!result.safe) return false;
-      starHeight = result.starHeight;
-      maxStarHeight = result.maxStarHeight;
-      continue;
-    }
-    if (hasUnboundedQuantifierAt(pattern, i)) {
-      markInnerUnbounded(groupStack);
-    }
-  }
-  return maxStarHeight <= 2;
-}
-var CLASS_ESCAPES = /* @__PURE__ */ new Set(["w", "W", "d", "D", "s", "S"]);
-function splitTopLevelBranches(body) {
-  const branches = [];
-  let depth = 0;
-  let start = 0;
-  for (let i = 0; i < body.length; i++) {
-    const ch = body[i];
-    if (ch === "\\") {
-      i++;
-      continue;
-    }
-    if (ch === "[") {
-      i = skipCharacterClass(body, i);
-      continue;
-    }
-    if (ch === "(") depth++;
-    else if (ch === ")") depth--;
-    else if (ch === "|" && depth === 0) {
-      branches.push(body.slice(start, i));
-      start = i + 1;
-    }
-  }
-  branches.push(body.slice(start));
-  return branches;
-}
-function hasOverlappingAlternation(body) {
-  const tokens = splitTopLevelBranches(body).map(firstToken);
-  if (tokens.length < 2) return false;
-  for (let i = 0; i < tokens.length; i++) {
-    for (let j = i + 1; j < tokens.length; j++) {
-      if (tokensOverlap(tokens[i], tokens[j])) return true;
-    }
-  }
-  return false;
-}
-function firstToken(branch) {
-  const body = branch.startsWith("^") ? branch.slice(1) : branch;
-  if (body.length === 0) return null;
-  if (body[0] === ".") return { set: true, source: "." };
-  if (body[0] === "[") return { set: true, source: body.slice(0, skipCharacterClass(body, 0) + 1) };
-  if (body[0] === "\\" && body.length > 1 && CLASS_ESCAPES.has(body[1])) {
-    return { set: true, source: body.slice(0, 2) };
-  }
-  const prefix = literalPrefix(body);
-  return prefix ? { set: false, literal: prefix } : null;
-}
-function tokensOverlap(a, b) {
-  if (!a || !b) return false;
-  if (!a.set && !b.set) return a.literal.startsWith(b.literal) || b.literal.startsWith(a.literal);
-  if (a.set && b.set) return true;
-  const set2 = a.set ? a : b;
-  const literal2 = a.set ? b : a;
-  return setMatchesChar(set2.source, literal2.literal[0]);
-}
-function setMatchesChar(source, ch) {
-  try {
-    return new RegExp(`^(?:${source})$`).test(ch);
-  } catch {
-    return true;
-  }
-}
-function literalPrefix(branch) {
-  let out = "";
-  for (let i = 0; i < branch.length; i++) {
-    const ch = branch[i];
-    if (ch === "\\" && i + 1 < branch.length) {
-      out += branch[i + 1];
-      i++;
-      continue;
-    }
-    if ("()[]{}|+*?.^$".includes(ch)) break;
-    out += ch;
-  }
-  return out;
-}
-function isNullableBody(body) {
-  let b = body;
-  if (b.startsWith("?:")) {
-    b = b.slice(2);
-  } else if (b.startsWith("?<") && !b.startsWith("?<=") && !b.startsWith("?<!")) {
-    const close = b.indexOf(">");
-    if (close === -1) return true;
-    b = b.slice(close + 1);
-  } else if (b.startsWith("?")) {
-    return true;
-  }
-  return splitTopLevelBranches(b).some(isNullableBranch);
-}
-function isNullableBranch(branch) {
-  let i = 0;
-  while (i < branch.length) {
-    const ch = branch[i];
-    if (ch === "^" || ch === "$") {
-      i++;
-      continue;
-    }
-    let atomEnd = i;
-    let atomNullable = false;
-    if (ch === "\\") {
-      atomEnd = i + 1;
-    } else if (ch === "[") {
-      atomEnd = skipCharacterClass(branch, i);
-    } else if (ch === "(") {
-      atomEnd = findGroupEnd(branch, i);
-      atomNullable = isNullableBody(branch.slice(i + 1, atomEnd));
-    }
-    let next = atomEnd + 1;
-    const q = branch[next];
-    if (q === "?" || q === "*") {
-      atomNullable = true;
-      next++;
-    } else if (q === "+") {
-      next++;
-    } else if (q === "{") {
-      const m = /^\{(\d+),?\d*\}/.exec(branch.slice(next));
-      if (m) {
-        if (m[1] === "0") atomNullable = true;
-        next += m[0].length;
-      }
-    }
-    if (branch[next] === "?") next++;
-    if (!atomNullable) return false;
-    i = next;
-  }
-  return true;
-}
-function findGroupEnd(s, start) {
-  let depth = 0;
-  for (let i = start; i < s.length; i++) {
-    const ch = s[i];
-    if (ch === "\\") {
-      i++;
-      continue;
-    }
-    if (ch === "[") {
-      i = skipCharacterClass(s, i);
-      continue;
-    }
-    if (ch === "(") depth++;
-    else if (ch === ")") {
-      depth--;
-      if (depth === 0) return i;
-    }
-  }
-  return s.length;
-}
-
-// core/dsl/interpreter.ts
-var InterpreterError = class extends Error {
-  constructor(message) {
-    super(`DSL runtime error: ${message}`);
-  }
-};
-function asStr(v, fallback = "") {
-  if (typeof v === "string") return v;
-  if (typeof v === "number" || typeof v === "boolean") return String(v);
-  return fallback;
-}
-function numOpt(arg, def) {
-  return arg != null ? toNum(arg) : def;
-}
-var MAX_EVAL_STEPS = 5e6;
-var MAX_EVAL_DEPTH = 500;
-var evalSteps = 0;
-var evalDepth = 0;
-function evaluate(node, ctx) {
-  if (evalDepth === 0) evalSteps = 0;
-  if (++evalSteps > MAX_EVAL_STEPS) {
-    throw new InterpreterError(`evaluation budget exceeded (${MAX_EVAL_STEPS} steps)`);
-  }
-  if (evalDepth >= MAX_EVAL_DEPTH) {
-    throw new InterpreterError("expression nesting too deep");
-  }
-  evalDepth++;
-  try {
-    return evaluateNode(node, ctx);
-  } finally {
-    evalDepth--;
-  }
-}
-function evaluateNode(node, ctx) {
-  switch (node.type) {
-    case "number":
-    case "string":
-    case "boolean":
-      return node.value;
-    case "identifier":
-      return resolveIdentifier(node.name, ctx);
-    case "field_access":
-      return evaluateFieldAccess(node, ctx);
-    case "binary":
-      return evaluateBinary(node.op, node.left, node.right, ctx);
-    case "unary":
-      if (node.op === "NOT") return !toBool(evaluate(node.operand, ctx));
-      throw new InterpreterError(`Unknown unary operator: ${node.op}`);
-    case "call":
-      return evaluateCall(node.name, node.args, ctx);
-    case "pipe":
-      return evaluatePipe(node.value, node.filter, node.arg, ctx);
-    case "array":
-      return node.elements.map((el) => evaluate(el, ctx));
-  }
-}
-function evaluateFieldAccess(node, ctx) {
-  const obj = evaluate(node.object, ctx);
-  if (obj == null) return void 0;
-  if (typeof obj === "object") {
-    const field = node.field;
-    if (field === "__proto__" || field === "constructor" || field === "prototype") return void 0;
-    return Object.hasOwn(obj, field) ? obj[field] : void 0;
-  }
-  if (node.field === "length" && (typeof obj === "string" || Array.isArray(obj))) {
-    return obj.length;
-  }
-  return void 0;
-}
-function resolveIdentifier(name, ctx) {
-  return Object.hasOwn(ctx, name) ? ctx[name] : void 0;
-}
-function evaluateBinary(op, left, right, ctx) {
-  if (op === "AND") return toBool(evaluate(left, ctx)) && toBool(evaluate(right, ctx));
-  if (op === "OR") return toBool(evaluate(left, ctx)) || toBool(evaluate(right, ctx));
-  const lv = evaluate(left, ctx);
-  const rv = evaluate(right, ctx);
-  switch (op) {
-    case "<":
-      return toNum(lv) < toNum(rv);
-    case ">":
-      return toNum(lv) > toNum(rv);
-    case "<=":
-      return toNum(lv) <= toNum(rv);
-    case ">=":
-      return toNum(lv) >= toNum(rv);
-    case "==":
-      return looseEquals(lv, rv);
-    case "!=":
-      return !looseEquals(lv, rv);
-    // Arithmetic operators
-    case "+":
-      return toNum(lv) + toNum(rv);
-    case "-":
-      return toNum(lv) - toNum(rv);
-    case "*":
-      return toNum(lv) * toNum(rv);
-    case "/": {
-      const d = toNum(rv);
-      return d === 0 ? 0 : toNum(lv) / d;
-    }
-    default:
-      throw new InterpreterError(`Unknown operator: ${op}`);
-  }
-}
-function evaluateCall(name, argNodes, ctx) {
-  const handler = CALL_DISPATCH[name];
-  if (!handler) throw new InterpreterError(`Unknown function: ${name}`);
-  return handler(argNodes, ctx);
-}
-function evaluatePipe(valueNode, filter, argNode, ctx) {
-  const value = evaluate(valueNode, ctx);
-  const arg = argNode ? evaluate(argNode, ctx) : void 0;
-  switch (filter) {
-    case "truncate": {
-      const s = asStr(value);
-      const n = numOpt(arg, 80);
-      return s.length > n ? s.substring(0, n) + "..." : s;
-    }
-    case "lower":
-      return asStr(value).toLowerCase();
-    case "upper":
-      return asStr(value).toUpperCase();
-    case "trim":
-      return asStr(value).trim();
-    case "round":
-      return Math.round(toNum(value));
-    case "floor":
-      return Math.floor(toNum(value));
-    case "ceil":
-      return Math.ceil(toNum(value));
-    case "abs":
-      return Math.abs(toNum(value));
-    case "pct":
-      return `${(toNum(value) * 100).toFixed(numOpt(arg, 0))}%`;
-    case "fixed":
-      return toNum(value).toFixed(numOpt(arg, 2));
-    case "locale":
-      return toNum(value).toLocaleString();
-    default:
-      throw new InterpreterError(`Unknown pipe filter: ${filter}`);
-  }
-}
-function toNum(v) {
-  if (typeof v === "number") return v;
-  if (typeof v === "boolean") return v ? 1 : 0;
-  if (typeof v === "string") {
-    const n = Number.parseFloat(v);
-    return Number.isNaN(n) ? 0 : n;
-  }
-  if (v == null) return 0;
-  return 0;
-}
-function toBool(v) {
-  if (typeof v === "boolean") return v;
-  if (typeof v === "number") return v !== 0;
-  if (typeof v === "string") return v.length > 0;
-  if (v == null) return false;
-  if (Array.isArray(v)) return v.length > 0;
-  return true;
-}
-function looseEquals(a, b) {
-  if (a === b) return true;
-  if (a == null && b == null) return true;
-  if (typeof a === "number" && typeof b === "string") return a === Number.parseFloat(b);
-  if (typeof a === "string" && typeof b === "number") return Number.parseFloat(a) === b;
-  if (typeof a === "boolean" && typeof b === "number") return (a ? 1 : 0) === b;
-  if (typeof a === "number" && typeof b === "boolean") return a === (b ? 1 : 0);
-  return false;
-}
-var MODEL_TIERS = {
-  "claude-opus-4.7": 7.5,
-  "claude-opus-4.6-fast": 30,
-  "claude-opus-4.6": 3,
-  "claude-opus-4.5": 3,
-  "claude-haiku-4.5": 0.33,
-  "claude-sonnet-4.6": 1,
-  "claude-sonnet-4.5": 1,
-  "claude-sonnet-4": 1,
-  "claude-opus-41": 1,
-  "claude-opus-4": 1,
-  "claude-3.5-sonnet": 1,
-  "claude-3.7-sonnet": 1,
-  "claude-4": 1,
-  "claude-3-opus": 3,
-  "gpt-5.4-mini": 0.33,
-  "gpt-5.4-nano": 0.2,
-  "gpt-5.4": 1,
-  "gpt-5.3-codex": 1,
-  "gpt-5.2-codex": 1,
-  "gpt-5.2": 1,
-  "gpt-5.1-codex-max": 1,
-  "gpt-5.1-codex-mini": 0.33,
-  "gpt-5.1-codex": 1,
-  "gpt-5.1": 1,
-  "gpt-5.5": 3,
-  "gpt-5-mini": 0.33,
-  "o4-mini": 2,
-  "o3-mini": 1,
-  "o3": 3,
-  "o1-mini": 1,
-  "o1-preview": 2,
-  "o1": 2,
-  "gpt-4.1-nano": 0.2,
-  "gpt-4.1-mini": 0.5,
-  "gpt-4.1": 1,
-  "gpt-4-turbo": 1,
-  "gpt-4": 1,
-  "gemini-3.1-pro": 1,
-  "gemini-3-pro": 1,
-  "gemini-3-flash": 0.33,
-  "gemini-2.5-pro": 1,
-  "gemini-2.0-flash": 0.3,
-  "grok-code-fast-1": 0.25
-};
-function modelTierLookup(raw) {
-  const id = raw.replace(/^(openai\/|anthropic\/|google\/)/, "").replace(/-\d{4}-\d{2}-\d{2}$/, "").toLowerCase();
-  for (const [k, v] of Object.entries(MODEL_TIERS)) {
-    if (id.includes(k)) return v;
-  }
-  return 0;
-}
-function parseRegexFlags(pattern) {
-  const m = pattern.match(/^\(\?([gimsuy]+)\)/);
-  if (m) return { pattern: pattern.substring(m[0].length), flags: m[1] };
-  return { pattern, flags: "" };
-}
-var WORK_TYPE_PATTERNS = [
-  [/\b(bug|fix|error|issue|crash|broken|wrong|fail|debug)\b/i, "bug fix"],
-  [/\b(refactor|clean ?up|rename|restructure|reorganize|simplify)\b/i, "refactor"],
-  [/\b(test|spec|coverage|assert|expect|mock|stub)\b/i, "test"],
-  [/\b(doc|readme|comment|jsdoc|typedoc|explain)\b/i, "documentation"],
-  [/\b(deploy|ci|cd|pipeline|docker|kubernetes|helm|terraform|infra)\b/i, "devops"],
-  [/\b(style|css|layout|design|ui|ux|theme|color|font)\b/i, "styling"],
-  [/\b(config|setup|install|init|bootstrap|scaffold)\b/i, "configuration"],
-  [/\b(perf|optim|speed|cache|memory|benchmark)\b/i, "performance"],
-  [/\b(security|auth|permission|encrypt|token|oauth|cors)\b/i, "security"],
-  [/\b(migration?|upgrade|update|version|deprecat)\b/i, "migration"]
-];
-function classifyWorkText(text) {
-  const sample = text.length > 300 ? text.substring(0, 300) : text;
-  for (const [re, type] of WORK_TYPE_PATTERNS) {
-    if (re.test(sample)) return type;
-  }
-  return "feature";
-}
-function resolveField(row, field) {
-  const parts = field.split(".");
-  let current = row;
-  for (const part of parts) {
-    if (current == null) return void 0;
-    if (typeof current === "object" && !Array.isArray(current)) {
-      current = current[part];
-    } else if (Array.isArray(current) && part === "length") {
-      return current.length;
-    } else {
-      return void 0;
-    }
-  }
-  return current;
-}
-function groupTop(arr, fieldName) {
-  const counts = /* @__PURE__ */ new Map();
-  for (const item of arr) {
-    const val = typeof item === "object" && item ? asStr(resolveField(item, fieldName)) : "";
-    counts.set(val, (counts.get(val) || 0) + 1);
-  }
-  let topKey = "", topCount = 0;
-  for (const [k, c] of counts) {
-    if (c > topCount) {
-      topKey = k;
-      topCount = c;
-    }
-  }
-  return { key: topKey, count: topCount, share: arr.length > 0 ? topCount / arr.length : 0 };
-}
-function normalizeModelId(raw) {
-  return raw.replace(/^(openai\/|anthropic\/|google\/)/, "").replace(/-\d{4}-\d{2}-\d{2}$/, "").toLowerCase().trim() || "untracked";
-}
-function detectProfanity(text) {
-  return containsProfanity(text);
-}
-function computeSpeedAcceptPairs(sessions, minLoc, maxGap) {
-  let count = 0;
-  let totalLoc = 0;
-  let totalGap = 0;
-  for (const session of sessions) {
-    const reqs = session.requests;
-    if (!Array.isArray(reqs) || reqs.length < 2) continue;
-    for (let i = 0; i < reqs.length - 1; i++) {
-      const prev = reqs[i];
-      const next = reqs[i + 1];
-      const aiCode = prev.aiCode;
-      if (!Array.isArray(aiCode)) continue;
-      const aiLoc = aiCode.reduce((s, b) => s + toNum(b?.loc), 0);
-      if (aiLoc < minLoc) continue;
-      const prevEnd = toNum(prev.timestamp) + toNum(prev.totalElapsed);
-      const nextStart = toNum(next.timestamp);
-      if (prevEnd <= 0 || nextStart <= 0) continue;
-      const gap = nextStart - prevEnd;
-      if (gap >= 0 && gap <= maxGap) {
-        count++;
-        totalLoc += aiLoc;
-        totalGap += gap;
-      }
-    }
-  }
-  return {
-    count,
-    avgLoc: count > 0 ? Math.round(totalLoc / count) : 0,
-    avgGap: count > 0 ? Math.round(totalGap / count / 1e3) : 0
-  };
-}
-function computeFlowScoreStats(sessions, minTimedReqs, rapidMs) {
-  const dayScores = /* @__PURE__ */ new Map();
-  for (const session of sessions) {
-    const reqs = session.requests;
-    if (!Array.isArray(reqs)) continue;
-    const timed = reqs.filter(
-      (r) => toNum(r.timestamp) > 0 && toNum(r.totalElapsed) > 0
-    );
-    if (timed.length < minTimedReqs) continue;
-    timed.sort((a, b) => toNum(a.timestamp) - toNum(b.timestamp));
-    const gaps = [];
-    for (let i = 1; i < timed.length; i++) {
-      const prevEnd = toNum(timed[i - 1].timestamp) + toNum(timed[i - 1].totalElapsed);
-      const nextStart = toNum(timed[i].timestamp);
-      gaps.push(Math.max(0, nextStart - prevEnd));
-    }
-    if (gaps.length === 0) continue;
-    const sorted = [...gaps].sort((a, b) => a - b);
-    const median2 = sorted[Math.floor(sorted.length / 2)];
-    const rapidCount = gaps.filter((g) => g <= rapidMs).length;
-    const rapidRate = rapidCount / gaps.length;
-    const latencyScore = Math.max(0, 100 - median2 / 1e3);
-    const score = Math.round(rapidRate * 60 + Math.min(latencyScore, 40));
-    const day = new Date(toNum(timed[0].timestamp)).toISOString().substring(0, 10);
-    if (!dayScores.has(day)) dayScores.set(day, []);
-    dayScores.get(day).push(score);
-  }
-  const totalDays = dayScores.size;
-  if (totalDays === 0) return { fragmentedDays: 0, totalDays: 0, avgScore: 100, lowScoreRate: 0 };
-  let fragmentedDays = 0;
-  let totalScore = 0;
-  let scoreCount = 0;
-  for (const scores of dayScores.values()) {
-    const avg = scores.reduce((a, b) => a + b, 0) / scores.length;
-    totalScore += avg;
-    scoreCount++;
-    if (avg < 50) fragmentedDays++;
-  }
-  return {
-    fragmentedDays,
-    totalDays,
-    avgScore: scoreCount > 0 ? Math.round(totalScore / scoreCount) : 100,
-    lowScoreRate: totalDays > 0 ? fragmentedDays / totalDays : 0
-  };
-}
-function computeLangExploration(reqs) {
-  const IGNORE = /* @__PURE__ */ new Set(["text", "plaintext", "unknown", "json", "yaml", "toml", "xml", "csv", "ini", "env", "markdown", "md"]);
-  const weekLangs = /* @__PURE__ */ new Map();
-  for (const r of reqs) {
-    const ts = toNum(r.timestamp);
-    if (ts <= 0) continue;
-    const d = new Date(ts);
-    const week = `${d.getFullYear()}-W${String(Math.ceil((d.getDate() + new Date(d.getFullYear(), d.getMonth(), 1).getDay()) / 7)).padStart(2, "0")}`;
-    if (!weekLangs.has(week)) weekLangs.set(week, /* @__PURE__ */ new Set());
-    const set2 = weekLangs.get(week);
-    for (const field of ["aiCode", "userCode"]) {
-      const blocks = r[field];
-      if (!Array.isArray(blocks)) continue;
-      for (const b of blocks) {
-        const lang = asStr(b?.language).toLowerCase();
-        if (lang && !IGNORE.has(lang)) set2.add(lang);
-      }
-    }
-  }
-  const weeks = [...weekLangs.keys()].sort();
-  if (weeks.length === 0) return { weeksSinceNew: 0, totalLangs: 0, recentNew: 0, totalWeeks: 0 };
-  const seen = /* @__PURE__ */ new Set();
-  let lastNewWeek = 0;
-  for (let i = 0; i < weeks.length; i++) {
-    const langs = weekLangs.get(weeks[i]);
-    let isNew = false;
-    for (const l of langs) {
-      if (!seen.has(l)) {
-        seen.add(l);
-        isNew = true;
-      }
-    }
-    if (isNew) lastNewWeek = i;
-  }
-  const weeksSinceNew = weeks.length - 1 - lastNewWeek;
-  const recentNew = weeksSinceNew === 0 ? 1 : 0;
-  return { weeksSinceNew, totalLangs: seen.size, recentNew, totalWeeks: weeks.length };
-}
-function computeMdRatio(sessions, minLoc, docLangs) {
-  const docSet = new Set(docLangs.map((l) => l.toLowerCase()));
-  const workspace = /* @__PURE__ */ new Map();
-  for (const session of sessions) {
-    const ws = asStr(session.workspaceName) || asStr(session.workspaceId) || "unknown";
-    if (!workspace.has(ws)) workspace.set(ws, { md: 0, code: 0 });
-    const stats = workspace.get(ws);
-    const reqs = session.requests;
-    if (!Array.isArray(reqs)) continue;
-    for (const r of reqs) {
-      const aiCode = r.aiCode;
-      if (!Array.isArray(aiCode)) continue;
-      for (const b of aiCode) {
-        const lang = asStr(b.language).toLowerCase();
-        const loc = toNum(b.loc);
-        if (docSet.has(lang)) stats.md += loc;
-        else stats.code += loc;
-      }
-    }
-  }
-  let lowCount = 0;
-  let totalMd = 0;
-  let totalCode = 0;
-  const workspaces = [];
-  for (const [name, stats] of workspace.entries()) {
-    const total = stats.md + stats.code;
-    totalMd += stats.md;
-    totalCode += stats.code;
-    const ratio = total > 0 ? stats.md / total : 0;
-    const isLow = total >= minLoc && ratio < 0.05;
-    if (isLow) lowCount++;
-    workspaces.push({ name, codeLoc: stats.code, mdLoc: stats.md, ratio, isLow });
-  }
-  workspaces.sort((a, b) => a.isLow === b.isLow ? b.codeLoc - a.codeLoc : a.isLow ? -1 : 1);
-  return {
-    lowCount,
-    totalWorkspaces: workspace.size,
-    overallRatio: totalMd + totalCode > 0 ? totalMd / (totalMd + totalCode) : 0,
-    totalCodeLoc: totalCode,
-    totalMdLoc: totalMd,
-    workspaces
-  };
-}
-var VSCODE_HARNESSES = /* @__PURE__ */ new Set(["VS Code", "VS Code Insiders", "Local Agent", "Local Agent (Insiders)"]);
-function computeDevcontainerStats(sessions, reqs) {
-  const vscodeSessions = sessions.filter((s) => VSCODE_HARNESSES.has(asStr(s.harness)));
-  const sessionIsContained = /* @__PURE__ */ new Map();
-  for (const s of vscodeSessions) {
-    sessionIsContained.set(String(s.sessionId), s.hasDevcontainer === true);
-  }
-  const vscodeReqs = reqs.filter((r) => sessionIsContained.has(asStr(r.sessionId)));
-  let hostedTerminalReqs = 0;
-  let sandboxedTerminalReqs = 0;
-  for (const r of vscodeReqs) {
-    const confs = r.toolConfirmations;
-    if (!Array.isArray(confs) || !confs.some((tc) => tc.isTerminal)) continue;
-    if (sessionIsContained.get(asStr(r.sessionId)) === true) sandboxedTerminalReqs++;
-    else hostedTerminalReqs++;
-  }
-  const totalTerminalReqs = hostedTerminalReqs + sandboxedTerminalReqs;
-  return {
-    terminalReqs: hostedTerminalReqs,
-    vscodeReqs: vscodeReqs.length,
-    sandboxedTerminalReqs,
-    totalTerminalReqs,
-    terminalRate: vscodeReqs.length > 0 ? hostedTerminalReqs / vscodeReqs.length : 0,
-    vscodeSessionCount: vscodeSessions.length
-  };
-}
-function computeContextGaps(reqs) {
-  const gaps = [];
-  const total = reqs.length;
-  const hasSubAgents = reqs.some((r) => {
-    const name = asStr(r.agentName);
-    return name && name !== "copilot" && asStr(r.agentMode) === "agent";
-  });
-  if (!hasSubAgents) gaps.push("No sub-agent usage detected");
-  const hasSkills = reqs.some((r) => {
-    const skills = r.skillsUsed;
-    return Array.isArray(skills) && skills.length > 0;
-  });
-  if (!hasSkills) gaps.push("No skills used in any request");
-  const hasMcp = reqs.some((r) => {
-    const tools = r.toolsUsed;
-    return Array.isArray(tools) && tools.some((t) => String(t).startsWith("mcp_"));
-  });
-  if (!hasMcp) gaps.push("No MCP tool integration");
-  const fileRefCount = reqs.filter((r) => {
-    const refs = r.referencedFiles;
-    return Array.isArray(refs) && refs.length > 0;
-  }).length;
-  if (total > 0 && fileRefCount / total < 0.1) gaps.push("Low file reference rate (< 10%)");
-  const instrCount = reqs.filter((r) => {
-    const instr = r.customInstructions;
-    return Array.isArray(instr) && instr.length > 0;
-  }).length;
-  if (total > 0 && instrCount / total < 0.05) gaps.push("Low custom instructions usage (< 5%)");
-  return { gapCount: gaps.length, gaps, reqCount: total };
-}
-function computeYoloStats(reqs) {
-  let totalConf = 0;
-  let autoApproved = 0;
-  let withConf = 0;
-  for (const r of reqs) {
-    const confs = r.toolConfirmations;
-    if (!Array.isArray(confs) || confs.length === 0) continue;
-    withConf++;
-    for (const tc of confs) {
-      totalConf++;
-      const scope = asStr(tc.autoApproveScope);
-      if (scope === "session" || scope === "always") autoApproved++;
-    }
-  }
-  return {
-    autoApproved,
-    totalConfirmations: totalConf,
-    ratio: totalConf > 0 ? autoApproved / totalConf : 0,
-    withConfirmationsCount: withConf
-  };
-}
-function computeReasoningEffortStats(reqs, premiumLevel) {
-  const premiumSet = premiumLevel === "max" ? /* @__PURE__ */ new Set(["max"]) : /* @__PURE__ */ new Set(["high", "max"]);
-  let premiumCount = 0;
-  let totalKnown = 0;
-  const tierCounts = /* @__PURE__ */ new Map();
-  for (const r of reqs) {
-    const eff = r.reasoningEffort;
-    if (eff === void 0 || eff === null) continue;
-    const tier = asStr(eff).toLowerCase();
-    if (!["max", "high", "medium", "low"].includes(tier)) continue;
-    totalKnown++;
-    tierCounts.set(tier, (tierCounts.get(tier) ?? 0) + 1);
-    if (premiumSet.has(tier)) premiumCount++;
-  }
-  let topTier = "";
-  let topCount = -1;
-  for (const [t, c] of tierCounts.entries()) {
-    if (c > topCount) {
-      topTier = t;
-      topCount = c;
-    }
-  }
-  return {
-    premiumCount,
-    totalKnown,
-    total: reqs.length,
-    ratio: totalKnown > 0 ? premiumCount / totalKnown : 0,
-    topTier
-  };
-}
-function computeInstructionBloatStats(sessions, maxBytes) {
-  const perWorkspace = /* @__PURE__ */ new Map();
-  for (const s of sessions) {
-    const ws = asStr(s.workspaceName) || asStr(s.workspaceId);
-    const bytes = s.customInstructionsBytes;
-    if (typeof bytes !== "number" || !Number.isFinite(bytes)) continue;
-    const prior = perWorkspace.get(ws);
-    if (prior === void 0 || bytes > prior) perWorkspace.set(ws, bytes);
-  }
-  let bloated = 0;
-  let withInstructions = 0;
-  const sizes = [];
-  let topSize = 0;
-  for (const bytes of perWorkspace.values()) {
-    sizes.push(bytes);
-    if (bytes > 0) withInstructions++;
-    if (bytes > maxBytes) bloated++;
-    if (bytes > topSize) topSize = bytes;
-  }
-  sizes.sort((a, b) => a - b);
-  const p95 = sizes.length > 0 ? sizes[Math.min(sizes.length - 1, Math.floor(sizes.length * 0.95))] : 0;
-  return {
-    bloatedSessions: bloated,
-    withInstructionsCount: withInstructions,
-    totalSessions: perWorkspace.size,
-    maxBytes: topSize,
-    p95Bytes: p95
-  };
-}
-function computeExcessFileContextStats(reqs, minFiles) {
-  let outliers = 0;
-  let topFiles = 0;
-  const counts = [];
-  for (const r of reqs) {
-    const refs = r.referencedFiles;
-    const n = Array.isArray(refs) ? refs.length : 0;
-    counts.push(n);
-    if (n > topFiles) topFiles = n;
-    if (n >= minFiles) outliers++;
-  }
-  counts.sort((a, b) => a - b);
-  const p95 = counts.length > 0 ? counts[Math.min(counts.length - 1, Math.floor(counts.length * 0.95))] : 0;
-  return {
-    outlierCount: outliers,
-    totalReqs: reqs.length,
-    ratio: reqs.length > 0 ? outliers / reqs.length : 0,
-    p95Files: p95,
-    maxFiles: topFiles
-  };
-}
-function computeDuplicateGroups(reqs, minKeyLen, minCount) {
-  const map2 = /* @__PURE__ */ new Map();
-  for (const r of reqs) {
-    const msg = asStr(r.messageText);
-    const key = msg.substring(0, 100).toLowerCase().trim();
-    if (key.length >= minKeyLen) map2.set(key, (map2.get(key) || 0) + 1);
-  }
-  const dupes = [...map2.entries()].filter(([, c]) => c >= minCount);
-  const totalDupes = dupes.reduce((s, [, c]) => s + c, 0);
-  dupes.sort((a, b) => b[1] - a[1]);
-  return {
-    totalDupes,
-    distinctCount: dupes.length,
-    topKey: dupes.length > 0 ? dupes[0][0] : "",
-    topCount: dupes.length > 0 ? dupes[0][1] : 0
-  };
-}
-function computeProfanityMatches(reqs) {
-  let count = 0;
-  const flagged = [];
-  for (const r of reqs) {
-    const msg = asStr(r.messageText);
-    const found = extractProfaneWords(msg);
-    if (found.length > 0) {
-      count++;
-      if (flagged.length < 10) flagged.push(...found.slice(0, 3));
-    }
-  }
-  return { count, total: reqs.length, flaggedWords: [...new Set(flagged)] };
-}
-function computeAutoApproveStats(reqs) {
-  let withConf = 0, autoTotal = 0, termAuto = 0;
-  for (const r of reqs) {
-    const confs = r.toolConfirmations;
-    if (!Array.isArray(confs) || confs.length === 0) continue;
-    withConf++;
-    let hasAutoApprove = false, hasTerminalAutoApprove = false;
-    for (const tc of confs) {
-      const scope = asStr(tc.autoApproveScope);
-      if (scope === "session" || scope === "always") {
-        hasAutoApprove = true;
-        if (tc.isTerminal) hasTerminalAutoApprove = true;
-      }
-    }
-    if (hasAutoApprove) autoTotal++;
-    if (hasTerminalAutoApprove) termAuto++;
-  }
-  return { terminalAutoApproved: termAuto, autoApprovedTotal: autoTotal, withConfirmations: withConf };
-}
-function groupTopBySum(arr, groupField, sumField) {
-  const counts = /* @__PURE__ */ new Map();
-  let totalSum = 0;
-  for (const item of arr) {
-    if (typeof item !== "object" || !item) continue;
-    const row = item;
-    const key = asStr(resolveField(row, groupField));
-    const value = toNum(resolveField(row, sumField));
-    counts.set(key, (counts.get(key) || 0) + value);
-    totalSum += value;
-  }
-  let topKey = "", topSum = 0;
-  for (const [k, s] of counts) {
-    if (s > topSum) {
-      topKey = k;
-      topSum = s;
-    }
-  }
-  return { key: topKey, sum: topSum, share: totalSum > 0 ? topSum / totalSum : 0, count: counts.size };
-}
-function computeModelStats(reqs) {
-  const counts = /* @__PURE__ */ new Map();
-  for (const r of reqs) {
-    const m = normalizeModelId(asStr(r.modelId, "untracked"));
-    counts.set(m, (counts.get(m) || 0) + 1);
-  }
-  let topModel = "", topCount = 0;
-  for (const [k, c] of counts) {
-    if (c > topCount) {
-      topModel = k;
-      topCount = c;
-    }
-  }
-  return {
-    topModel,
-    topCount,
-    topShare: reqs.length > 0 ? topCount / reqs.length : 0,
-    modelCount: counts.size,
-    total: reqs.length
-  };
-}
-var CALL_DISPATCH = {
-  "length": (argNodes, ctx) => {
-    {
-      const v = evaluate(argNodes[0], ctx);
-      if (typeof v === "string" || Array.isArray(v)) return v.length;
-      return 0;
-    }
-  },
-  "contains": (argNodes, ctx) => {
-    const args = () => argNodes.map((a) => evaluate(a, ctx));
-    {
-      const [s, sub] = args();
-      return typeof s === "string" && typeof sub === "string" && s.includes(sub);
-    }
-  },
-  "startsWith": (argNodes, ctx) => {
-    const args = () => argNodes.map((a) => evaluate(a, ctx));
-    {
-      const [s, sub] = args();
-      return typeof s === "string" && typeof sub === "string" && s.startsWith(sub);
-    }
-  },
-  "endsWith": (argNodes, ctx) => {
-    const args = () => argNodes.map((a) => evaluate(a, ctx));
-    {
-      const [s, sub] = args();
-      return typeof s === "string" && typeof sub === "string" && s.endsWith(sub);
-    }
-  },
-  "matches": (argNodes, ctx) => {
-    const args = () => argNodes.map((a) => evaluate(a, ctx));
-    {
-      const [s, pattern] = args();
-      if (typeof s !== "string" || typeof pattern !== "string") return false;
-      const m = pattern.match(/^\/(.+)\/([gimsuy]*)$/);
-      if (m) return testSafe(compileSafe(m[1], m[2]), s);
-      const pf = parseRegexFlags(pattern);
-      return testSafe(compileSafe(pf.pattern, pf.flags), s);
-    }
-  },
-  "lower": (argNodes, ctx) => {
-    {
-      const v = evaluate(argNodes[0], ctx);
-      return typeof v === "string" ? v.toLowerCase() : "";
-    }
-  },
-  "upper": (argNodes, ctx) => {
-    {
-      const v = evaluate(argNodes[0], ctx);
-      return typeof v === "string" ? v.toUpperCase() : "";
-    }
-  },
-  "trim": (argNodes, ctx) => {
-    {
-      const v = evaluate(argNodes[0], ctx);
-      return typeof v === "string" ? v.trim() : "";
-    }
-  },
-  "substr": (argNodes, ctx) => {
-    const args = () => argNodes.map((a) => evaluate(a, ctx));
-    {
-      const [s, start, len] = args();
-      return typeof s === "string" ? s.substring(toNum(start), len != null ? toNum(start) + toNum(len) : void 0) : "";
-    }
-  },
-  "split": (argNodes, ctx) => {
-    const args = () => argNodes.map((a) => evaluate(a, ctx));
-    {
-      const [s, sep3] = args();
-      return typeof s === "string" ? s.split(asStr(sep3)) : [];
-    }
-  },
-  "join": (argNodes, ctx) => {
-    const args = () => argNodes.map((a) => evaluate(a, ctx));
-    {
-      const [arr, sep3] = args();
-      return Array.isArray(arr) ? arr.join(asStr(sep3, ",")) : "";
-    }
-  },
-  "truncate": (argNodes, ctx) => {
-    const args = () => argNodes.map((a) => evaluate(a, ctx));
-    {
-      const [s, n] = args();
-      if (typeof s !== "string") return "";
-      const max = toNum(n);
-      return s.length > max ? s.substring(0, max) + "..." : s;
-    }
-  },
-  "abs": (argNodes, ctx) => {
-    return Math.abs(toNum(evaluate(argNodes[0], ctx)));
-  },
-  "floor": (argNodes, ctx) => {
-    return Math.floor(toNum(evaluate(argNodes[0], ctx)));
-  },
-  "ceil": (argNodes, ctx) => {
-    return Math.ceil(toNum(evaluate(argNodes[0], ctx)));
-  },
-  "round": (argNodes, ctx) => {
-    return Math.round(toNum(evaluate(argNodes[0], ctx)));
-  },
-  "min": (argNodes, ctx) => {
-    const args = () => argNodes.map((a) => evaluate(a, ctx));
-    return Math.min(...args().map(toNum));
-  },
-  "max": (argNodes, ctx) => {
-    const args = () => argNodes.map((a) => evaluate(a, ctx));
-    return Math.max(...args().map(toNum));
-  },
-  "hour": (argNodes, ctx) => {
-    {
-      const ts = toNum(evaluate(argNodes[0], ctx));
-      return ts > 0 ? new Date(ts).getHours() : -1;
-    }
-  },
-  "dayOfWeek": (argNodes, ctx) => {
-    {
-      const ts = toNum(evaluate(argNodes[0], ctx));
-      return ts > 0 ? new Date(ts).getDay() : -1;
-    }
-  },
-  "dayOfMonth": (argNodes, ctx) => {
-    {
-      const ts = toNum(evaluate(argNodes[0], ctx));
-      return ts > 0 ? new Date(ts).getDate() : -1;
-    }
-  },
-  "month": (argNodes, ctx) => {
-    {
-      const ts = toNum(evaluate(argNodes[0], ctx));
-      return ts > 0 ? new Date(ts).getMonth() : -1;
-    }
-  },
-  "year": (argNodes, ctx) => {
-    {
-      const ts = toNum(evaluate(argNodes[0], ctx));
-      return ts > 0 ? new Date(ts).getFullYear() : -1;
-    }
-  },
-  "includes": (argNodes, ctx) => {
-    const args = () => argNodes.map((a) => evaluate(a, ctx));
-    {
-      const [arr, val] = args();
-      return Array.isArray(arr) && arr.includes(val);
-    }
-  },
-  "some": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr)) return false;
-      const fieldName = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
-      return arr.some((item) => {
-        if (typeof item === "object" && item) return !!item[fieldName];
-        return false;
-      });
-    }
-  },
-  "every": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr)) return false;
-      const fieldName = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
-      return arr.every((item) => {
-        if (typeof item === "object" && item) return !!item[fieldName];
-        return false;
-      });
-    }
-  },
-  "count": (argNodes, ctx) => {
-    {
-      const v = evaluate(argNodes[0], ctx);
-      return Array.isArray(v) ? v.length : 0;
-    }
-  },
-  "sum": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr)) return 0;
-      if (argNodes.length > 1) {
-        const field = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
-        return arr.reduce((s, item) => s + toNum(typeof item === "object" && item ? item[field] : 0), 0);
-      }
-      return arr.reduce((s, item) => s + toNum(item), 0);
-    }
-  },
-  "avg": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr) || arr.length === 0) return 0;
-      if (argNodes.length > 1) {
-        const field = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
-        const total = arr.reduce((s, item) => s + toNum(typeof item === "object" && item ? item[field] : 0), 0);
-        return total / arr.length;
-      }
-      return arr.reduce((s, item) => s + toNum(item), 0) / arr.length;
-    }
-  },
-  "unique": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr)) return 0;
-      if (argNodes.length > 1) {
-        const field = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
-        return new Set(arr.map((item) => typeof item === "object" && item ? item[field] : item)).size;
-      }
-      return new Set(arr).size;
-    }
-  },
-  "keys": (argNodes, ctx) => {
-    {
-      const v = evaluate(argNodes[0], ctx);
-      return typeof v === "object" && v && !Array.isArray(v) ? Object.keys(v) : [];
-    }
-  },
-  "values": (argNodes, ctx) => {
-    {
-      const v = evaluate(argNodes[0], ctx);
-      return typeof v === "object" && v && !Array.isArray(v) ? Object.values(v) : [];
-    }
-  },
-  "has": (argNodes, ctx) => {
-    const args = () => argNodes.map((a) => evaluate(a, ctx));
-    {
-      const [obj, key] = args();
-      return typeof obj === "object" && obj && !Array.isArray(obj) && asStr(key) in obj;
-    }
-  },
-  "coalesce": (argNodes, ctx) => {
-    {
-      for (const arg of argNodes) {
-        const v = evaluate(arg, ctx);
-        if (v != null) return v;
-      }
-      return null;
-    }
-  },
-  "iif": (argNodes, ctx) => {
-    {
-      const cond = toBool(evaluate(argNodes[0], ctx));
-      return cond ? evaluate(argNodes[1], ctx) : argNodes[2] ? evaluate(argNodes[2], ctx) : null;
-    }
-  },
-  "str": (argNodes, ctx) => {
-    {
-      const v = evaluate(argNodes[0], ctx);
-      return asStr(v);
-    }
-  },
-  "num": (argNodes, ctx) => {
-    {
-      const v = evaluate(argNodes[0], ctx);
-      return toNum(v);
-    }
-  },
-  "matchesAny": (argNodes, ctx) => {
-    const args = () => argNodes.map((a) => evaluate(a, ctx));
-    {
-      const [text, patterns] = args();
-      if (typeof text !== "string" || !Array.isArray(patterns)) return false;
-      return patterns.some((p) => {
-        const pf = parseRegexFlags(asStr(p));
-        return testSafe(compileSafe(pf.pattern, pf.flags), text);
-      });
-    }
-  },
-  "capsLetterRatio": (argNodes, ctx) => {
-    {
-      const text = asStr(evaluate(argNodes[0], ctx));
-      let letters = 0, upper = 0;
-      for (let i = 0, len = Math.min(text.length, 2e3); i < len; i++) {
-        const c = text.charCodeAt(i);
-        if (c >= 65 && c <= 90) {
-          letters++;
-          upper++;
-        } else if (c >= 97 && c <= 122) {
-          letters++;
-        }
-      }
-      return letters > 0 ? upper / letters : 0;
-    }
-  },
-  "capsWordRatio": (argNodes, ctx) => {
-    {
-      const text = asStr(evaluate(argNodes[0], ctx));
-      const minLen = argNodes.length > 1 ? toNum(evaluate(argNodes[1], ctx)) : 3;
-      let wordLen = 0, wordCount = 0, capsWordCount = 0;
-      let allUpper = true, hasLetter = false;
-      const scanLen = Math.min(text.length, 2e3);
-      for (let i = 0; i <= scanLen; i++) {
-        const c = i < scanLen ? text.charCodeAt(i) : 32;
-        if (c === 32 || c === 9 || c === 10 || c === 13) {
-          if (wordLen >= minLen) {
-            wordCount++;
-            if (allUpper && hasLetter) capsWordCount++;
-          }
-          wordLen = 0;
-          allUpper = true;
-          hasLetter = false;
-        } else {
-          wordLen++;
-          if (c >= 65 && c <= 90) hasLetter = true;
-          else if (c >= 97 && c <= 122) allUpper = false;
-        }
-      }
-      return wordCount > 0 ? capsWordCount / wordCount : 0;
-    }
-  },
-  "sumLoc": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr)) return 0;
-      return arr.reduce((s, b) => s + toNum(b?.loc), 0);
-    }
-  },
-  "sumLocFor": (argNodes, ctx) => {
-    const args = () => argNodes.map((a) => evaluate(a, ctx));
-    {
-      const [arr, langs] = args();
-      if (!Array.isArray(arr) || !Array.isArray(langs)) return 0;
-      const langSet = new Set(langs.map((l) => asStr(l).toLowerCase()));
-      return arr.filter((b) => langSet.has(asStr(b.language).toLowerCase())).reduce((s, b) => s + toNum(b.loc), 0);
-    }
-  },
-  "modelTier": (argNodes, ctx) => {
-    {
-      const id = asStr(evaluate(argNodes[0], ctx));
-      return modelTierLookup(id);
-    }
-  },
-  "classifyWork": (argNodes, ctx) => {
-    {
-      const text = asStr(evaluate(argNodes[0], ctx));
-      return classifyWorkText(text);
-    }
-  },
-  "first": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      return Array.isArray(arr) && arr.length > 0 ? arr[0] : null;
-    }
-  },
-  "at": (argNodes, ctx) => {
-    const args = () => argNodes.map((a) => evaluate(a, ctx));
-    {
-      const [arr, idx] = args();
-      return Array.isArray(arr) ? arr[toNum(idx)] ?? null : null;
-    }
-  },
-  "substring": (argNodes, ctx) => {
-    const args = () => argNodes.map((a) => evaluate(a, ctx));
-    {
-      const [s, start, end] = args();
-      return typeof s === "string" ? s.substring(toNum(start), end != null ? toNum(end) : void 0) : "";
-    }
-  },
-  "lineCount": (argNodes, ctx) => {
-    {
-      const s = asStr(evaluate(argNodes[0], ctx));
-      return s.split("\n").filter((l) => l.trim().length > 0).length;
-    }
-  },
-  "isStructured": (argNodes, ctx) => {
-    {
-      const raw = evaluate(argNodes[0], ctx);
-      const s = typeof raw === "object" && raw && !Array.isArray(raw) ? asStr(raw.messageText) : asStr(raw);
-      return /^[-*]\s/m.test(s) || // bullets
-      /^\d+[.)]\s/m.test(s) || // numbered lists
-      /^#+\s/m.test(s) || // markdown headings
-      /\b(requirements?|spec|acceptance criteria|user stor(y|ies)|given|when|then|should|must)\b/i.test(s) || s.split("\n").filter((l) => l.trim().length > 0).length >= 4;
-    }
-  },
-  "hasProfanity": (argNodes, ctx) => {
-    {
-      const raw = asStr(evaluate(argNodes[0], ctx));
-      return detectProfanity(raw);
-    }
-  },
-  "normalizeModel": (argNodes, ctx) => {
-    {
-      const raw = asStr(evaluate(argNodes[0], ctx));
-      return normalizeModelId(raw);
-    }
-  },
-  "anyMatch": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      const pattern = asStr(evaluate(argNodes[1], ctx));
-      if (!Array.isArray(arr)) return 0;
-      const pf = parseRegexFlags(pattern);
-      const re = compileSafe(pf.pattern, pf.flags);
-      if (!re) return 0;
-      return arr.some((item) => testSafe(re, asStr(item))) ? 1 : 0;
-    }
-  },
-  "flatSumField": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr)) return 0;
-      const arrayField = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
-      const sumFieldName = argNodes[2]?.type === "identifier" ? argNodes[2].name : asStr(evaluate(argNodes[2], ctx));
-      let total = 0;
-      for (const item of arr) {
-        const sub = resolveField(item, arrayField);
-        if (Array.isArray(sub)) {
-          for (const elem of sub) {
-            total += toNum(resolveField(elem, sumFieldName));
-          }
-        }
-      }
-      return total;
-    }
-  },
-  "slice": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr)) return [];
-      const start = toNum(evaluate(argNodes[1], ctx));
-      const end = argNodes.length > 2 ? toNum(evaluate(argNodes[2], ctx)) : void 0;
-      return arr.slice(start, end);
-    }
-  },
-  "anyWhere": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr)) return 0;
-      const fieldName = asStr(evaluate(argNodes[1], ctx));
-      const op = argNodes.length >= 4 ? asStr(evaluate(argNodes[2], ctx)) : "==";
-      const value = argNodes.length >= 4 ? evaluate(argNodes[3], ctx) : evaluate(argNodes[2], ctx);
-      return arr.some((item) => {
-        const row = typeof item === "object" && item ? item : { ".": item };
-        const fv = fieldName === "." ? item : resolveField(row, fieldName);
-        switch (op) {
-          case "==":
-            return looseEquals(fv, value);
-          case "!=":
-            return !looseEquals(fv, value);
-          case ">":
-            return toNum(fv) > toNum(value);
-          case ">=":
-            return toNum(fv) >= toNum(value);
-          case "<":
-            return toNum(fv) < toNum(value);
-          case "<=":
-            return toNum(fv) <= toNum(value);
-          case "matches": {
-            const pf = parseRegexFlags(asStr(value));
-            return testSafe(compileSafe(pf.pattern, pf.flags), asStr(fv));
-          }
-          default:
-            return looseEquals(fv, value);
-        }
-      }) ? 1 : 0;
-    }
-  },
-  "sumAiLoc": (argNodes, ctx) => {
-    {
-      const reqs = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(reqs)) return 0;
-      let total = 0;
-      for (const r of reqs) {
-        const blocks = r?.aiCode;
-        if (Array.isArray(blocks)) {
-          for (const b of blocks) total += toNum(b?.loc);
-        }
-      }
-      return total;
-    }
-  },
-  "workTypeCount": (argNodes, ctx) => {
-    {
-      const reqs = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(reqs)) return 0;
-      const types = /* @__PURE__ */ new Set();
-      for (const r of reqs) {
-        const msg = asStr(r?.messageText);
-        const wt = r?.workType;
-        types.add(typeof wt === "string" && wt ? wt : classifyWorkText(msg));
-      }
-      return types.size;
-    }
-  },
-  "hasReviewFollowup": (argNodes, ctx) => {
-    {
-      const reqs = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(reqs) || reqs.length < 2) return false;
-      const REVIEW_RE2 = /\b(change|fix|modify|update|refactor|wrong|instead|actually|revert|redo|try again)\b/i;
-      for (let i = 1; i < reqs.length; i++) {
-        const r = reqs[i];
-        const msg = asStr(r?.messageText);
-        const edits = r?.editedFiles;
-        if (REVIEW_RE2.test(msg) || Array.isArray(edits) && edits.length > 0) return true;
-      }
-      return false;
-    }
-  },
-  "groupTopKey": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr) || arr.length === 0) return "";
-      const fieldName = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
-      return groupTop(arr, fieldName).key;
-    }
-  },
-  "groupTopCount": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr) || arr.length === 0) return 0;
-      const fieldName = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
-      return groupTop(arr, fieldName).count;
-    }
-  },
-  "groupTopShare": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr) || arr.length === 0) return 0;
-      const fieldName = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
-      return groupTop(arr, fieldName).share;
-    }
-  },
-  "countWhere": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr)) return 0;
-      const fieldName = asStr(evaluate(argNodes[1], ctx));
-      const op = asStr(evaluate(argNodes[2], ctx));
-      const value = evaluate(argNodes[3], ctx);
-      return arr.filter((item) => {
-        const fv = resolveField(item, fieldName);
-        switch (op) {
-          case ">":
-            return toNum(fv) > toNum(value);
-          case ">=":
-            return toNum(fv) >= toNum(value);
-          case "<":
-            return toNum(fv) < toNum(value);
-          case "<=":
-            return toNum(fv) <= toNum(value);
-          case "==":
-            return looseEquals(fv, value);
-          case "!=":
-            return !looseEquals(fv, value);
-          case "matches": {
-            const pf = parseRegexFlags(asStr(value));
-            return testSafe(compileSafe(pf.pattern, pf.flags), asStr(fv));
-          }
-          default:
-            return toBool(fv);
-        }
-      }).length;
-    }
-  },
-  "sumField": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr)) return 0;
-      const fieldName = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
-      return arr.reduce((s, item) => s + toNum(resolveField(item, fieldName)), 0);
-    }
-  },
-  "avgField": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr) || arr.length === 0) return 0;
-      const fieldName = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
-      const total = arr.reduce((s, item) => s + toNum(resolveField(item, fieldName)), 0);
-      return total / arr.length;
-    }
-  },
-  "flatCount": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr)) return 0;
-      const fieldName = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
-      return arr.reduce((s, item) => {
-        const sub = resolveField(item, fieldName);
-        return s + (Array.isArray(sub) ? sub.length : 0);
-      }, 0);
-    }
-  },
-  "flatUnique": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr)) return 0;
-      const fieldName = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
-      const seen = /* @__PURE__ */ new Set();
-      for (const item of arr) {
-        const sub = resolveField(item, fieldName);
-        if (Array.isArray(sub)) {
-          for (const v of sub) {
-            if (v !== null && v !== void 0) seen.add(asStr(v));
-          }
-        }
-      }
-      return seen.size;
-    }
-  },
-  "flatSomeWhere": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr)) return 0;
-      const fieldName = argNodes[1]?.type === "identifier" ? argNodes[1].name : asStr(evaluate(argNodes[1], ctx));
-      const subField = asStr(evaluate(argNodes[2], ctx));
-      const target = evaluate(argNodes[3], ctx);
-      const op = argNodes.length >= 5 ? asStr(evaluate(argNodes[4], ctx)) : "==";
-      const checkElem = (elem) => {
-        const fv = subField === "." ? elem : resolveField(elem, subField);
-        switch (op) {
-          case "==":
-            return looseEquals(fv, target);
-          case "!=":
-            return !looseEquals(fv, target);
-          case "startsWith":
-            return asStr(fv).startsWith(asStr(target));
-          case "contains":
-            return asStr(fv).includes(asStr(target));
-          case "matches": {
-            const pf = parseRegexFlags(asStr(target));
-            return testSafe(compileSafe(pf.pattern, pf.flags), asStr(fv));
-          }
-          default:
-            return looseEquals(fv, target);
-        }
-      };
-      return arr.some((item) => {
-        const sub = resolveField(item, fieldName);
-        if (!Array.isArray(sub)) return false;
-        return sub.some(checkElem);
-      }) ? 1 : 0;
-    }
-  },
-  "adjacentPairCount": (argNodes, ctx) => {
-    {
-      const sessions = evaluate(argNodes[0], ctx);
-      const minLoc = toNum(evaluate(argNodes[1], ctx));
-      const maxGap = toNum(evaluate(argNodes[2], ctx));
-      if (!Array.isArray(sessions)) return { count: 0, avgLoc: 0, avgGap: 0 };
-      return computeSpeedAcceptPairs(sessions, minLoc, maxGap);
-    }
-  },
-  "flowScoreStats": (argNodes, ctx) => {
-    {
-      const sessions = evaluate(argNodes[0], ctx);
-      const minTimed = argNodes.length > 1 ? toNum(evaluate(argNodes[1], ctx)) : 3;
-      const rapidMs = argNodes.length > 2 ? toNum(evaluate(argNodes[2], ctx)) : 3e4;
-      if (!Array.isArray(sessions)) return { fragmentedDays: 0, totalDays: 0, avgScore: 100 };
-      return computeFlowScoreStats(sessions, minTimed, rapidMs);
-    }
-  },
-  "langExplorationWeeks": (argNodes, ctx) => {
-    {
-      const reqs = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(reqs)) return { weeksSinceNew: 0, totalLangs: 0, recentNew: 0 };
-      return computeLangExploration(reqs);
-    }
-  },
-  "mdRatioByWorkspace": (argNodes, ctx) => {
-    {
-      const sessions = evaluate(argNodes[0], ctx);
-      const minLoc = argNodes.length > 1 ? toNum(evaluate(argNodes[1], ctx)) : 100;
-      const docLangs = argNodes.length > 2 ? evaluate(argNodes[2], ctx) : ["markdown", "md"];
-      if (!Array.isArray(sessions)) return { lowCount: 0, totalWorkspaces: 0, overallRatio: 0 };
-      return computeMdRatio(
-        sessions,
-        minLoc,
-        Array.isArray(docLangs) ? docLangs.map(String) : ["markdown", "md"]
-      );
-    }
-  },
-  "devcontainerStats": (argNodes, ctx) => {
-    {
-      const sessions = evaluate(argNodes[0], ctx);
-      const reqs = evaluate(argNodes[1], ctx);
-      if (!Array.isArray(sessions) || !Array.isArray(reqs)) return { terminalReqs: 0, vscodeReqs: 0, sandboxedTerminalReqs: 0, totalTerminalReqs: 0, terminalRate: 0 };
-      return computeDevcontainerStats(sessions, reqs);
-    }
-  },
-  "contextGapCount": (argNodes, ctx) => {
-    {
-      const reqs = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(reqs)) return { gapCount: 0, gaps: [], reqCount: 0 };
-      return computeContextGaps(reqs);
-    }
-  },
-  "yoloStats": (argNodes, ctx) => {
-    {
-      const reqs = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(reqs)) return { autoApproved: 0, totalConfirmations: 0, ratio: 0 };
-      return computeYoloStats(reqs);
-    }
-  },
-  "reasoningEffortStats": (argNodes, ctx) => {
-    {
-      const reqs = evaluate(argNodes[0], ctx);
-      const premiumLevel = argNodes.length > 1 ? asStr(evaluate(argNodes[1], ctx), "high").toLowerCase() : "high";
-      if (!Array.isArray(reqs)) return { premiumCount: 0, totalKnown: 0, total: 0, ratio: 0, topTier: "" };
-      return computeReasoningEffortStats(reqs, premiumLevel);
-    }
-  },
-  "instructionBloatStats": (argNodes, ctx) => {
-    {
-      const sessions = evaluate(argNodes[0], ctx);
-      const maxBytes = argNodes.length > 1 ? toNum(evaluate(argNodes[1], ctx)) : 4e3;
-      if (!Array.isArray(sessions)) return { bloatedSessions: 0, withInstructionsCount: 0, totalSessions: 0, maxBytes: 0, p95Bytes: 0 };
-      return computeInstructionBloatStats(sessions, maxBytes);
-    }
-  },
-  "excessFileContextStats": (argNodes, ctx) => {
-    {
-      const reqs = evaluate(argNodes[0], ctx);
-      const minFiles = argNodes.length > 1 ? toNum(evaluate(argNodes[1], ctx)) : 30;
-      if (!Array.isArray(reqs)) return { outlierCount: 0, totalReqs: 0, ratio: 0, p95Files: 0, maxFiles: 0 };
-      return computeExcessFileContextStats(reqs, minFiles);
-    }
-  },
-  "hasSkillByPattern": (argNodes, ctx) => {
-    {
-      const reqs = evaluate(argNodes[0], ctx);
-      const pattern = asStr(evaluate(argNodes[1], ctx));
-      if (!Array.isArray(reqs) || !pattern) return 0;
-      const pf = parseRegexFlags(pattern);
-      const re = compileSafe(pf.pattern, pf.flags);
-      if (!re) return 0;
-      for (const r of reqs) {
-        const skills = r.skillsUsed;
-        if (Array.isArray(skills)) {
-          for (const s of skills) {
-            if (testSafe(re, asStr(s))) return 1;
-          }
-        }
-      }
-      return 0;
-    }
-  },
-  "duplicateGroups": (argNodes, ctx) => {
-    {
-      const reqs = evaluate(argNodes[0], ctx);
-      const minKeyLen = argNodes.length > 1 ? toNum(evaluate(argNodes[1], ctx)) : 10;
-      const minCount = argNodes.length > 2 ? toNum(evaluate(argNodes[2], ctx)) : 3;
-      if (!Array.isArray(reqs)) return { totalDupes: 0, distinctCount: 0, topKey: "", topCount: 0 };
-      return computeDuplicateGroups(reqs, minKeyLen, minCount);
-    }
-  },
-  "profanityMatches": (argNodes, ctx) => {
-    {
-      const reqs = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(reqs)) return { count: 0, total: 0, flaggedWords: [] };
-      return computeProfanityMatches(reqs);
-    }
-  },
-  "hasConstraint": (argNodes, ctx) => {
-    {
-      const text = asStr(evaluate(argNodes[0], ctx));
-      const sample = text.length > 500 ? text.substring(0, 500) : text;
-      return /\b(do not|don't|dont|must not|mustn't|never|without|avoid|only|strictly|limit to|at most|at least|no more than|require|restrict|exclude|ensure|must|shall|should not|shouldn't)\b/i.test(sample);
-    }
-  },
-  "someWhere": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr)) return false;
-      const fieldName = asStr(evaluate(argNodes[1], ctx));
-      const op = argNodes.length >= 4 ? asStr(evaluate(argNodes[2], ctx)) : "==";
-      const value = argNodes.length >= 4 ? evaluate(argNodes[3], ctx) : evaluate(argNodes[2], ctx);
-      return arr.some((item) => {
-        if (typeof item !== "object" || !item) return false;
-        const fv = resolveField(item, fieldName);
-        switch (op) {
-          case "==":
-            return looseEquals(fv, value);
-          case "!=":
-            return !looseEquals(fv, value);
-          case ">":
-            return toNum(fv) > toNum(value);
-          case ">=":
-            return toNum(fv) >= toNum(value);
-          case "<":
-            return toNum(fv) < toNum(value);
-          case "<=":
-            return toNum(fv) <= toNum(value);
-          case "matches": {
-            const pf = parseRegexFlags(asStr(value));
-            return testSafe(compileSafe(pf.pattern, pf.flags), asStr(fv));
-          }
-          default:
-            return looseEquals(fv, value);
-        }
-      }) ? 1 : 0;
-    }
-  },
-  "isSpecDriven": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr) || arr.length === 0) return 0;
-      const first = arr[0];
-      const refs = first.referencedFiles;
-      if (Array.isArray(refs) && refs.some((f) => /\.(md|txt|spec|prd|design|plan|rfc|adoc)$/i.test(asStr(f)))) return 1;
-      const msg = asStr(first.messageText);
-      if (/\b(spec|requirements?|acceptance criteria|design doc|PRD|RFC|plan file|constraint|must|should|ensure)\b/i.test(msg)) return 1;
-      if (/^[-*]\s/m.test(msg) && msg.split("\n").filter((l) => l.trim()).length >= 3) return 1;
-      if (/^\d+[.)]\s/m.test(msg) && msg.split("\n").filter((l) => l.trim()).length >= 3) return 1;
-      if (/^#+\s/m.test(msg)) return 1;
-      const mode = asStr(first.agentMode);
-      const slash = asStr(first.slashCommand);
-      if (mode.includes("plan") || slash === "plan") return 1;
-      return 0;
-    }
-  },
-  "hasPlanUsage": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr)) return 0;
-      return arr.some((r) => {
-        const mode = asStr(r.agentMode);
-        const slash = asStr(r.slashCommand);
-        if (mode.includes("plan") || slash === "plan") return true;
-        const msg = asStr(r.messageText).toLowerCase();
-        return msg.startsWith("plan") && toNum(r.messageLength) > 15;
-      }) ? 1 : 0;
-    }
-  },
-  "autoApproveStats": (argNodes, ctx) => {
-    {
-      const reqs = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(reqs)) return { terminalAutoApproved: 0, autoApprovedTotal: 0, withConfirmations: 0 };
-      return computeAutoApproveStats(reqs);
-    }
-  },
-  "groupTopBySum": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr) || arr.length === 0) return { key: "", sum: 0, share: 0 };
-      const groupField = asStr(evaluate(argNodes[1], ctx));
-      const sumField = asStr(evaluate(argNodes[2], ctx));
-      return groupTopBySum(arr, groupField, sumField);
-    }
-  },
-  "uniqueCount": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr)) return 0;
-      const fieldName = asStr(evaluate(argNodes[1], ctx));
-      const vals = new Set(arr.map(
-        (item) => typeof item === "object" && item ? asStr(resolveField(item, fieldName)) : ""
-      ));
-      return vals.size;
-    }
-  },
-  "modelStats": (argNodes, ctx) => {
-    {
-      const reqs = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(reqs)) return { topModel: "", topCount: 0, topShare: 0, modelCount: 0, total: 0 };
-      return computeModelStats(reqs);
-    }
-  },
-  "hasPlanning": (argNodes, ctx) => {
-    {
-      const arr = evaluate(argNodes[0], ctx);
-      if (!Array.isArray(arr)) return 0;
-      return arr.some((r) => {
-        const mode = asStr(r.agentMode);
-        const slash = asStr(r.slashCommand);
-        if (mode.includes("plan") || slash === "plan") return true;
-        const msg = asStr(r.messageText).substring(0, 300);
-        return /\b(plan|architect|design|outline|approach|strategy|scope|breakdown|roadmap|RFC|spec|proposal)\b/i.test(msg);
-      }) ? 1 : 0;
-    }
-  }
-};
-
-// core/dsl/index.ts
-function evaluateExpression(expr, ctx) {
-  const trimmed = expr.trim();
-  if (!trimmed) return null;
-  try {
-    const tokens = lex(trimmed);
-    const ast = parse3(tokens);
-    return evaluate(ast, ctx);
-  } catch {
-    return null;
-  }
-}
-function compileFilter(expr) {
-  const trimmed = expr.trim();
-  if (!trimmed) return () => true;
-  const tokens = lex(trimmed);
-  const ast = parse3(tokens);
-  return (row) => {
-    try {
-      return !!evaluate(ast, row);
-    } catch {
-      return false;
-    }
-  };
-}
-function compileTrigger(expr) {
-  const trimmed = expr.trim();
-  if (!trimmed) return () => false;
-  const tokens = lex(trimmed);
-  const ast = parse3(tokens);
-  return (emission) => {
-    try {
-      const ctx = {
-        count: emission.count,
-        total: emission.total,
-        ratio: emission.ratio,
-        ...emission.extra,
-        extra: emission.extra
-      };
-      return !!evaluate(ast, ctx);
-    } catch {
-      return false;
-    }
-  };
-}
-function evaluateTemplate(template, row) {
-  return template.replaceAll(/\{\{(.+?)\}\}/g, (_match, rawExpr) => {
-    try {
-      const pipeIdx = rawExpr.indexOf("|");
-      let expr = rawExpr.trim();
-      let filterName = "";
-      let filterArg = "";
-      if (pipeIdx >= 0) {
-        expr = rawExpr.substring(0, pipeIdx).trim();
-        const filterPart = rawExpr.substring(pipeIdx + 1).trim();
-        const colonIdx = filterPart.indexOf(":");
-        if (colonIdx >= 0) {
-          filterName = filterPart.substring(0, colonIdx).trim();
-          filterArg = filterPart.substring(colonIdx + 1).trim();
-        } else {
-          filterName = filterPart;
-        }
-      }
-      const tokens = lex(expr);
-      const ast = parse3(tokens);
-      let result = evaluate(ast, row);
-      if (result == null) return "";
-      if (filterName === "truncate" && typeof result === "string") {
-        const maxLen = Number.parseInt(filterArg, 10) || 80;
-        if (result.length > maxLen) {
-          result = result.substring(0, maxLen) + "...";
-        }
-      } else if (filterName === "clip" && typeof result === "string") {
-        const maxLen = Number.parseInt(filterArg, 10) || 80;
-        result = result.substring(0, maxLen) + "...";
-      }
-      return String(result);
-    } catch {
-      return `{{${rawExpr}}}`;
-    }
-  });
-}
-
-// core/metric-engine.ts
-function stringValue(value) {
-  if (typeof value === "string") return value;
-  if (typeof value === "number" || typeof value === "boolean" || typeof value === "bigint") {
-    return `${value}`;
-  }
-  return "";
-}
-function numericValue(value) {
-  if (typeof value === "number" && !Number.isNaN(value)) return value;
-  if (typeof value === "string") {
-    const parsed = Number.parseInt(value, 10);
-    return Number.isNaN(parsed) ? null : parsed;
-  }
-  return null;
-}
-function stringListValue(value) {
-  if (Array.isArray(value)) return value.map((item) => stringValue(item)).filter(Boolean);
-  const single = stringValue(value);
-  return single ? single.split(/[,\s]+/).filter(Boolean) : [];
-}
-function parseMetric(markdown) {
-  const fmMatch = markdown.match(/^---\s*\n([\s\S]*?)\n---\s*\n/);
-  if (!fmMatch) return null;
-  const fm2 = parseYamlLike(fmMatch[1]);
-  const id = stringValue(fm2.id);
-  const name = stringValue(fm2.name);
-  if (!id || !name) return null;
-  const body = markdown.substring(fmMatch[0].length);
-  const filterExpr = extractSection(body, "Filter") || "";
-  const aggregationExpr = extractSection(body, "Metric") || "ratio";
-  const exampleTemplate = extractSection(body, "Examples") || "";
-  return {
-    id,
-    name,
-    scope: fm2.scope === "sessions" ? "sessions" : "requests",
-    version: numericValue(fm2.version) || 1,
-    tags: stringListValue(fm2.tags),
-    filterExpr,
-    aggregationExpr,
-    exampleTemplate,
-    rawSource: markdown,
-    source: "built-in",
-    sourceFilePath: ""
-  };
-}
-var METRIC_STORE = /* @__PURE__ */ new Map();
-function registerMetric(metric) {
-  METRIC_STORE.set(metric.id, metric);
-}
-function extractSection(body, heading) {
-  const re = new RegExp(`^#\\s+${heading}\\s*$`, "mi");
-  const match = re.exec(body);
-  if (!match) return null;
-  const start = match.index + match[0].length;
-  const nextHeading = body.indexOf("\n#", start);
-  const section = nextHeading >= 0 ? body.substring(start, nextHeading) : body.substring(start);
-  return section.trim() || null;
-}
-function parseYamlLike(text) {
-  const result = {};
-  const lines = text.split("\n");
-  let currentKey = "";
-  let indent = 0;
-  const arrayBuffer = [];
-  for (const line of lines) {
-    const trimmed = line.trim();
-    if (!trimmed || trimmed.startsWith("#")) continue;
-    if (trimmed.startsWith("- ") && currentKey && indent > 0) {
-      arrayBuffer.push(trimmed.substring(2).trim());
-      continue;
-    }
-    if (arrayBuffer.length > 0 && currentKey) {
-      result[currentKey] = arrayBuffer.slice();
-      arrayBuffer.length = 0;
-    }
-    const colonIdx = trimmed.indexOf(":");
-    if (colonIdx < 0) continue;
-    const key = trimmed.substring(0, colonIdx).trim();
-    const val = trimmed.substring(colonIdx + 1).trim();
-    currentKey = key;
-    indent = line.length - line.trimStart().length;
-    if (!val) continue;
-    if (val.startsWith("[") && val.endsWith("]")) {
-      result[key] = val.slice(1, -1).split(",").map((s) => {
-        const t = s.trim();
-        const n = Number.parseFloat(t);
-        return !Number.isNaN(n) && /^[\d.-]+$/.test(t) ? n : t;
-      });
-    } else if (val === "true" || val === "false") {
-      result[key] = val === "true";
-    } else {
-      const num = Number.parseFloat(val);
-      result[key] = !Number.isNaN(num) && /^[\d.-]+$/.test(val) ? num : val;
-    }
-  }
-  if (arrayBuffer.length > 0 && currentKey) {
-    result[currentKey] = arrayBuffer.slice();
-  }
-  return result;
-}
-
-// core/rule-trust.ts
-import { createHash } from "crypto";
-function hashContent(content) {
-  return createHash("sha256").update(content, "utf8").digest("hex");
-}
-
-// core/rule-loader.ts
-var defaultTrustGate;
-function resolveGate(explicit) {
-  return explicit ?? defaultTrustGate;
-}
-var workspaceTrustProvider = () => true;
-function isWorkspaceTrusted() {
-  return workspaceTrustProvider();
-}
-var MAX_FILES_PER_DIR = 200;
-function capFiles(files, dir, label) {
-  if (files.length <= MAX_FILES_PER_DIR) return files;
-  warnCore(label, `${dir} contains ${files.length} files; loading only the first ${MAX_FILES_PER_DIR}`);
-  return files.slice(0, MAX_FILES_PER_DIR);
-}
-var RULES_DIR_NAME = ".ai-engineer-coach/rules";
-function getPersonalRulesDir() {
-  return path.join(os.homedir(), RULES_DIR_NAME);
-}
-var builtinRegistered = false;
-function registerAllBuiltinRules() {
-  if (builtinRegistered) return;
-  builtinRegistered = true;
-  const rulesDir = path.join(__dirname, "rules");
-  let files;
-  try {
-    files = fs.readdirSync(rulesDir).filter((f) => f.endsWith(".md"));
-  } catch {
-    const srcRulesDir = path.join(__dirname, "..", "src", "core", "rules");
-    try {
-      files = fs.readdirSync(srcRulesDir).filter((f) => f.endsWith(".md"));
-      for (const file2 of files) {
-        const id = file2.replace(/\.md$/, "");
-        const source = fs.readFileSync(path.join(srcRulesDir, file2), "utf-8");
-        registerBuiltinRuleSource(id, source);
-      }
-      return;
-    } catch {
-      warnCore("RuleLoader", "Could not find rules directory");
-      return;
-    }
-  }
-  for (const file2 of files) {
-    const id = file2.replace(/\.md$/, "");
-    const source = fs.readFileSync(path.join(rulesDir, file2), "utf-8");
-    registerBuiltinRuleSource(id, source);
-  }
-}
-function loadPersonalRules2(trustGate) {
-  clearLayerRules("personal");
-  const dir = getPersonalRulesDir();
-  return loadRulesFromDir(
-    dir,
-    (id, source, filePath) => registerPersonalRuleSource(id, source, filePath),
-    resolveGate(trustGate),
-    "personal"
-  );
-}
-function loadRulesFromDir(dir, register, trustGate, layer = "personal") {
-  let files;
-  try {
-    files = fs.readdirSync(dir).filter((f) => f.endsWith(".md"));
-  } catch {
-    return 0;
-  }
-  if (layer === "project" && !isWorkspaceTrusted()) {
-    warnCore("RuleLoader", "Workspace is not trusted; skipping project rules");
-    return 0;
-  }
-  files = capFiles(files, dir, "RuleLoader");
-  let count = 0;
-  for (const file2 of files) {
-    const filePath = path.join(dir, file2);
-    try {
-      const id = file2.replace(/\.md$/, "");
-      const source = fs.readFileSync(filePath, "utf-8");
-      if (trustGate && !trustGate.isAllowed(filePath, source)) {
-        trustGate.onBlocked({ filePath, layer, kind: "rule", hash: hashContent(source), content: source });
-        continue;
-      }
-      register(id, source, filePath);
-      count++;
-    } catch {
-      warnCore("RuleLoader", `Failed to read ${filePath}`);
-    }
-  }
-  return count;
-}
-var builtinMetricsRegistered = false;
-function registerAllBuiltinMetrics() {
-  if (builtinMetricsRegistered) return 0;
-  builtinMetricsRegistered = true;
-  const dirs = [
-    path.join(__dirname, "metrics"),
-    path.join(__dirname, "..", "src", "core", "metrics")
-  ];
-  for (const dir of dirs) {
-    const count = loadMetricsFromDir(dir, "built-in");
-    if (count > 0) return count;
-  }
-  return 0;
-}
-function loadMetricsFromDir(dir, source, trustGate, layer) {
-  let files;
-  try {
-    files = fs.readdirSync(dir).filter((f) => f.endsWith(".metric.md"));
-  } catch {
-    return 0;
-  }
-  if (layer === "project" && !isWorkspaceTrusted()) {
-    warnCore("MetricLoader", "Workspace is not trusted; skipping project metrics");
-    return 0;
-  }
-  files = capFiles(files, dir, "MetricLoader");
-  let count = 0;
-  for (const file2 of files) {
-    const filePath = path.join(dir, file2);
-    try {
-      const markdown = fs.readFileSync(filePath, "utf-8");
-      if (trustGate && layer && !trustGate.isAllowed(filePath, markdown)) {
-        trustGate.onBlocked({ filePath, layer, kind: "metric", hash: hashContent(markdown), content: markdown });
-        continue;
-      }
-      const metric = parseMetric(markdown);
-      if (metric) {
-        metric.source = source;
-        metric.sourceFilePath = filePath;
-        registerMetric(metric);
-        count++;
-      }
-    } catch {
-      warnCore("MetricLoader", `Failed to read ${filePath}`);
-    }
-  }
-  return count;
-}
-
 // core/rule-pipeline.ts
 function mergeLineContinuations(rawLines) {
   const lines = [];
@@ -32015,17 +32024,29 @@ function buildRegistry() {
   const rules = getAllRules();
   const registry2 = [];
   for (const rawRule of rules) {
-    const rule = resolveInheritance(rawRule);
-    const pipeline = parsePipeline(rule);
+    let rule;
+    let pipeline;
+    try {
+      rule = resolveInheritance(rawRule);
+      pipeline = parsePipeline(rule);
+    } catch (e) {
+      warnCore("DetectorRegistry", `Skipping rule '${rawRule.id}': ${e instanceof Error ? e.message : e}`);
+      continue;
+    }
     registry2.push({
       name: rule.name,
       group: rule.group,
       requiresIdeContext: rule.requiresIdeContext,
       rule,
       run: (ctx) => {
-        const emission = executePipeline(pipeline, rule, ctx);
-        if (!checkPipelineTrigger(pipeline, emission, rule)) return null;
-        return emissionToAntiPattern(emission, rule);
+        try {
+          const emission = executePipeline(pipeline, rule, ctx);
+          if (!checkPipelineTrigger(pipeline, emission, rule)) return null;
+          return emissionToAntiPattern(emission, rule);
+        } catch (e) {
+          warnCore("DetectorRegistry", `Rule '${rule.id}' failed to execute: ${e instanceof Error ? e.message : e}`);
+          return null;
+        }
       }
     });
   }
@@ -32730,12 +32751,12 @@ var WorkflowAnalyzer = class extends AnalyzerBase {
 };
 
 // core/analyzer-config.ts
-import * as fs3 from "fs";
-import * as path3 from "path";
+import * as fs5 from "fs";
+import * as path6 from "path";
 
 // core/config-health-helpers.ts
-import * as fs2 from "fs";
-import * as path2 from "path";
+import * as fs4 from "fs";
+import * as path5 from "path";
 var KNOWN_FILES = [
   { relativePath: ".github/copilot-instructions.md", kind: "instruction" },
   { relativePath: ".github/instructions", kind: "instruction", isDir: true, dirGlob: /\.instructions\.md$/i },
@@ -32759,7 +32780,7 @@ function isRecord(value) {
 }
 function readJsonFile(filePath) {
   try {
-    return JSON.parse(fs2.readFileSync(filePath, "utf-8"));
+    return JSON.parse(fs4.readFileSync(filePath, "utf-8"));
   } catch {
     return null;
   }
@@ -32776,26 +32797,26 @@ function resolveWorkspaceRoot(id, ws) {
     return resolveClaudeRoot(ws.path);
   }
   if (id.startsWith("codex-") || id.startsWith("opencode-")) {
-    return fs2.existsSync(ws.path) ? ws.path : null;
+    return fs4.existsSync(ws.path) ? ws.path : null;
   }
   return resolveVsCodeRoot(ws.path) ?? resolveCLIRoot(ws.path);
 }
 function resolveVsCodeRoot(storagePath) {
-  const wsJson = path2.join(storagePath, "workspace.json");
+  const wsJson = path5.join(storagePath, "workspace.json");
   const data = readJsonFile(wsJson);
   if (!isRecord(data)) return null;
   const raw = firstStringProperty(data, "folder", "workspace");
   const decoded = fileUriToPath(raw).replace(/\/+$/, "");
-  return decoded && fs2.existsSync(decoded) ? decoded : null;
+  return decoded && fs4.existsSync(decoded) ? decoded : null;
 }
 function resolveCLIRoot(storagePath) {
-  const wsYaml = path2.join(storagePath, "workspace.yaml");
+  const wsYaml = path5.join(storagePath, "workspace.yaml");
   try {
-    const raw = fs2.readFileSync(wsYaml, "utf-8");
+    const raw = fs4.readFileSync(wsYaml, "utf-8");
     const cwdMatch = raw.match(/^cwd:\s*(.+)$/m);
     if (cwdMatch) {
       const cwd = cwdMatch[1].trim();
-      if (fs2.existsSync(cwd)) return cwd;
+      if (fs4.existsSync(cwd)) return cwd;
     }
   } catch {
   }
@@ -32803,12 +32824,12 @@ function resolveCLIRoot(storagePath) {
 }
 function resolveClaudeRoot(projectDir) {
   try {
-    const files = fs2.readdirSync(projectDir).filter((f) => f.endsWith(".jsonl"));
+    const files = fs4.readdirSync(projectDir).filter((f) => f.endsWith(".jsonl"));
     if (files.length === 0) return null;
-    const firstLine = fs2.readFileSync(path2.join(projectDir, files[0]), "utf-8").split("\n")[0];
+    const firstLine = fs4.readFileSync(path5.join(projectDir, files[0]), "utf-8").split("\n")[0];
     const parsed = JSON.parse(firstLine);
     if (!isRecord(parsed) || typeof parsed.cwd !== "string") return null;
-    return fs2.existsSync(parsed.cwd) ? parsed.cwd : null;
+    return fs4.existsSync(parsed.cwd) ? parsed.cwd : null;
   } catch {
   }
   return null;
@@ -32816,10 +32837,10 @@ function resolveClaudeRoot(projectDir) {
 function scanConfigFiles(rootPath) {
   const files = [];
   const home = process.env.HOME || process.env.USERPROFILE || "";
-  const rootIsHome = home !== "" && path2.resolve(rootPath) === path2.resolve(home);
+  const rootIsHome = home !== "" && path5.resolve(rootPath) === path5.resolve(home);
   for (const pattern of KNOWN_FILES) {
     if (pattern.skipWhenRootIsHome && rootIsHome) continue;
-    const fullPath = path2.join(rootPath, pattern.relativePath);
+    const fullPath = path5.join(rootPath, pattern.relativePath);
     if (pattern.isDir) {
       files.push(...scanDirectoryPattern(fullPath, pattern));
       continue;
@@ -32831,7 +32852,7 @@ function scanConfigFiles(rootPath) {
 }
 function scanDirectoryPattern(fullPath, pattern) {
   try {
-    if (!fs2.existsSync(fullPath) || !fs2.statSync(fullPath).isDirectory()) return [];
+    if (!fs4.existsSync(fullPath) || !fs4.statSync(fullPath).isDirectory()) return [];
     if (pattern.recurse) {
       const files = [];
       scanDirRecursive(fullPath, pattern.relativePath, pattern.kind, pattern.dirGlob, files, 4, pattern.fileValidator);
@@ -32844,7 +32865,7 @@ function scanDirectoryPattern(fullPath, pattern) {
 }
 function scanFlatDirectory(fullPath, pattern) {
   const files = [];
-  for (const entry of fs2.readdirSync(fullPath)) {
+  for (const entry of fs4.readdirSync(fullPath)) {
     const analyzed = scanFlatDirectoryEntry(fullPath, pattern, entry);
     if (analyzed) files.push(analyzed);
   }
@@ -32852,15 +32873,15 @@ function scanFlatDirectory(fullPath, pattern) {
 }
 function scanFlatDirectoryEntry(fullPath, pattern, entry) {
   if (pattern.dirGlob && !pattern.dirGlob.test(entry)) return null;
-  const filePath = path2.join(fullPath, entry);
-  if (!fs2.statSync(filePath).isFile()) return null;
-  const fileRelative = path2.join(pattern.relativePath, entry);
+  const filePath = path5.join(fullPath, entry);
+  if (!fs4.statSync(filePath).isFile()) return null;
+  const fileRelative = path5.join(pattern.relativePath, entry);
   if (pattern.fileValidator && !pattern.fileValidator(filePath, fileRelative)) return null;
   return analyzeFile(filePath, fileRelative, pattern.kind);
 }
 function scanSingleFilePattern(fullPath, pattern) {
   try {
-    if (!fs2.existsSync(fullPath) || !fs2.statSync(fullPath).isFile()) return null;
+    if (!fs4.existsSync(fullPath) || !fs4.statSync(fullPath).isFile()) return null;
     return analyzeFile(fullPath, pattern.relativePath, pattern.kind);
   } catch {
     return null;
@@ -32870,13 +32891,13 @@ function scanDirRecursive(fullPath, relativeBase, kind, dirGlob, files, depth, f
   if (depth < 0) return;
   let entries;
   try {
-    entries = fs2.readdirSync(fullPath, { withFileTypes: true });
+    entries = fs4.readdirSync(fullPath, { withFileTypes: true });
   } catch {
     return;
   }
   for (const entry of entries) {
-    const childPath = path2.join(fullPath, entry.name);
-    const childRelative = path2.join(relativeBase, entry.name);
+    const childPath = path5.join(fullPath, entry.name);
+    const childRelative = path5.join(relativeBase, entry.name);
     if (entry.isDirectory()) {
       scanDirRecursive(childPath, childRelative, kind, dirGlob, files, depth - 1, fileValidator);
       continue;
@@ -32888,13 +32909,13 @@ function scanDirRecursive(fullPath, relativeBase, kind, dirGlob, files, depth, f
   }
 }
 function isAgentProfileFile(fullPath, relativePath) {
-  const fileName = path2.basename(relativePath).toLowerCase();
+  const fileName = path5.basename(relativePath).toLowerCase();
   if (!fileName.endsWith(".md")) return false;
   if (fileName === "readme.md" || fileName === "_index.md") return false;
   if (fileName.endsWith(".agent.md")) return true;
   let content;
   try {
-    content = fs2.readFileSync(fullPath, "utf-8");
+    content = fs4.readFileSync(fullPath, "utf-8");
   } catch {
     return false;
   }
@@ -32911,13 +32932,13 @@ function scanPersonalSkillFiles() {
   if (!home) return [];
   const files = [];
   const roots = [
-    path2.join(home, ".copilot", "skills"),
-    path2.join(home, ".claude", "skills"),
-    path2.join(home, ".agents", "skills")
+    path5.join(home, ".copilot", "skills"),
+    path5.join(home, ".claude", "skills"),
+    path5.join(home, ".agents", "skills")
   ];
   for (const root of roots) {
-    if (!fs2.existsSync(root)) continue;
-    scanDirRecursive(root, root.replace(home + path2.sep, "~/"), "skill", /SKILL\.md$/i, files, 4);
+    if (!fs4.existsSync(root)) continue;
+    scanDirRecursive(root, root.replace(home + path5.sep, "~/"), "skill", /SKILL\.md$/i, files, 4);
   }
   return files;
 }
@@ -32933,10 +32954,10 @@ function dedupeConfigFiles(files) {
   return deduped;
 }
 function analyzeFile(fullPath, relativePath, kind) {
-  const content = fs2.readFileSync(fullPath, "utf-8");
+  const content = fs4.readFileSync(fullPath, "utf-8");
   let lastModified = null;
   try {
-    lastModified = fs2.statSync(fullPath).mtimeMs;
+    lastModified = fs4.statSync(fullPath).mtimeMs;
   } catch {
   }
   const lines = content.split("\n").length;
@@ -32991,11 +33012,11 @@ function checkMarkdownQuality(content, relativePath) {
   return issues;
 }
 function analyzeHookCoverage(rootPath) {
-  const settingsPath = path2.join(rootPath, ".claude", "settings.json");
-  const localSettingsPath = path2.join(rootPath, ".claude", "settings.local.json");
+  const settingsPath = path5.join(rootPath, ".claude", "settings.json");
+  const localSettingsPath = path5.join(rootPath, ".claude", "settings.local.json");
   const hookEvents = [];
   for (const p of [settingsPath, localSettingsPath]) {
-    if (!fs2.existsSync(p)) continue;
+    if (!fs4.existsSync(p)) continue;
     const data = readJsonFile(p);
     if (!isRecord(data) || !isRecord(data.hooks)) continue;
     for (const event of Object.keys(data.hooks)) {
@@ -33086,7 +33107,7 @@ function generateWorkspaceSuggestions(files, hookCoverage, isClaudeWorkspace) {
 }
 function safeFileExists(p) {
   try {
-    return fs2.existsSync(p) && fs2.statSync(p).isFile();
+    return fs4.existsSync(p) && fs4.statSync(p).isFile();
   } catch {
     return false;
   }
@@ -33097,7 +33118,7 @@ function buildFileTree(rootPath, maxDepth, maxEntries) {
     if (depth > maxDepth || lines.length >= maxEntries) return;
     let entries;
     try {
-      entries = fs2.readdirSync(dir).sort();
+      entries = fs4.readdirSync(dir).sort();
     } catch {
       return;
     }
@@ -33107,10 +33128,10 @@ function buildFileTree(rootPath, maxDepth, maxEntries) {
         lines.push(prefix + "...");
         return;
       }
-      const full = path2.join(dir, entry);
+      const full = path5.join(dir, entry);
       let isDir;
       try {
-        isDir = fs2.statSync(full).isDirectory();
+        isDir = fs4.statSync(full).isDirectory();
       } catch {
         continue;
       }
@@ -33123,10 +33144,10 @@ function buildFileTree(rootPath, maxDepth, maxEntries) {
 }
 function readSnippet(rootPath, candidates, maxChars) {
   for (const name of candidates) {
-    const fullPath = path2.join(rootPath, name);
+    const fullPath = path5.join(rootPath, name);
     try {
-      if (fs2.existsSync(fullPath) && fs2.statSync(fullPath).isFile()) {
-        return fs2.readFileSync(fullPath, "utf-8").slice(0, maxChars);
+      if (fs4.existsSync(fullPath) && fs4.statSync(fullPath).isFile()) {
+        return fs4.readFileSync(fullPath, "utf-8").slice(0, maxChars);
       }
     } catch {
     }
@@ -33506,8 +33527,8 @@ var ConfigAnalyzer = class extends AnalyzerBase {
     });
     let devcontainerFound = false;
     for (const ws of wsHealths) {
-      const devPath = path3.join(ws.rootPath, ".devcontainer", "devcontainer.json");
-      const devPathRoot = path3.join(ws.rootPath, ".devcontainer.json");
+      const devPath = path6.join(ws.rootPath, ".devcontainer", "devcontainer.json");
+      const devPathRoot = path6.join(ws.rootPath, ".devcontainer.json");
       if (safeFileExists(devPath) || safeFileExists(devPathRoot)) {
         devcontainerFound = true;
         break;
@@ -33523,10 +33544,10 @@ var ConfigAnalyzer = class extends AnalyzerBase {
     let mcpFound = false;
     for (const ws of wsHealths) {
       const mcpPaths = [
-        path3.join(ws.rootPath, ".vscode", "mcp.json"),
-        path3.join(ws.rootPath, "mcp.json"),
-        path3.join(ws.rootPath, ".claude", "mcp_servers.json"),
-        path3.join(ws.rootPath, ".cursor", "mcp.json")
+        path6.join(ws.rootPath, ".vscode", "mcp.json"),
+        path6.join(ws.rootPath, "mcp.json"),
+        path6.join(ws.rootPath, ".claude", "mcp_servers.json"),
+        path6.join(ws.rootPath, ".cursor", "mcp.json")
       ];
       if (mcpPaths.some((p) => safeFileExists(p))) {
         mcpFound = true;
@@ -33574,10 +33595,10 @@ var ConfigAnalyzer = class extends AnalyzerBase {
       ], maxFileChars);
       const configFiles = scanConfigFiles(rootPath);
       const contextFiles = configFiles.map((cf) => {
-        const fullPath = path3.join(rootPath, cf.relativePath);
+        const fullPath = path6.join(rootPath, cf.relativePath);
         let content = "";
         try {
-          content = fs3.readFileSync(fullPath, "utf-8").slice(0, maxFileChars);
+          content = fs5.readFileSync(fullPath, "utf-8").slice(0, maxFileChars);
         } catch {
         }
         return { path: cf.relativePath, content, lines: cf.lines };
@@ -35266,9 +35287,9 @@ var Analyzer = class {
     } catch {
       throw new Error("worker_threads not available");
     }
-    return new Promise((resolve3, reject) => {
+    return new Promise((resolve5, reject) => {
       const TIMEOUT_MS = 3e4;
-      const workerPath = path4.join(__dirname, "warm-up-worker.js");
+      const workerPath = path7.join(__dirname, "warm-up-worker.js");
       let worker;
       try {
         worker = new WorkerClass(workerPath);
@@ -35288,7 +35309,7 @@ var Analyzer = class {
         clearTimeout(timer);
         void worker.terminate();
         if (msg.type === "result") {
-          resolve3({ antiPatterns: msg.antiPatterns ?? null, configHealth: msg.configHealth ?? null });
+          resolve5({ antiPatterns: msg.antiPatterns ?? null, configHealth: msg.configHealth ?? null });
         } else {
           reject(new Error(String(msg.message)));
         }
@@ -35426,18 +35447,18 @@ var Analyzer = class {
 };
 
 // core/parser.ts
-import * as path13 from "path";
+import * as path16 from "path";
 
 // core/runtime-debug.ts
-import * as path5 from "path";
-var DEBUG_DIR = path5.join(process.env.HOME || process.env.USERPROFILE || "", ".copilot-analytics-cache");
-var DEBUG_LOG_FILE = path5.join(DEBUG_DIR, "runtime.log");
+import * as path8 from "path";
+var DEBUG_DIR = path8.join(process.env.HOME || process.env.USERPROFILE || "", ".copilot-analytics-cache");
+var DEBUG_LOG_FILE = path8.join(DEBUG_DIR, "runtime.log");
 var MAX_LOG_SIZE = 10 * 1024 * 1024;
 
 // core/parser-shared.ts
-import * as fs4 from "fs";
-import * as os2 from "os";
-import * as path6 from "path";
+import * as fs6 from "fs";
+import * as os4 from "os";
+import * as path9 from "path";
 
 // core/schemas.ts
 var CodeBlockSchema = external_exports.object({
@@ -35524,13 +35545,13 @@ var SessionSchema = external_exports.object({
 
 // core/parser-shared.ts
 function assertTrustedPath(filePath) {
-  const normalized = path6.resolve(filePath);
+  const normalized = path9.resolve(filePath);
   const segments = filePath.replaceAll("\\", "/").split("/");
   if (segments.includes("..")) {
     throw new Error(`Path traversal detected: ${filePath}`);
   }
   const trustedRoots = getTrustedRoots();
-  const isTrusted = trustedRoots.some((root) => normalized.startsWith(root + path6.sep) || normalized === root);
+  const isTrusted = trustedRoots.some((root) => normalized.startsWith(root + path9.sep) || normalized === root);
   if (!isTrusted) {
     throw new Error(`Path is outside trusted directories: ${filePath}`);
   }
@@ -35538,35 +35559,35 @@ function assertTrustedPath(filePath) {
 function getTrustedRoots() {
   const roots = [];
   const home = process.env.HOME || process.env.USERPROFILE || "";
-  if (home) roots.push(path6.resolve(home));
+  if (home) roots.push(path9.resolve(home));
   if (process.platform === "darwin") {
-    if (home) roots.push(path6.resolve(home, "Library", "Application Support", "Code"));
-    if (home) roots.push(path6.resolve(home, "Library", "Application Support", "Code - Insiders"));
+    if (home) roots.push(path9.resolve(home, "Library", "Application Support", "Code"));
+    if (home) roots.push(path9.resolve(home, "Library", "Application Support", "Code - Insiders"));
   } else if (process.platform === "win32") {
     const appdata = process.env.APPDATA || "";
     if (appdata) {
-      roots.push(path6.resolve(appdata, "Code"));
-      roots.push(path6.resolve(appdata, "Code - Insiders"));
+      roots.push(path9.resolve(appdata, "Code"));
+      roots.push(path9.resolve(appdata, "Code - Insiders"));
     }
   } else {
-    if (home) roots.push(path6.resolve(home, ".config", "Code"));
-    if (home) roots.push(path6.resolve(home, ".config", "Code - Insiders"));
+    if (home) roots.push(path9.resolve(home, ".config", "Code"));
+    if (home) roots.push(path9.resolve(home, ".config", "Code - Insiders"));
   }
   if (home) {
-    roots.push(path6.resolve(home, ".copilot"));
-    roots.push(path6.resolve(home, ".claude"));
-    roots.push(path6.resolve(home, ".codex"));
-    roots.push(path6.resolve(home, ".local", "share", "opencode"));
-    roots.push(path6.resolve(home, ".config", "github-copilot"));
+    roots.push(path9.resolve(home, ".copilot"));
+    roots.push(path9.resolve(home, ".claude"));
+    roots.push(path9.resolve(home, ".codex"));
+    roots.push(path9.resolve(home, ".local", "share", "opencode"));
+    roots.push(path9.resolve(home, ".config", "github-copilot"));
   }
-  const tmpDir = os2.tmpdir();
-  if (tmpDir) roots.push(path6.resolve(tmpDir));
+  const tmpDir = os4.tmpdir();
+  if (tmpDir) roots.push(path9.resolve(tmpDir));
   return roots.filter((r) => r.length > 0);
 }
 var MAX_FILE_SIZE = 50 * 1024 * 1024;
 function readFileSafe(filePath) {
   try {
-    const stat = fs4.statSync(filePath);
+    const stat = fs6.statSync(filePath);
     if (stat.size > MAX_FILE_SIZE) {
       warnCore("parser", `Skipping oversized file (${(stat.size / 1024 / 1024).toFixed(1)} MB): ${filePath}`);
       return null;
@@ -35575,7 +35596,7 @@ function readFileSafe(filePath) {
     warnCore("parser", `Cannot stat file: ${filePath}`, e);
     return null;
   }
-  return fs4.readFileSync(filePath, "utf-8");
+  return fs6.readFileSync(filePath, "utf-8");
 }
 var prefetchCache = /* @__PURE__ */ new Map();
 var CODE_BLOCK_RE = /```(\w+)?\n([\s\S]*?)```/g;
@@ -35730,11 +35751,11 @@ function extractSkillPathsFromText(text) {
 }
 
 // core/cache.ts
-import * as path8 from "path";
+import * as path11 from "path";
 
 // core/parser-vscode.ts
-import * as fs5 from "fs";
-import * as path7 from "path";
+import * as fs7 from "fs";
+import * as path10 from "path";
 
 // core/parser-vscode-files.ts
 function readFile(fpath) {
@@ -36302,25 +36323,25 @@ function findVsCodeDirs() {
   for (const edition of editionFolders) {
     let vsPath;
     if (process.platform === "darwin") {
-      vsPath = path7.join(home, "Library", "Application Support", edition, "User", "workspaceStorage");
+      vsPath = path10.join(home, "Library", "Application Support", edition, "User", "workspaceStorage");
     } else if (process.platform === "win32") {
-      vsPath = path7.join(process.env.APPDATA || "", edition, "User", "workspaceStorage");
+      vsPath = path10.join(process.env.APPDATA || "", edition, "User", "workspaceStorage");
     } else {
-      vsPath = path7.join(home, ".config", edition, "User", "workspaceStorage");
+      vsPath = path10.join(home, ".config", edition, "User", "workspaceStorage");
     }
-    if (vsPath && fs5.existsSync(vsPath) && !dirs.includes(vsPath)) dirs.push(vsPath);
+    if (vsPath && fs7.existsSync(vsPath) && !dirs.includes(vsPath)) dirs.push(vsPath);
   }
   if (process.platform !== "win32" && home) {
     const serverEditions = [".vscode-server", ".vscode-server-insiders"];
     for (const serverDir of serverEditions) {
-      const serverPath = path7.join(home, serverDir, "data", "User", "workspaceStorage");
-      if (fs5.existsSync(serverPath) && !dirs.includes(serverPath)) dirs.push(serverPath);
+      const serverPath = path10.join(home, serverDir, "data", "User", "workspaceStorage");
+      if (fs7.existsSync(serverPath) && !dirs.includes(serverPath)) dirs.push(serverPath);
     }
   }
-  const cliActive = path7.join(home, ".copilot", "session-state");
-  const cliLegacy = path7.join(home, ".copilot", "history-session-state");
-  if (fs5.existsSync(cliActive)) dirs.push(cliActive);
-  if (fs5.existsSync(cliLegacy)) dirs.push(cliLegacy);
+  const cliActive = path10.join(home, ".copilot", "session-state");
+  const cliLegacy = path10.join(home, ".copilot", "history-session-state");
+  if (fs7.existsSync(cliActive)) dirs.push(cliActive);
+  if (fs7.existsSync(cliLegacy)) dirs.push(cliLegacy);
   return dirs;
 }
 function scanVsCodeDirs(logsDirs) {
@@ -36328,7 +36349,7 @@ function scanVsCodeDirs(logsDirs) {
   let totalDirs = 0;
   for (const logsDir of logsDirs) {
     try {
-      const all = fs5.readdirSync(logsDir, { withFileTypes: true });
+      const all = fs7.readdirSync(logsDir, { withFileTypes: true });
       const dirs = all.filter((e) => e.isDirectory());
       totalDirs += dirs.length;
       entries.push({ logsDir, dirEntries: dirs });
@@ -36340,21 +36361,21 @@ function scanVsCodeDirs(logsDirs) {
   return { entries, totalDirs };
 }
 function resolveWorkspaceName(entryPath, wsId, isCLI) {
-  const wsJsonPath = path7.join(entryPath, "workspace.json");
-  const wsYamlPath = path7.join(entryPath, "workspace.yaml");
+  const wsJsonPath = path10.join(entryPath, "workspace.json");
+  const wsYamlPath = path10.join(entryPath, "workspace.yaml");
   if (prefetchCache.has(wsJsonPath)) return parseWorkspaceName(wsJsonPath);
-  if (isCLI) return fs5.existsSync(wsYamlPath) ? parseCLIWorkspaceName(wsYamlPath) : wsId;
-  if (fs5.existsSync(wsJsonPath)) return parseWorkspaceName(wsJsonPath);
-  if (fs5.existsSync(wsYamlPath)) return parseCLIWorkspaceName(wsYamlPath);
+  if (isCLI) return fs7.existsSync(wsYamlPath) ? parseCLIWorkspaceName(wsYamlPath) : wsId;
+  if (fs7.existsSync(wsJsonPath)) return parseWorkspaceName(wsJsonPath);
+  if (fs7.existsSync(wsYamlPath)) return parseCLIWorkspaceName(wsYamlPath);
   return wsId;
 }
 var INSTRUCTIONS_BYTES_CACHE = /* @__PURE__ */ new Map();
 function detectCustomInstructionsBytes(folderPath) {
   if (!folderPath) return void 0;
   try {
-    const target = path7.join(folderPath, ".github", "copilot-instructions.md");
-    if (!fs5.existsSync(target)) return 0;
-    const st = fs5.statSync(target);
+    const target = path10.join(folderPath, ".github", "copilot-instructions.md");
+    if (!fs7.existsSync(target)) return 0;
+    const st = fs7.statSync(target);
     return Number.isFinite(st.size) ? st.size : 0;
   } catch {
     return 0;
@@ -36366,11 +36387,11 @@ function resolveCustomInstructionsBytes(entryPath, isCLI) {
   let folder = null;
   try {
     if (isCLI) {
-      const wsYaml = path7.join(entryPath, "workspace.yaml");
-      if (fs5.existsSync(wsYaml)) folder = parseCLIWorkspaceFolderPath(wsYaml);
+      const wsYaml = path10.join(entryPath, "workspace.yaml");
+      if (fs7.existsSync(wsYaml)) folder = parseCLIWorkspaceFolderPath(wsYaml);
     } else {
-      const wsJson = path7.join(entryPath, "workspace.json");
-      if (fs5.existsSync(wsJson) || prefetchCache.has(wsJson)) folder = parseWorkspaceFolderPath(wsJson);
+      const wsJson = path10.join(entryPath, "workspace.json");
+      if (fs7.existsSync(wsJson) || prefetchCache.has(wsJson)) folder = parseWorkspaceFolderPath(wsJson);
     }
   } catch {
   }
@@ -36380,14 +36401,14 @@ function resolveCustomInstructionsBytes(entryPath, isCLI) {
 }
 function listChatSessionFiles(chatDir) {
   try {
-    return fs5.readdirSync(chatDir, { withFileTypes: true }).filter((cf) => cf.isFile() && (cf.name.endsWith(".json") || cf.name.endsWith(".jsonl"))).map((cf) => path7.join(chatDir, cf.name));
+    return fs7.readdirSync(chatDir, { withFileTypes: true }).filter((cf) => cf.isFile() && (cf.name.endsWith(".json") || cf.name.endsWith(".jsonl"))).map((cf) => path10.join(chatDir, cf.name));
   } catch {
     return [];
   }
 }
 function listEditStateFiles(esDir) {
   try {
-    return fs5.readdirSync(esDir, { withFileTypes: true }).filter((esEnt) => esEnt.isDirectory()).map((esEnt) => path7.join(esDir, esEnt.name, "state.json"));
+    return fs7.readdirSync(esDir, { withFileTypes: true }).filter((esEnt) => esEnt.isDirectory()).map((esEnt) => path10.join(esDir, esEnt.name, "state.json"));
   } catch {
     return [];
   }
@@ -36437,7 +36458,7 @@ function parseEditStateFile(stateFile, editLocIndex) {
   processEditOperations(state.timeline?.operations, editLocIndex);
 }
 function initializeWorkspaceEntry(logsDir, wsId, harness, workspaces) {
-  const entryPath = path7.join(logsDir, wsId);
+  const entryPath = path10.join(logsDir, wsId);
   const isCLI = harness === "GitHub Copilot CLI";
   const wsName = resolveWorkspaceName(entryPath, wsId, isCLI);
   const customInstructionsBytes = resolveCustomInstructionsBytes(entryPath, isCLI);
@@ -36448,7 +36469,7 @@ function processWorkspaceEntry(logsDir, wsId, harness, ctx) {
   const { workspaces, sessions, editLocIndex, sessionSourceIndex } = ctx;
   const { entryPath, wsName, isCLI, customInstructionsBytes } = initializeWorkspaceEntry(logsDir, wsId, harness, workspaces);
   if (isCLI) {
-    const eventsFile2 = path7.join(entryPath, "events.jsonl");
+    const eventsFile2 = path10.join(entryPath, "events.jsonl");
     const cliSession2 = parseCLIEventsFile(eventsFile2, wsId, wsName, customInstructionsBytes);
     if (cliSession2) {
       sessions.push(cliSession2);
@@ -36462,7 +36483,7 @@ function processWorkspaceEntry(logsDir, wsId, harness, ctx) {
     }
     return wsName;
   }
-  const chatDir = path7.join(entryPath, "chatSessions");
+  const chatDir = path10.join(entryPath, "chatSessions");
   for (const sessionFile of listChatSessionFiles(chatDir)) {
     const session = parseSessionFile(sessionFile, wsId, wsName, harness, customInstructionsBytes);
     if (session) {
@@ -36476,7 +36497,7 @@ function processWorkspaceEntry(logsDir, wsId, harness, ctx) {
       });
     }
   }
-  const eventsFile = path7.join(entryPath, "events.jsonl");
+  const eventsFile = path10.join(entryPath, "events.jsonl");
   const cliSession = parseCLIEventsFile(eventsFile, wsId, wsName, customInstructionsBytes);
   if (cliSession) {
     sessions.push(cliSession);
@@ -36488,7 +36509,7 @@ function processWorkspaceEntry(logsDir, wsId, harness, ctx) {
       harness
     });
   }
-  const esDir = path7.join(entryPath, "chatEditingSessions");
+  const esDir = path10.join(entryPath, "chatEditingSessions");
   for (const stateFile of listEditStateFiles(esDir)) {
     parseEditStateFile(stateFile, editLocIndex);
   }
@@ -36912,7 +36933,7 @@ function parseSessionFile(sessionFile, wsId, wsName, harness, customInstructions
   });
   const hasDevcontainer = detectDevcontainerFromRequests(parsedRequests);
   return createSession({
-    sessionId: data.sessionId || path7.basename(sessionFile, path7.extname(sessionFile)),
+    sessionId: data.sessionId || path10.basename(sessionFile, path10.extname(sessionFile)),
     workspaceId: wsId,
     workspaceName: wsName,
     location: data.initialLocation || "panel",
@@ -36926,12 +36947,12 @@ function parseSessionFile(sessionFile, wsId, wsName, harness, customInstructions
 }
 
 // core/cache.ts
-var CACHE_DIR = path8.join(process.env.HOME || process.env.USERPROFILE || "", ".copilot-analytics-cache");
-var CACHE_FILE = path8.join(CACHE_DIR, "parsed.json");
-var CACHE_META = path8.join(CACHE_DIR, "meta.json");
+var CACHE_DIR = path11.join(process.env.HOME || process.env.USERPROFILE || "", ".copilot-analytics-cache");
+var CACHE_FILE = path11.join(CACHE_DIR, "parsed.json");
+var CACHE_META = path11.join(CACHE_DIR, "meta.json");
 var MAX_CACHE_FILE_BYTES = 1024 * 1024 * 1024;
 var MAX_CACHE_META_BYTES = 64 * 1024 * 1024;
-var SIDEBAR_STATS_FILE = path8.join(CACHE_DIR, "sidebar-stats.json");
+var SIDEBAR_STATS_FILE = path11.join(CACHE_DIR, "sidebar-stats.json");
 var MEMORY_PREVIEW_CHARS = 500;
 function stripSessionsForMemory(sessions) {
   for (const s of sessions) {
@@ -36946,34 +36967,34 @@ function stripSessionsForMemory(sessions) {
 }
 
 // core/parser-xcode.ts
-import * as fs6 from "fs";
-import * as path9 from "path";
-import * as os3 from "os";
-import { execFileSync, execFile } from "child_process";
+import * as fs8 from "fs";
+import * as path12 from "path";
+import * as os5 from "os";
+import { execFileSync as execFileSync2, execFile as execFile2 } from "child_process";
 function findXcodeDirs() {
   const home = process.env.HOME || process.env.USERPROFILE || "";
   const dirs = [];
-  const xcodeBase = path9.join(home, ".config", "github-copilot", "xcode");
-  if (fs6.existsSync(xcodeBase)) dirs.push(xcodeBase);
+  const xcodeBase = path12.join(home, ".config", "github-copilot", "xcode");
+  if (fs8.existsSync(xcodeBase)) dirs.push(xcodeBase);
   return dirs;
 }
 function collectDbFilesFromDir(convDir, dbFiles) {
   try {
-    const files = fs6.readdirSync(convDir, { withFileTypes: true });
+    const files = fs8.readdirSync(convDir, { withFileTypes: true });
     for (const f of files) {
       if (!f.isFile() || !f.name.endsWith(".db")) continue;
-      dbFiles.push(path9.join(convDir, f.name));
+      dbFiles.push(path12.join(convDir, f.name));
     }
   } catch (e) {
-    console.debug(`No conversations dir in ${path9.dirname(convDir)}:`, e instanceof Error ? e.message : e);
+    console.debug(`No conversations dir in ${path12.dirname(convDir)}:`, e instanceof Error ? e.message : e);
   }
 }
 function findXcodeDbFiles(xcodeBase) {
   const dbFiles = [];
   try {
-    const machineIds = fs6.readdirSync(xcodeBase, { withFileTypes: true }).filter((e) => e.isDirectory());
+    const machineIds = fs8.readdirSync(xcodeBase, { withFileTypes: true }).filter((e) => e.isDirectory());
     for (const mid of machineIds) {
-      const convDir = path9.join(xcodeBase, mid.name, "conversations");
+      const convDir = path12.join(xcodeBase, mid.name, "conversations");
       collectDbFilesFromDir(convDir, dbFiles);
     }
   } catch (e) {
@@ -36984,12 +37005,12 @@ function findXcodeDbFiles(xcodeBase) {
 function sqlQuote(value) {
   return `'${value.replaceAll("'", "''")}'`;
 }
-var SQLITE_QUERY_OPTS = { timeout: 3e4, killSignal: "SIGKILL", maxBuffer: 50 * 1024 * 1024, cwd: os3.tmpdir() };
-var SQLITE_PROBE_OPTS = { timeout: 3e3, cwd: os3.tmpdir() };
+var SQLITE_QUERY_OPTS = { timeout: 3e4, killSignal: "SIGKILL", maxBuffer: 50 * 1024 * 1024, cwd: os5.tmpdir() };
+var SQLITE_PROBE_OPTS = { timeout: 3e3, cwd: os5.tmpdir() };
 function sqliteQuery(dbPath, sql) {
   assertTrustedPath(dbPath);
   try {
-    return execFileSync("sqlite3", ["-json", dbPath, sql], { encoding: "utf-8", ...SQLITE_QUERY_OPTS });
+    return execFileSync2("sqlite3", ["-json", dbPath, sql], { encoding: "utf-8", ...SQLITE_QUERY_OPTS });
   } catch (e) {
     console.debug(`sqlite3 query failed on ${dbPath}:`, e instanceof Error ? e.message : e);
     return "";
@@ -37106,7 +37127,7 @@ function parseXcodeDatabases(xcodeBase) {
   const sessions = [];
   const dbFiles = findXcodeDbFiles(xcodeBase);
   try {
-    execFileSync("sqlite3", ["--version"], { encoding: "utf-8", ...SQLITE_PROBE_OPTS });
+    execFileSync2("sqlite3", ["--version"], { encoding: "utf-8", ...SQLITE_PROBE_OPTS });
   } catch (e) {
     console.debug("sqlite3 not available, skipping Xcode parsing:", e instanceof Error ? e.message : e);
     return sessions;
@@ -37145,11 +37166,11 @@ function parseXcodeDatabases(xcodeBase) {
 }
 
 // core/parser-harnesses.ts
-import * as fs10 from "fs";
+import * as fs12 from "fs";
 
 // core/parser-claude.ts
-import * as fs7 from "fs";
-import * as path10 from "path";
+import * as fs9 from "fs";
+import * as path13 from "path";
 var INTERACTIVE_ENTRYPOINTS = /* @__PURE__ */ new Set(["cli", "claude-desktop"]);
 function classifyLauncher(entrypoint) {
   return entrypoint && INTERACTIVE_ENTRYPOINTS.has(entrypoint) ? "interactive" : "programmatic";
@@ -37342,8 +37363,8 @@ ${code}
 function findClaudeDirs() {
   const home = process.env.HOME || process.env.USERPROFILE || "";
   const dirs = [];
-  const projectsDir = path10.join(home, ".claude", "projects");
-  if (fs7.existsSync(projectsDir)) dirs.push(projectsDir);
+  const projectsDir = path13.join(home, ".claude", "projects");
+  if (fs9.existsSync(projectsDir)) dirs.push(projectsDir);
   return dirs;
 }
 function encodeComponentForMatch(name) {
@@ -37368,7 +37389,7 @@ function projectNameFromEncoded(encoded, _projectsDir) {
   while (offset < remaining.length) {
     let dirEntries;
     try {
-      dirEntries = fs7.readdirSync(resolved, { withFileTypes: true }).filter((e) => e.isDirectory() || e.isSymbolicLink()).map((e) => ({ name: e.name, encoded: encodeComponentForMatch(e.name) })).sort((a, b) => b.encoded.length - a.encoded.length);
+      dirEntries = fs9.readdirSync(resolved, { withFileTypes: true }).filter((e) => e.isDirectory() || e.isSymbolicLink()).map((e) => ({ name: e.name, encoded: encodeComponentForMatch(e.name) })).sort((a, b) => b.encoded.length - a.encoded.length);
     } catch {
       break;
     }
@@ -37376,32 +37397,32 @@ function projectNameFromEncoded(encoded, _projectsDir) {
     let found = false;
     for (const entry of dirEntries) {
       if (rest === entry.encoded) {
-        resolved = path10.join(resolved, entry.name);
+        resolved = path13.join(resolved, entry.name);
         offset = remaining.length;
         found = true;
         break;
       }
       if (rest.startsWith(entry.encoded + "-")) {
-        resolved = path10.join(resolved, entry.name);
+        resolved = path13.join(resolved, entry.name);
         offset += entry.encoded.length + 1;
         found = true;
         break;
       }
     }
     if (!found) {
-      resolved = path10.join(resolved, rest);
+      resolved = path13.join(resolved, rest);
       break;
     }
   }
-  return path10.basename(resolved);
+  return path13.basename(resolved);
 }
 function parseClaudeProjectSessions(projectsDir, dirName) {
-  const projPath = path10.join(projectsDir, dirName);
+  const projPath = path13.join(projectsDir, dirName);
   const workspaceId = `claude-${dirName}`;
   const workspaceName = projectNameFromEncoded(dirName, projectsDir);
   let entries;
   try {
-    entries = fs7.readdirSync(projPath, { withFileTypes: true });
+    entries = fs9.readdirSync(projPath, { withFileTypes: true });
   } catch {
     return null;
   }
@@ -37409,17 +37430,17 @@ function parseClaudeProjectSessions(projectsDir, dirName) {
   const sessions = [];
   for (const entry of entries) {
     if (!entry.isFile() || !entry.name.endsWith(".jsonl")) continue;
-    const session = parseClaudeSessionFile(path10.join(projPath, entry.name), workspaceId, workspaceName);
+    const session = parseClaudeSessionFile(path13.join(projPath, entry.name), workspaceId, workspaceName);
     if (!session) continue;
     sessions.push(session);
     sessionsById.set(session.sessionId, session);
   }
   for (const entry of entries) {
     if (!entry.isDirectory()) continue;
-    const subagentDir = path10.join(projPath, entry.name, "subagents");
+    const subagentDir = path13.join(projPath, entry.name, "subagents");
     let subagentEntries;
     try {
-      subagentEntries = fs7.readdirSync(subagentDir, { withFileTypes: true });
+      subagentEntries = fs9.readdirSync(subagentDir, { withFileTypes: true });
     } catch {
       continue;
     }
@@ -37431,7 +37452,7 @@ function parseClaudeProjectSessions(projectsDir, dirName) {
     for (const subEntry of subagentEntries) {
       if (!subEntry.isFile() || !subEntry.name.endsWith(".jsonl")) continue;
       const subSession = parseClaudeSessionFile(
-        path10.join(subagentDir, subEntry.name),
+        path13.join(subagentDir, subEntry.name),
         workspaceId,
         workspaceName
       );
@@ -37486,7 +37507,7 @@ function parseClaudeSessions(projectsDir) {
   const results = [];
   let projectDirs;
   try {
-    projectDirs = fs7.readdirSync(projectsDir, { withFileTypes: true }).filter((e) => e.isDirectory());
+    projectDirs = fs9.readdirSync(projectsDir, { withFileTypes: true }).filter((e) => e.isDirectory());
   } catch {
     return results;
   }
@@ -37500,7 +37521,7 @@ async function parseClaudeSessionsAsync(projectsDir, onProject) {
   const results = [];
   let projectDirs;
   try {
-    projectDirs = (await fs7.promises.readdir(projectsDir, { withFileTypes: true })).filter((e) => e.isDirectory()).map((e) => e.name);
+    projectDirs = (await fs9.promises.readdir(projectsDir, { withFileTypes: true })).filter((e) => e.isDirectory()).map((e) => e.name);
   } catch {
     return results;
   }
@@ -37568,7 +37589,7 @@ function parseClaudeSessionFile(filePath, wsId, wsName) {
   }
   const lines = parseClaudeLines(raw);
   if (lines.length === 0) return null;
-  const sessionId = lines[0].sessionId || path10.basename(filePath, ".jsonl");
+  const sessionId = lines[0].sessionId || path13.basename(filePath, ".jsonl");
   const requests = [];
   let cwd = "";
   let firstTs = null;
@@ -37609,8 +37630,8 @@ function parseClaudeSessionFile(filePath, wsId, wsName) {
 }
 
 // core/parser-codex.ts
-import * as fs8 from "fs";
-import * as path11 from "path";
+import * as fs10 from "fs";
+import * as path14 from "path";
 import { StringDecoder } from "string_decoder";
 var CODEX_WRITE_TOOLS = /* @__PURE__ */ new Set([
   "write",
@@ -37915,13 +37936,13 @@ function handleCodexLine(line, state, meta3) {
   if (line.type === "response_item") handleResponseItem(line.payload || {}, state, ts, meta3.model);
 }
 function readCodexJsonlStreaming(filePath, onLine) {
-  const fd = fs8.openSync(filePath, "r");
+  const fd = fs10.openSync(filePath, "r");
   const decoder = new StringDecoder("utf8");
   const buffer = Buffer.allocUnsafe(1024 * 1024);
   let remainder = "";
   try {
     while (true) {
-      const bytesRead = fs8.readSync(fd, buffer, 0, buffer.length, null);
+      const bytesRead = fs10.readSync(fd, buffer, 0, buffer.length, null);
       if (bytesRead === 0) break;
       const text = remainder + decoder.write(buffer.subarray(0, bytesRead));
       let start = 0;
@@ -37943,15 +37964,15 @@ function readCodexJsonlStreaming(filePath, onLine) {
       if (parsed) onLine(parsed);
     }
   } finally {
-    fs8.closeSync(fd);
+    fs10.closeSync(fd);
   }
 }
 function findCodexDirs() {
   const home = process.env.HOME || process.env.USERPROFILE || "";
   const dirs = [];
   for (const name of ["sessions", "archived_sessions", "archived-sessions"]) {
-    const sessionsDir = path11.join(home, ".codex", name);
-    if (fs8.existsSync(sessionsDir)) dirs.push(sessionsDir);
+    const sessionsDir = path14.join(home, ".codex", name);
+    if (fs10.existsSync(sessionsDir)) dirs.push(sessionsDir);
   }
   return dirs;
 }
@@ -37967,9 +37988,9 @@ function parseCodexSessions(sessionsDir) {
 function findAllJsonlFiles(dir) {
   const result = [];
   try {
-    const entries = fs8.readdirSync(dir, { withFileTypes: true });
+    const entries = fs10.readdirSync(dir, { withFileTypes: true });
     for (const e of entries) {
-      const full = path11.join(dir, e.name);
+      const full = path14.join(dir, e.name);
       if (e.isDirectory()) {
         result.push(...findAllJsonlFiles(full));
       } else if (e.isFile() && e.name.endsWith(".jsonl")) {
@@ -37994,7 +38015,7 @@ function parseCodexSessionFile(filePath) {
     return null;
   }
   if (parsedLineCount === 0) return null;
-  if (!meta3.sessionId) meta3.sessionId = path11.basename(filePath, ".jsonl");
+  if (!meta3.sessionId) meta3.sessionId = path14.basename(filePath, ".jsonl");
   const wsName = projectNameFromCwd(meta3.cwd);
   const wsId = `codex-${wsName}-${meta3.sessionId.slice(0, 8)}`;
   flushCodexTurn(state, meta3.model);
@@ -38018,21 +38039,21 @@ function parseCodexSessionFile(filePath) {
 }
 
 // core/parser-opencode.ts
-import * as fs9 from "fs";
-import * as path12 from "path";
+import * as fs11 from "fs";
+import * as path15 from "path";
 var WRITE_TOOLS = /* @__PURE__ */ new Set(["write", "edit", "create", "patch"]);
 var READ_TOOLS = /* @__PURE__ */ new Set(["read", "glob", "grep", "ls", "find"]);
 function findOpenCodeDirs() {
   const home = process.env.HOME || process.env.USERPROFILE || "";
   const dirs = [];
-  const linuxPath = path12.join(home, ".local", "share", "opencode", "storage");
-  if (fs9.existsSync(linuxPath)) dirs.push(linuxPath);
+  const linuxPath = path15.join(home, ".local", "share", "opencode", "storage");
+  if (fs11.existsSync(linuxPath)) dirs.push(linuxPath);
   return dirs;
 }
 function readJsonSafe(filePath) {
   try {
     assertTrustedPath(filePath);
-    return JSON.parse(fs9.readFileSync(filePath, "utf-8"));
+    return JSON.parse(fs11.readFileSync(filePath, "utf-8"));
   } catch {
     return null;
   }
@@ -38040,10 +38061,10 @@ function readJsonSafe(filePath) {
 function readAllJsonInDir(dir) {
   const results = [];
   try {
-    const entries = fs9.readdirSync(dir, { withFileTypes: true });
+    const entries = fs11.readdirSync(dir, { withFileTypes: true });
     for (const e of entries) {
       if (!e.isFile() || !e.name.endsWith(".json")) continue;
-      const data = readJsonSafe(path12.join(dir, e.name));
+      const data = readJsonSafe(path15.join(dir, e.name));
       if (data) results.push(data);
     }
   } catch {
@@ -38120,7 +38141,7 @@ function collectAssistantData(assistantMsg, partsByMsg, userTs, lastTs) {
 function indexPartsByMessage(rawMessages, storageDir) {
   const partsByMsg = /* @__PURE__ */ new Map();
   for (const msg of rawMessages) {
-    const partDir = path12.join(storageDir, "part", msg.id);
+    const partDir = path15.join(storageDir, "part", msg.id);
     const parts = readAllJsonInDir(partDir);
     if (parts.length > 0) partsByMsg.set(msg.id, parts);
   }
@@ -38161,7 +38182,7 @@ function buildOpenCodeRequest(msg, partsByMsg, assistantData, userTs) {
 }
 function parseOpenCodeSession(rawSession, storageDir) {
   if (!rawSession.id) return null;
-  const msgDir = path12.join(storageDir, "message", rawSession.id);
+  const msgDir = path15.join(storageDir, "message", rawSession.id);
   const rawMessages = readAllJsonInDir(msgDir);
   rawMessages.sort((a, b) => (a.time?.created || 0) - (b.time?.created || 0));
   if (rawMessages.length === 0) return null;
@@ -38196,7 +38217,7 @@ function parseOpenCodeSession(rawSession, storageDir) {
 }
 function parseOpenCodeSessions(storageDir) {
   const sessions = [];
-  const sessionDir = path12.join(storageDir, "session", "global");
+  const sessionDir = path15.join(storageDir, "session", "global");
   const rawSessions = readAllJsonInDir(sessionDir);
   for (const rawSession of rawSessions) {
     const session = parseOpenCodeSession(rawSession, storageDir);
@@ -38209,7 +38230,7 @@ function parseOpenCodeSessions(storageDir) {
 function addSession(workspaces, sessions, session, rootPath) {
   sessions.push(session);
   if (!workspaces.has(session.workspaceId)) {
-    const sessionRootPath = session.workspaceRootPath && fs10.existsSync(session.workspaceRootPath) ? session.workspaceRootPath : rootPath;
+    const sessionRootPath = session.workspaceRootPath && fs12.existsSync(session.workspaceRootPath) ? session.workspaceRootPath : rootPath;
     workspaces.set(session.workspaceId, { id: session.workspaceId, name: session.workspaceName, path: sessionRootPath });
   }
 }
@@ -38266,7 +38287,7 @@ function partitionDirs(logsDirs) {
   const vsCodeDirs = [];
   const xcodeDirs = [];
   for (const d of logsDirs) {
-    if (d.includes(path13.join(".config", "github-copilot", "xcode"))) xcodeDirs.push(d);
+    if (d.includes(path16.join(".config", "github-copilot", "xcode"))) xcodeDirs.push(d);
     else vsCodeDirs.push(d);
   }
   return { vsCodeDirs, xcodeDirs };
@@ -38299,22 +38320,716 @@ function parseAllLogs(logsDirs) {
 
 // mcp/analyzer-cache.ts
 var cached2;
+var cachedSessions = [];
 function logDirs() {
   const override = process.env.COACH_LOG_DIRS;
   if (override !== void 0) {
-    return override.split(path14.delimiter).filter(Boolean);
+    return override.split(path17.delimiter).filter(Boolean);
   }
   return findLogsDirs();
 }
 function getAnalyzer() {
   if (!cached2) {
     const result = parseAllLogs(logDirs());
+    cachedSessions = result.sessions;
     cached2 = new Analyzer(result.sessions, result.editLocIndex, result.workspaces);
   }
   return cached2;
 }
+function getSessions() {
+  getAnalyzer();
+  return cachedSessions;
+}
 function reloadAnalyzer() {
   cached2 = void 0;
+  cachedSessions = [];
+}
+
+// core/formatters.ts
+function pct(n, d) {
+  return d === 0 ? 0 : Math.round(n / d * 1e3) / 10;
+}
+function trend(values) {
+  if (values.length < 2) return "stable";
+  const half = Math.floor(values.length / 2);
+  const first = values.slice(0, half).reduce((a, b) => a + b, 0) / half;
+  const second = values.slice(half).reduce((a, b) => a + b, 0) / (values.length - half);
+  const delta = second - first;
+  if (first === 0 && second === 0) return "stable";
+  const pctChange = first === 0 ? second > 0 ? 100 : 0 : delta / first * 100;
+  if (pctChange > 10) return "increasing";
+  if (pctChange < -10) return "decreasing";
+  return "stable";
+}
+function topN(arr, n) {
+  return arr.slice(0, n);
+}
+function sparkline(values, maxLen = 14) {
+  const chars = "\u2581\u2582\u2583\u2584\u2585\u2586\u2587\u2588";
+  const v = values.length > maxLen ? values.slice(-maxLen) : values;
+  if (v.length === 0) return "";
+  const max = Math.max(...v);
+  if (max === 0) return chars[0].repeat(v.length);
+  return v.map((n) => chars[Math.min(Math.floor(n / max * 7), 7)]).join("");
+}
+function formatSummary(analyzer, f) {
+  const stats = analyzer.getStats(f);
+  const recs = analyzer.getRecommendations(f);
+  const ap = analyzer.getAntiPatterns(f);
+  const critical = recs.filter((r) => r.status === "critical");
+  const needsImprovement = recs.filter((r) => r.status === "needs-improvement");
+  const good = recs.filter((r) => r.status === "good");
+  return {
+    overview: {
+      totalSessions: stats.totalSessions,
+      totalRequests: stats.totalRequests,
+      totalWorkspaces: stats.totalWorkspaces
+    },
+    recommendations: {
+      summary: `${good.length} good, ${needsImprovement.length} need improvement, ${critical.length} critical`,
+      critical: critical.map((r) => ({ check: r.name, score: r.score, finding: r.finding, recommendation: r.recommendation })),
+      needsImprovement: needsImprovement.map((r) => ({ check: r.name, score: r.score, finding: r.finding, recommendation: r.recommendation }))
+    },
+    antiPatterns: {
+      totalOccurrences: ap.totalOccurrences,
+      count: ap.patterns.length,
+      topByOccurrence: topN(
+        [...ap.patterns].sort((a, b) => b.occurrences - a.occurrences),
+        5
+      ).map((p) => ({ name: p.name, severity: p.severity, occurrences: p.occurrences, group: p.group, suggestion: p.suggestion })),
+      groupScores: ap.groupScores.map((g) => ({ group: g.group, score: g.score, topIssue: g.topIssue }))
+    }
+  };
+}
+function formatActivity(analyzer, f) {
+  const daily = analyzer.getDailyActivity(f);
+  const cal = analyzer.getCalendarActivity(f);
+  const totalRequests = daily.values.reduce((a, b) => a + b, 0);
+  const totalLoc = daily.loc.reduce((a, b) => a + b, 0);
+  const totalSessions = daily.sessions.reduce((a, b) => a + b, 0);
+  const activeDays = daily.values.filter((v) => v > 0).length;
+  return {
+    summary: {
+      totalRequests,
+      totalLoc,
+      totalSessions,
+      activeDays,
+      totalDays: daily.labels.length,
+      avgRequestsPerActiveDay: activeDays > 0 ? Math.round(totalRequests / activeDays) : 0
+    },
+    activityTrend: trend(daily.values),
+    sparkline: sparkline(daily.values),
+    harnessBreakdown: daily.byHarness.map((h) => ({
+      harness: h.harness,
+      totalRequests: h.requests.reduce((a, b) => a + b, 0),
+      totalSessions: h.sessions.reduce((a, b) => a + b, 0),
+      totalLoc: h.loc.reduce((a, b) => a + b, 0)
+    })),
+    recentDays: topN(
+      [...cal.days].sort((a, b) => b.date.localeCompare(a.date)),
+      7
+    ).map((d) => ({ date: d.date, requests: d.requests, focusScore: d.focusScore }))
+  };
+}
+function formatCredits(analyzer, f) {
+  const credits = analyzer.getAiCredits(f);
+  const coverage = analyzer.getTokenCoverage(f);
+  const sortedModels = Object.entries(credits.costByModel).sort(([, a], [, b]) => b.credits - a.credits);
+  return {
+    summary: {
+      totalCredits: Math.round(credits.totalCredits * 100) / 100,
+      totalRequests: credits.totalRequests,
+      countedRequests: credits.countedRequests,
+      avgCreditsPerRequest: Math.round(credits.avgCreditsPerRequest * 100) / 100,
+      avgCreditsPerDay: Math.round(credits.avgCreditsPerDay * 100) / 100,
+      missingPct: credits.missingPct
+    },
+    topModels: topN(sortedModels, 5).map(([model, data]) => ({
+      model,
+      credits: Math.round(data.credits * 100) / 100,
+      requests: data.requests,
+      inputTokens: data.inputTokens,
+      outputTokens: data.outputTokens
+    })),
+    creditTrend: trend(credits.daily.credits),
+    sparkline: sparkline(credits.daily.credits),
+    tokenCoverage: {
+      totalSessions: coverage.totalSessions,
+      totalRequests: coverage.totalRequests,
+      countedRequests: coverage.countedRequests,
+      missingPct: coverage.missingPct,
+      byHarness: coverage.byHarness.map((h) => ({
+        harness: h.harness,
+        requests: h.requests,
+        countedRequests: h.countedRequests,
+        missingPct: h.missingPct,
+        source: h.source
+      }))
+    },
+    topCostlyRequests: topN(credits.topRequests, 5).map((r) => ({
+      model: r.model,
+      credits: Math.round(r.credits * 100) / 100,
+      inputTokens: r.inputTokens,
+      outputTokens: r.outputTokens,
+      preview: r.preview.slice(0, 120),
+      workspace: r.workspace
+    }))
+  };
+}
+function formatCodeProduction(analyzer, f) {
+  const prod = analyzer.getCodeProduction(f);
+  return {
+    summary: {
+      totalAiLoc: prod.summary.totalAiLoc,
+      totalUserLoc: prod.summary.totalUserLoc,
+      totalLoc: prod.summary.totalLoc,
+      aiRatio: Math.round(prod.summary.aiRatio * 1e3) / 10,
+      locCost2010: prod.summary.locCost2010
+    },
+    topLanguages: prod.byLanguage.labels.map((lang, i) => ({
+      language: lang,
+      aiLoc: prod.byLanguage.aiLoc[i],
+      userLoc: prod.byLanguage.userLoc[i]
+    })).sort((a, b) => b.aiLoc + b.userLoc - (a.aiLoc + a.userLoc)).slice(0, 10),
+    productionTrend: trend(prod.dailyTimeline.aiLoc),
+    sparkline: sparkline(prod.dailyTimeline.aiLoc),
+    topWorkspaces: prod.byWorkspace.labels.map((ws, i) => ({
+      workspace: ws,
+      aiLoc: prod.byWorkspace.aiLoc[i],
+      userLoc: prod.byWorkspace.userLoc[i]
+    })).sort((a, b) => b.aiLoc + b.userLoc - (a.aiLoc + a.userLoc)).slice(0, 5)
+  };
+}
+function formatFlow(analyzer, f) {
+  const flow = analyzer.getFlowState(f);
+  const heatmap = analyzer.getHeatmap(f);
+  const bestHours = flow.hourlyFlow.map((score, hour) => ({ hour, score })).sort((a, b) => b.score - a.score).filter((h) => h.score > 0).slice(0, 5);
+  const hourlyTotals = Array.from(
+    { length: 24 },
+    (_, h) => heatmap.heatmap.reduce((sum, dayRow) => sum + (dayRow[h] ?? 0), 0)
+  );
+  const peakActivityHours = hourlyTotals.map((total, hour) => ({ hour, total })).sort((a, b) => b.total - a.total).filter((h) => h.total > 0).slice(0, 5);
+  return {
+    summary: {
+      overallFlowScore: flow.overallFlowScore,
+      avgFollowUpSec: Math.round(flow.avgFollowUpSec),
+      avgBlockMin: Math.round(flow.avgBlockMin),
+      deepFlowDays: flow.deepFlowDays,
+      totalDays: flow.totalDays,
+      deepFlowRate: pct(flow.deepFlowDays, flow.totalDays)
+    },
+    bestHoursForDeepWork: bestHours.map((h) => ({
+      hour: `${h.hour}:00`,
+      flowScore: Math.round(h.score)
+    })),
+    peakActivityHours: peakActivityHours.map((h) => ({
+      hour: `${h.hour}:00`,
+      totalRequests: h.total
+    })),
+    flowTrend: trend(flow.weeklyTrend.scores),
+    sparkline: sparkline(flow.weeklyTrend.scores),
+    suggestions: flow.suggestions,
+    recentDays: topN(
+      [...flow.days].sort((a, b) => b.date.localeCompare(a.date)),
+      7
+    ).map((d) => ({
+      date: d.date,
+      flowScore: Math.round(d.avgFlowScore),
+      flowLabel: d.flowLabel,
+      longestBlockMin: d.longestBlockMin,
+      totalHours: Math.round(d.totalHours * 10) / 10
+    }))
+  };
+}
+function formatPatterns(analyzer, f) {
+  const ap = analyzer.getAntiPatterns(f);
+  const recs = analyzer.getRecommendations(f);
+  return {
+    antiPatterns: {
+      total: ap.patterns.length,
+      totalOccurrences: ap.totalOccurrences,
+      bySeverity: {
+        high: ap.patterns.filter((p) => p.severity === "high").length,
+        medium: ap.patterns.filter((p) => p.severity === "medium").length,
+        low: ap.patterns.filter((p) => p.severity === "low").length
+      },
+      patterns: [...ap.patterns].sort((a, b) => {
+        const sev = { high: 3, medium: 2, low: 1 };
+        return sev[b.severity] - sev[a.severity] || b.occurrences - a.occurrences;
+      }).map((p) => ({
+        name: p.name,
+        severity: p.severity,
+        group: p.group,
+        occurrences: p.occurrences,
+        description: p.description,
+        suggestion: p.suggestion,
+        trend: trend(p.weeklyHist.counts)
+      }))
+    },
+    recommendations: recs.map((r) => ({
+      check: r.name,
+      category: r.category,
+      score: r.score,
+      status: r.status,
+      finding: r.finding,
+      recommendation: r.recommendation
+    })),
+    groupScores: ap.groupScores.map((g) => ({
+      group: g.group,
+      score: g.score,
+      weekOverWeekChange: g.wowPct,
+      topIssue: g.topIssue,
+      improvements: g.improvements
+    }))
+  };
+}
+function formatInsights(analyzer, f) {
+  const insights = analyzer.getInsights(f);
+  return {
+    learningVelocity: {
+      totalLanguages: insights.learningVelocity.totalLanguagesEncountered,
+      newLanguagesLearned: insights.learningVelocity.totalNewLanguagesLearned,
+      topLanguages: topN(insights.learningVelocity.topLanguages, 10).map((l) => ({
+        language: l.language,
+        firstSeen: l.firstSeen,
+        weekCount: l.weekCount
+      })),
+      trend: trend(insights.learningVelocity.velocityTrend.newLanguages)
+    },
+    intentClassification: {
+      distribution: insights.intentClassification.distribution,
+      avgRequestsByIntent: insights.intentClassification.avgRequestsByIntent
+    },
+    specDriven: {
+      totalSessions: insights.specDriven.totalSessions,
+      specDrivenRate: Math.round(insights.specDriven.specDrivenRate * 1e3) / 10,
+      trend: trend(insights.specDriven.weeklyTrend.specDriven)
+    },
+    productionReview: {
+      totalAiLoc: insights.productionReview.totalAiLoc,
+      estimatedReviewedLoc: insights.productionReview.estimatedReviewedLoc,
+      reviewRatio: Math.round(insights.productionReview.reviewRatio * 1e3) / 10
+    },
+    promptMaturity: {
+      overallGrade: insights.promptMaturity.overallGrade,
+      score: insights.promptMaturity.score,
+      dimensions: insights.promptMaturity.dimensions,
+      trend: trend(insights.promptMaturity.weeklyTrend.scores),
+      weakestPrompts: topN(
+        insights.promptMaturity.samplePrompts.filter((p) => p.grade === "D" || p.grade === "F"),
+        3
+      ).map((p) => ({
+        grade: p.grade,
+        issues: p.issues,
+        promptPreview: p.text.slice(0, 150)
+      }))
+    },
+    sustainablePace: {
+      burnoutRisk: insights.sustainablePace.burnoutRisk,
+      alerts: insights.sustainablePace.alerts,
+      currentStreak: insights.sustainablePace.currentStreak,
+      weekendTrending: insights.sustainablePace.weekendTrending,
+      lateNightTrending: insights.sustainablePace.lateNightTrending
+    }
+  };
+}
+function formatWellbeing(analyzer, f) {
+  const wlb = analyzer.getWorkLifeBalance(f);
+  const insights = analyzer.getInsights(f);
+  if (!wlb) {
+    return { status: "no-data", message: "Not enough data to assess work-life balance." };
+  }
+  return {
+    workLifeBalance: {
+      score: wlb.score,
+      weekendRatio: Math.round(wlb.weekendRatio * 1e3) / 10,
+      timeDistribution: wlb.timeDistribution,
+      avgStartHour: Math.round(wlb.avgStartHour * 10) / 10,
+      avgEndHour: Math.round(wlb.avgEndHour * 10) / 10,
+      avgSpanHours: Math.round(wlb.avgSpanHours * 10) / 10,
+      maxStreak: wlb.maxStreak,
+      maxBreak: wlb.maxBreak,
+      activeDays: wlb.activeDays
+    },
+    sustainablePace: {
+      burnoutRisk: insights.sustainablePace.burnoutRisk,
+      alerts: insights.sustainablePace.alerts,
+      currentStreak: insights.sustainablePace.currentStreak,
+      weekendTrending: insights.sustainablePace.weekendTrending,
+      lateNightTrending: insights.sustainablePace.lateNightTrending
+    }
+  };
+}
+function formatWorkflows(analyzer, f) {
+  const wf = analyzer.getWorkflowOptimization(f);
+  return {
+    summary: {
+      totalClusters: wf.clusters.length,
+      totalRepetitions: wf.totalRepetitions,
+      estimatedTimeSavedMins: wf.estimatedTimeSavedMins
+    },
+    topClusters: topN(
+      [...wf.clusters].sort((a, b) => b.occurrences - a.occurrences),
+      10
+    ).map((c) => ({
+      label: c.label,
+      canonicalPrompt: c.canonicalPrompt.slice(0, 120),
+      occurrences: c.occurrences,
+      sessions: c.sessions,
+      workspaces: c.workspaces.length,
+      harnesses: c.harnesses,
+      cancelRate: Math.round(c.cancelRate * 1e3) / 10,
+      skillDraft: c.skillDraft.slice(0, 200)
+    })),
+    topWorkspaces: topN(wf.topWorkspaces, 5)
+  };
+}
+function formatHarnessComparison(analyzer, f) {
+  const comp = analyzer.getHarnessComparison(f);
+  return {
+    harnesses: comp.harnesses.map((h) => ({
+      harness: h.harness,
+      sessions: h.sessions,
+      requests: h.requests,
+      avgRequestsPerSession: Math.round(h.avgRequestsPerSession * 10) / 10,
+      totalAiLoc: h.totalAiLoc,
+      avgResponseLength: Math.round(h.avgResponseLength),
+      topModels: topN(h.topModels, 3).map((m) => `${m.name} (${m.count})`),
+      topTools: topN(h.topTools, 3).map((t) => `${t.name} (${t.count})`),
+      cancelRate: Math.round(h.cancelRate * 1e3) / 10,
+      activeDays: h.activeDays,
+      firstSeen: h.firstSeen,
+      lastSeen: h.lastSeen
+    }))
+  };
+}
+function formatSessions(analyzer, params, f) {
+  if (params.sessionId) {
+    const session = analyzer.getSessionDetail(params.sessionId);
+    if (!session) return { error: "Session not found" };
+    return {
+      sessionId: session.sessionId,
+      workspaceName: session.workspaceName,
+      harness: session.harness,
+      creationDate: session.creationDate,
+      lastMessageDate: session.lastMessageDate,
+      requestCount: session.requests.length,
+      requests: session.requests.slice(0, 30).map((r) => ({
+        timestamp: r.timestamp,
+        prompt: r.messageText?.slice(0, 200) ?? "",
+        responsePreview: r.responseText?.slice(0, 200) ?? "",
+        model: r.modelId,
+        toolsUsed: r.toolsUsed,
+        agentName: r.agentName,
+        workType: r.workType
+      })),
+      truncated: session.requests.length > 30
+    };
+  }
+  const page = params.page ?? 1;
+  const pageSize = Math.min(params.pageSize ?? 20, 50);
+  const list = analyzer.getSessions(page, pageSize, f, params.search);
+  return {
+    total: list.total,
+    page: list.page,
+    pageSize: list.pageSize,
+    sessions: list.sessions.map((s) => ({
+      sessionId: s.sessionId,
+      workspaceName: s.workspaceName,
+      creationDate: s.creationDate,
+      lastMessageDate: s.lastMessageDate,
+      requestCount: s.requestCount,
+      firstMessage: s.firstMessage?.slice(0, 120) ?? ""
+    }))
+  };
+}
+function formatContextHealth(analyzer, f) {
+  const ctx = analyzer.getContextManagement(f);
+  const cfg = analyzer.getConfigHealth(f);
+  return {
+    contextManagement: {
+      overallScore: ctx.overallScore,
+      estimatedContextWindow: ctx.estimatedContextWindow,
+      totalCompactions: ctx.totalCompactions,
+      fullCompactions: ctx.fullCompactions,
+      simpleCompactions: ctx.simpleCompactions,
+      sessionsWithTokenData: ctx.sessionsWithTokenData,
+      totalSessions: ctx.totalSessions,
+      tips: ctx.tips,
+      workspaces: topN(
+        [...ctx.workspaces].sort((a, b) => a.score - b.score),
+        5
+      ).map((w) => ({
+        workspace: w.workspaceName,
+        score: w.score,
+        verdict: w.verdict,
+        avgUtilization: Math.round(w.avgUtilization),
+        peakUtilization: Math.round(w.peakUtilization),
+        compactions: w.compactionCount
+      }))
+    },
+    configHealth: {
+      overallScore: cfg.overallScore,
+      suggestions: cfg.suggestions,
+      agenticReadiness: {
+        score: cfg.agenticReadiness.score,
+        missingSignals: cfg.agenticReadiness.signals.filter((s) => !s.present).map((s) => ({ label: s.label, detail: s.detail }))
+      },
+      workspaceSummary: topN(
+        [...cfg.workspaces].sort((a, b) => a.instructionQualityScore - b.instructionQualityScore),
+        5
+      ).map((w) => ({
+        workspace: w.workspaceName,
+        hasInstructions: w.hasInstructions,
+        hasPrompts: w.hasPrompts,
+        hasAgents: w.hasAgents,
+        qualityScore: w.instructionQualityScore,
+        staleContext: w.staleContext,
+        suggestions: w.suggestions.slice(0, 3)
+      }))
+    }
+  };
+}
+
+// mcp/tool-defs.ts
+var DEFAULT_WINDOW_DAYS = 90;
+var FILTER_PROPS = {
+  fromDate: { type: "string", description: "ISO date (YYYY-MM-DD) for range start" },
+  toDate: { type: "string", description: "ISO date (YYYY-MM-DD) for range end" },
+  workspaceId: { type: "string", description: "Filter to a workspace ID" },
+  harness: { type: "string", description: 'Filter to an AI tool (e.g. "Claude", "Codex", "OpenCode", "VS Code")' }
+};
+var FILTER_SCHEMA = { type: "object", properties: { ...FILTER_PROPS } };
+function isoDay(d) {
+  return d.toISOString().slice(0, 10);
+}
+function parseFilter(input, now = /* @__PURE__ */ new Date()) {
+  const f = {};
+  if (typeof input.fromDate === "string") f.fromDate = input.fromDate;
+  if (typeof input.toDate === "string") f.toDate = input.toDate;
+  if (typeof input.workspaceId === "string") f.workspaceId = input.workspaceId;
+  if (typeof input.harness === "string") f.harness = input.harness;
+  if (!f.fromDate && !f.toDate) {
+    const from = new Date(now);
+    from.setUTCDate(from.getUTCDate() - DEFAULT_WINDOW_DAYS);
+    f.fromDate = isoDay(from);
+  }
+  return f;
+}
+function usageFilter(input) {
+  const f = parseFilter(input);
+  return {
+    fromMs: f.fromDate ? Date.parse(`${f.fromDate}T00:00:00Z`) : void 0,
+    toMs: f.toDate ? Date.parse(`${f.toDate}T23:59:59.999Z`) : void 0,
+    workspaceId: f.workspaceId
+  };
+}
+var RUNNERS = {
+  coach_summary: {
+    def: { name: "coach_summary", description: "High-level summary of AI coding usage: session counts, recommendations, and top anti-patterns. Start here.", inputSchema: FILTER_SCHEMA },
+    run: (a, i) => formatSummary(a, parseFilter(i))
+  },
+  coach_activity: {
+    def: { name: "coach_activity", description: "Daily activity: requests, lines of code, sessions, and per-harness breakdown.", inputSchema: FILTER_SCHEMA },
+    run: (a, i) => formatActivity(a, parseFilter(i))
+  },
+  coach_credits: {
+    def: { name: "coach_credits", description: "AI credit usage with per-model breakdown, daily trend, and most expensive requests.", inputSchema: FILTER_SCHEMA },
+    run: (a, i) => formatCredits(a, parseFilter(i))
+  },
+  coach_codeProduction: {
+    def: { name: "coach_codeProduction", description: "Code production: AI vs user LOC, language breakdown, workspace distribution.", inputSchema: FILTER_SCHEMA },
+    run: (a, i) => formatCodeProduction(a, parseFilter(i))
+  },
+  coach_flow: {
+    def: { name: "coach_flow", description: "Flow state: deep-work scores, best hours, follow-up latency, session continuity.", inputSchema: FILTER_SCHEMA },
+    run: (a, i) => formatFlow(a, parseFilter(i))
+  },
+  coach_patterns: {
+    def: { name: "coach_patterns", description: "Detected anti-patterns and practice recommendations with severity and trends.", inputSchema: FILTER_SCHEMA },
+    run: (a, i) => formatPatterns(a, parseFilter(i))
+  },
+  coach_insights: {
+    def: { name: "coach_insights", description: "Advanced insights: learning velocity, intent classification, prompt maturity, sustainable pace.", inputSchema: FILTER_SCHEMA },
+    run: (a, i) => formatInsights(a, parseFilter(i))
+  },
+  coach_wellbeing: {
+    def: { name: "coach_wellbeing", description: "Work-life balance score, time distribution, weekend ratio, and burnout risk.", inputSchema: FILTER_SCHEMA },
+    run: (a, i) => formatWellbeing(a, parseFilter(i))
+  },
+  coach_workflows: {
+    def: { name: "coach_workflows", description: "Repeated workflow clusters that could be automated, with draft skill suggestions.", inputSchema: FILTER_SCHEMA },
+    run: (a, i) => formatWorkflows(a, parseFilter(i))
+  },
+  coach_harnessComparison: {
+    def: { name: "coach_harnessComparison", description: "Compare AI coding tools side-by-side: sessions, requests, LOC, models, cancel rates.", inputSchema: FILTER_SCHEMA },
+    run: (a, i) => formatHarnessComparison(a, parseFilter(i))
+  },
+  coach_sessions: {
+    def: {
+      name: "coach_sessions",
+      description: "Browse or search individual coding sessions. Use sessionId for detail, or page/search to browse.",
+      inputSchema: {
+        type: "object",
+        properties: {
+          sessionId: { type: "string", description: "Detail for a specific session" },
+          page: { type: "number", description: "Page number (1-based)" },
+          pageSize: { type: "number", description: "Sessions per page (max 50)" },
+          search: { type: "string", description: "Search workspace or message content" },
+          ...FILTER_PROPS
+        }
+      }
+    },
+    run: (a, i) => formatSessions(
+      a,
+      {
+        sessionId: typeof i.sessionId === "string" ? i.sessionId : void 0,
+        page: typeof i.page === "number" ? i.page : void 0,
+        pageSize: typeof i.pageSize === "number" ? i.pageSize : void 0,
+        search: typeof i.search === "string" ? i.search : void 0
+      },
+      parseFilter(i)
+    )
+  },
+  coach_contextHealth: {
+    def: { name: "coach_contextHealth", description: "Context management health: compaction, config scores, agentic readiness, instruction quality.", inputSchema: FILTER_SCHEMA },
+    run: (a, i) => formatContextHealth(a, parseFilter(i))
+  },
+  coach_map: {
+    def: {
+      name: "coach_map",
+      description: "The harness map (powered by skill-map): every skill, command, agent and markdown node in a project with token weights, link counts, and totals by kind. Reads the project's persisted .skill-map scan; pass refresh=true to rescan first. If skill-map is not installed or the project is not initialized, returns setup guidance instead of failing.",
+      inputSchema: {
+        type: "object",
+        required: ["workspaceRoot"],
+        properties: {
+          workspaceRoot: { type: "string", description: "Absolute path of the project to map" },
+          refresh: { type: "boolean", description: "Run a fresh sm scan before reading (writes to the project's .skill-map state)" },
+          mermaid: { type: "boolean", description: "Include a Mermaid rendering of the graph" }
+        }
+      }
+    },
+    run: async (_a3, i) => {
+      const root = String(i.workspaceRoot ?? "");
+      const status = smStatus(root);
+      if (status.state !== "ready") return { status };
+      const map2 = await readMap(root, i.refresh === true);
+      const byKind = {};
+      for (const n of map2.nodes) {
+        const k = byKind[n.kind] ??= { nodes: 0, tokens: 0 };
+        k.nodes++;
+        k.tokens += n.tokens?.total ?? 0;
+      }
+      const topNodes = [...map2.nodes].sort((a, b) => (b.tokens?.total ?? 0) - (a.tokens?.total ?? 0)).slice(0, 10).map((n) => ({ path: n.path, kind: n.kind, tokens: n.tokens?.total ?? 0 }));
+      const out = {
+        status,
+        totals: { nodes: map2.nodes.length, issues: map2.issues?.length ?? 0 },
+        byKind,
+        topNodes
+      };
+      if (i.mermaid === true) out.mermaid = (await readMermaid(root)).slice(0, 2e4);
+      return out;
+    }
+  },
+  coach_mapIssues: {
+    def: {
+      name: "coach_mapIssues",
+      description: "Deterministic harness-map issues from skill-map's analyzers: trigger collisions, broken references, reserved names, orphans. Each issue carries the affected files and a suggested fix.",
+      inputSchema: {
+        type: "object",
+        required: ["workspaceRoot"],
+        properties: { workspaceRoot: { type: "string", description: "Absolute path of the mapped project" } }
+      }
+    },
+    run: async (_a3, i) => {
+      const root = String(i.workspaceRoot ?? "");
+      const status = smStatus(root);
+      if (status.state !== "ready") return { status };
+      const issues = await readIssues(root);
+      return {
+        status,
+        counts: {
+          errors: issues.filter((x) => x.severity === "error").length,
+          warnings: issues.filter((x) => x.severity !== "error").length
+        },
+        issues
+      };
+    }
+  },
+  coach_skillRoi: {
+    def: {
+      name: "coach_skillRoi",
+      description: "Skill ROI: joins the harness map (what exists, and its token cost) with session transcripts (what you actually invoke). Surfaces active skills, dormant ones, dead weight worth deleting (with reclaimable token counts), and unmapped usage (sessions invoking things the map no longer has).",
+      inputSchema: {
+        type: "object",
+        required: ["workspaceRoot"],
+        properties: {
+          workspaceRoot: { type: "string", description: "Absolute path of the mapped project" },
+          ...FILTER_PROPS
+        }
+      }
+    },
+    run: async (_a3, i) => {
+      const root = String(i.workspaceRoot ?? "");
+      const status = smStatus(root);
+      if (status.state !== "ready") return { status };
+      const map2 = await readMap(root);
+      const usage = buildUsageIndex(getSessions(), usageFilter(i));
+      return { status, roi: computeSkillRoi(map2.nodes, usage) };
+    }
+  },
+  coach_harnessHealth: {
+    def: {
+      name: "coach_harnessHealth",
+      description: "One 0-100 harness health score with a letter grade: 40% map hygiene (skill-map issues), 40% usage efficiency (share of invocable token weight actually used, from transcripts), 20% adoption. Includes the top 3 concrete actions to raise it.",
+      inputSchema: {
+        type: "object",
+        required: ["workspaceRoot"],
+        properties: {
+          workspaceRoot: { type: "string", description: "Absolute path of the mapped project" },
+          ...FILTER_PROPS
+        }
+      }
+    },
+    run: async (_a3, i) => {
+      const root = String(i.workspaceRoot ?? "");
+      const status = smStatus(root);
+      if (status.state !== "ready") return { status };
+      const map2 = await readMap(root);
+      const usage = buildUsageIndex(getSessions(), usageFilter(i));
+      const roi = computeSkillRoi(map2.nodes, usage);
+      return { status, health: computeHarnessHealth(map2.nodes, map2.issues ?? [], roi) };
+    }
+  },
+  coach_trust: {
+    def: {
+      name: "coach_trust",
+      description: 'Review and control which personal rule files (~/.ai-engineer-coach/rules) may execute. Rule files contain detection DSL and are BLOCKED until approved here. Action "status" lists approved files and pending (blocked) files with a content preview and sha256. Action "approve" activates a pending file and requires its path plus the exact sha256 from status -- only call it after showing the user the pending file and receiving their explicit approval. Action "revoke" withdraws a previous approval and blocks the file again.',
+      inputSchema: {
+        type: "object",
+        properties: {
+          action: { type: "string", enum: ["status", "approve", "revoke"], description: 'Defaults to "status"' },
+          path: { type: "string", description: "Absolute path of the rule file (approve / revoke)" },
+          sha256: { type: "string", description: "Content hash from the status listing (approve only)" }
+        }
+      }
+    },
+    run: (_a3, i) => {
+      const action = typeof i.action === "string" ? i.action : "status";
+      const p = typeof i.path === "string" ? i.path : "";
+      const hash2 = typeof i.sha256 === "string" ? i.sha256 : "";
+      if (action === "approve") return trustApprove(p, hash2);
+      if (action === "revoke") return trustRevoke(p);
+      return trustStatus();
+    }
+  }
+};
+var TOOL_DEFS = Object.values(RUNNERS).map((r) => r.def);
+async function runTool(analyzer, name, input) {
+  const entry = RUNNERS[name];
+  if (!entry) throw new Error(`Unknown tool: ${name}`);
+  const data = await entry.run(analyzer, input ?? {});
+  return redactSecrets(JSON.stringify(data, null, 2));
 }
 
 // mcp/server.ts
@@ -38338,7 +39053,7 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
       getAnalyzer();
       return { content: [{ type: "text", text: "Reloaded session logs." }] };
     }
-    const text = runTool(getAnalyzer(), name, input);
+    const text = await runTool(getAnalyzer(), name, input);
     return { content: [{ type: "text", text }] };
   } catch (err) {
     return {

@@ -1,6 +1,6 @@
 {
   "name": "coach",
-  "description": "AI Engineering Coach for Claude Code — analyze your local AI coding sessions (Claude Code, Codex, OpenCode, Copilot). Local-only, read-only.",
+  "description": "AI Engineering Coach for Claude Code — session analytics, anti-pattern coaching, and a harness map with skill ROI and health grading (skill-map integration). Local-only, read-only.",
   "version": "0.1.0",
   "author": {
     "name": "DevEmpower"

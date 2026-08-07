@@ -11,16 +11,26 @@
   "scripts": {
     "build": "node esbuild.mjs",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "optimizer:setup": "./scripts/optimizer.sh setup",
+    "optimizer:doctor": "./scripts/optimizer.sh doctor",
+    "optimizer:estimate": "./scripts/optimizer.sh estimate",
+    "optimizer:dry-run": "./scripts/optimizer.sh optimize --dry-run --max-metric-calls 20",
+    "optimizer:diff": "./scripts/optimizer.sh diff",
+    "optimizer:test": "./scripts/optimizer.sh test"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.29.0",
     "leo-profanity": "^1.9.0"
   },
   "devDependencies": {
+    "@skill-map/cli": "^1.2.3",
     "@types/node": "^26.0.0",
     "esbuild": "^0.28.1",
     "typescript": "^6.0.3",
     "vitest": "^4.1.9"
+  },
+  "overrides": {
+    "hono": "^4.12.34"
   }
 }

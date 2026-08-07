@@ -1,0 +1,31 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/optimizer/.venv/bin/python",
+  "python.testing.pytestEnabled": true,
+  "python.testing.pytestArgs": ["optimizer/tests"],
+  "python.analysis.extraPaths": ["${workspaceFolder}/optimizer"],
+
+  // Run output is machine-written, large, and regenerated constantly. Excluding
+  // it from search and the file watcher keeps the IDE responsive during a run
+  // and — more importantly — keeps generated candidate text out of search
+  // results, where it reads exactly like committed prompt source.
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.pytest_cache": true,
+    "optimizer/.venv": true
+  },
+  "files.watcherExclude": {
+    "**/optimizer/runs/**": true,
+    "**/optimizer/.venv/**": true
+  },
+  "search.exclude": {
+    "optimizer/runs": true,
+    "optimizer/.venv": true,
+    "mcp/dist": true
+  },
+  "files.associations": {
+    "*.jsonl": "jsonl"
+  },
+  "[python]": {
+    "editor.rulers": [100]
+  }
+}
